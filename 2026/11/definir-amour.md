@@ -41,4 +41,4 @@ Hier soir, je suis allé à un vernissage à Sète. Un copain m’avait appelé 
 
 Voilà comment ma pensée sur l’amour s’est trouvée interrompue. Il ne me reste que le plaisir de l’odeur de l’encre. C’est un peu comme retrouver la vue après avoir passé vingt ans dans la caverne de Platon. L’étang n’a pas bougé, j’ai écrit presque une heure. Émile vient de descendre à la cuisine. Aucun désir étranger n’est venu ébranler ma journée.
 
-#netlitterature #manuscrit #y2026 #2026-11-21-20h00
+#manuscrit #y2026 #2026-11-21-20h00
