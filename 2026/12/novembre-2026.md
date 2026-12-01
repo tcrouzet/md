@@ -171,7 +171,7 @@ J’écris pour ne pas couler. Je ne sais pas ce que je ferais si je n’écriva
 
 ---
 
-Je tente une expérience : j’esquisse un projet d’essai sur l’affaire Orélien et l’envoie à dix éditeurs, pas tant par envie d’écrire ce livre, ça me distrairait, que pour voir comment ils ne vont pas réagir.
+Je tente une expérience : j’esquisse un projet d’essai sur l’affaire Orélien et l’envoie à dix éditeurs, pas tant par envie d’écrire ce livre, ça me distrairait, que pour voir comment ils ne réagiront pas.
 
 « La littérature et les mathématiques ont longtemps été les piliers de notre formation. La littérature relevait de la sensibilité, les mathématiques de la raison, et toutes deux consacraient des génies, souvent placés au panthéon de notre culture.
 
@@ -219,7 +219,7 @@ On vit une époque de doute. Des modèles d’IA ne sont pas diffusés, car leur
 
 ### Mercredi 25, Balaruc
 
-Hier soir, grâce à [Guillaume Tesson](https://guillaumetesson.substack.com/p/hallelujah-pour-leonard-cohen-et), je regarde sur Arte [un reportage sur l’*Hallelujah* de Leonard Cohen](https://www.arte.tv/fr/videos/106275-000-A/hallelujah-leonard-cohen/). Voilà qui m’a fait le plus grand bien, m’a offert une bonne nuit de sommeil, sans la moindre insomnie. Cohen se voit refuser la publication du disque avec *Hallelujah*. Vingt ans plus tard, [John Cale reprend le morceau](https://www.youtube.com/watch?v=AdNdncBTc-Q&list=RDAdNdncBTc-Q&start_radio=1), suivi de beaucoup d’autres, jusqu’à en faire un hymne païen. Et moi, je me souviens de mon plus grand moment musical, un soir à Paris, avec John Cale, au Palace, je crois, dans ces mêmes années : plus d’une heure d’applaudissements. Nous ne voulions pas que l’instant cesse.
+Hier soir, grâce à [Guillaume Tesson](https://guillaumetesson.substack.com/p/hallelujah-pour-leonard-cohen-et), je regarde sur Arte [un reportage sur l’*Hallelujah* de Leonard Cohen](https://www.arte.tv/fr/videos/106275-000-A/hallelujah-leonard-cohen/). Voilà qui m’a fait le plus grand bien, m’a offert une bonne nuit de sommeil, sans la moindre insomnie. Cohen se voit refuser la publication du disque avec *Hallelujah*. Vingt ans plus tard, [John Cale reprend le morceau](https://www.youtube.com/watch?v=AdNdncBTc-Q&list=RDAdNdncBTc-Q&start_radio=1), suivi de beaucoup d’autres, jusqu’à en faire un hymne païen. Et moi, je me souviens de mon plus grand moment musical, un soir à Paris, avec John Cale en solo au piano, au Palace, je crois, dans ces mêmes années : plus d’une heure d’applaudissements. Nous ne voulions pas que l’instant cesse.
 
 ![Matin](_i/2026-11-25-075544-lamaison.webp)
 
@@ -273,7 +273,7 @@ Un choix se présente à nouveau : n’être plus qu’un auteur numérique ou 
 
 D’un autre côté, je n’ai pas cinquante solutions. La plus raisonnable aujourd’hui serait de diffuser le texte en feuilleton sur Substack, moyennant un abonnement payant. Je n’ai pas envie de donner ce texte sans réel retour : le pacte entre lecteur et auteur repose encore sur la rémunération pour les textes longs. Je n’ai pris aucune décision, même si je me répète que je suis assez grand pour me débrouiller seul. Je n’ai surtout pas envie de me mettre à genoux devant des gens pour lesquels je n’ai pas une estime démesurée, qui ne répondent pas à mes mails et me donnent l’impression de me snober : OK, ils font ça à tout le monde, raison de plus pour ne pas les respecter.
 
-Je me mets à leur place : des dizaines de milliers d’auteurs affamés de reconnaissance frappent à leur porte, ça doit leur faire tourner la tête. Ils ont l’illusion d’une importance que seuls contrebalancent leurs médiocres revenus. J’ai envoyé un mail, en me disant que c’était le dernier. Sans réponse, je les envoie se faire foutre. Si un jour ils me cherchent, ils savent où j’habite. Je reprends toutes les clés de ma vie d’auteurs.
+Je me mets à leur place : des dizaines de milliers d’auteurs affamés de reconnaissance frappent à leur porte, ça doit leur faire tourner la tête. Ils ont l’illusion d’une importance que seuls contrebalancent leurs médiocres revenus. J’ai envoyé un mail, en me disant que c’était le dernier. Sans réponse, je les envoie se faire foutre. Si un jour ils me cherchent, ils savent où j’habite. Je reprends les clés de ma vie d’auteur.
 
 ![Maison](_i/2026-11-30-105327.webp)
 
