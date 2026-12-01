@@ -11,7 +11,7 @@ Je dors mieux depuis que je ferme les volets de la chambre. Quand je les ouvre c
 
 ### Lundi 2, Balaruc
 
-Ça me fait toujours étrange d’entrer dans le journal d’un contemporain, celui de Guillaume Vissac, ce matin. Me glisser dans un autre costume que le mien, changer de regard, de corps, de vision, avec bien plus d’effet sur moi que quand je lis des romans. Aucune autre littérature contemporaine ne me fait cet effet, aucune autre ne me parle, ne me touche, ne m’enthousiasme. Nous baignons dans les fake news, pas envie d’une littérature fake. Le roman n’a plus beaucoup de sens.
+Toujours étrange d’entrer dans le journal d’un contemporain, celui de Guillaume Vissac, ce matin. Me glisser dans un autre costume que le mien, changer de regard, de corps, de vision, avec bien plus d’effet sur moi que quand je lis des romans. Aucune autre littérature contemporaine ne me fait cet effet, aucune autre ne me parle, ne me touche, ne m’enthousiasme. Nous baignons dans les fake news, pas envie d’une littérature fake. Le roman n’a plus beaucoup de sens.
 
 ---
 
