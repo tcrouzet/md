@@ -1,13 +1,13 @@
 ---
-metatitle: "Carnet de Thierry Crouzet, novembre 2026"
-metadescription: "Silences des éditeurs, deuil d'Isa, IA face à la littérature. Entre colère et solitude, la tentation de tout publier seul et de se réinventer."
+metatitle: Carnet de Thierry Crouzet, novembre 2026
+metadescription: Silences des éditeurs et IA face à la littérature. Entre colère et solitude, la tentation de tout publier seul et de me réinventer loin des relations toxiques.
 ---
 
 # Novembre 2026
 
 ### Dimanche 1<sup>er</sup>, Balaruc
 
-Je dors mieux depuis que je ferme les volets de la chambre. Quand je les ouvre ce matin et vois le jardin où j’ai travaillé hier après-midi avec Tim, j’ai peur de ne plus devenir que jardinier, de me contenter de mon coin de terre et de finir indifférent au reste du monde.
+Je dors mieux depuis que je ferme les volets de la chambre. Quand je les ouvre ce matin et vois le jardin où j’ai travaillé hier après-midi avec Tim, j’ai peur de ne plus être que jardinier, peur de me contenter de mon coin de terre et de finir indifférent au reste du monde.
 
 ### Lundi 2, Balaruc
 
@@ -59,7 +59,7 @@ J’ai du mal à penser, comme si j’avais essoré mon cerveau en septembre et 
 
 ---
 
-[Annie Dillard](https://www.themarginalian.org/2026/11/05/interesting/?mc_cid=9461e3703c&mc_eid=e263e0b6b0) : « Anything you do not give freely and abundantly becomes lost to you. » (Tout ce que tu ne donnes pas gratuitement et abondamment est perdu pour toi.) Je ne cesse de donner depuis tant d’années. Ces jours-ci, j’aide S à mettre de l’ordre dans sa vie numérique. Elle travaille sur Windows. J’avais oublié à quel point ce système est archaïque, à quel point les téléphones et les applications communiquent mal. Tout est compliqué, peut-être parce que je n’ai pas touché à Windows depuis une quinzaine d’années. Me glisser dans cette autre logique m’épuise physiquement et mentalement. S utilise encore une souris : c’est invraisemblable pour moi. Conviction que, sans maîtrise des outils, l’époque nous échappe, un peu comme si nous portions des lunettes mal adaptées à notre vue.
+[Annie Dillard](https://www.themarginalian.org/2026/11/05/interesting/?mc_cid=9461e3703c&mc_eid=e263e0b6b0) : « Anything you do not give freely and abundantly becomes lost to you. » (Tout ce que tu ne donnes pas gratuitement et abondamment est perdu pour toi.) Je ne cesse de donner depuis tant d’années. Ces jours-ci, j’aide S à mettre de l’ordre dans sa vie numérique. Elle travaille sur Windows. J’avais oublié à quel point ce système est archaïque, à quel point les téléphones et les applications communiquent mal. Tout est compliqué, peut-être parce que je n’ai pas touché à Windows depuis une quinzaine d’années. Me glisser dans cette autre logique m’épuise physiquement et mentalement. S utilise encore une souris : c’est invraisemblable pour moi. Sans maîtrise des outils, l’époque nous échappe, un peu comme si nous portions des lunettes mal adaptées à notre vue.
 
 ---
 
@@ -87,7 +87,7 @@ Une amie qui bosse chez Gallimard a glissé mi-septembre *L’expérience humain
 
 ---
 
-D’après Dillard, Paul Klee disait que le peintre s’adapte à sa boîte à peinture, plutôt qu’au monde. Ça dit beaucoup de la pratique artistique. La boîte à peinture n’est pas standardisée, chaque peintre assemble ses couleurs, ses pinceaux, ses couteaux. Il choisit ses supports. Tout ça avant de travailler, en préalable. Mais l’écrivain ? Souvent il oublie cette étape. Il prend le même outil que les autres, Word, il ne s’occupe que du monde, sans se soucier de son art ni de sa technique. Ce n’était pas le cas par le passé, quand chaque machine à écrire avait son caractère, ou quand chaque stylo ou plume réagissait autrement selon le papier. L’informatisation a normalisé l’écriture et, dans le même temps, la littérature s’est dissoute. Des auteurs reviennent au papier, se réapproprient la technique, mais ce n’est qu’une façon de faire. La même démarche est possible avec l’informatique : chacun peut personnaliser ses outils.
+D’après Dillard, Paul Klee disait que le peintre s’adapte à sa boîte à peinture, plutôt qu’au monde. Ça dit beaucoup de la pratique artistique. La boîte à peinture n’est pas standardisée, chaque peintre assemble ses couleurs, ses pinceaux, ses couteaux. Il choisit ses supports. Tout ça avant de travailler, en préalable. Mais l’écrivain ? Souvent il oublie cette étape. Il prend le même outil que les autres, Word, et ne s’occupe que du monde, sans se soucier de son art ni de sa technique. Ce n’était pas le cas par le passé, quand chaque machine à écrire avait son caractère, ou quand chaque stylo ou plume réagissait différemment selon le papier. L’informatisation a normalisé l’écriture et, dans le même temps, la littérature s’est dissoute. Des auteurs reviennent au papier, se réapproprient la technique, mais ce n’est qu’une façon de faire. La même démarche est possible avec l’informatique : chacun peut personnaliser ses outils.
 
 ![Sète](_i/2026-11-09-172328-Ste.webp)
 
@@ -123,11 +123,11 @@ Un monde littéraire replié sur lui-même, prompt à s’autoféliciter, incapa
 
 ### Lundi 16, Balaruc
 
-Hier soir, [je publie un article qui m’a demandé trois jours de travail](https://tcrouzet.com/2026/11/15/affaire-orelien-bilan/). Ce matin, un lecteur me dit qu’il aurait pu être écrit par une IA. Ben oui, tout pourrait être écrit par une IA, tout le sera peut-être, de même que tous les théorèmes seront peut-être démontrés par des IA. J’ai bien sûr utilisé les IA pour cet article, pour m’aider à retrouver les évènements, les articles de presse, mais elles étaient verbeuses, comme toujours oubliaient des évènements et manquaient de rigueur. J’ai lu des dizaines d’articles, choisi des citations, sans cesse réorganisé le texte. Tout travail d’exégèse ressemblera à l’avenir à du travail d’IA.
+Hier soir, [je publie un article qui m’a demandé trois jours de travail](https://tcrouzet.com/2026/11/15/affaire-orelien-bilan/). Ce matin, un lecteur me dit qu’il aurait pu être écrit par une IA. Ben oui, tout pourrait être écrit par une IA, tout le sera peut-être, de même que tous les théorèmes seront peut-être démontrés par des IA. J’ai bien sûr utilisé les IA pour ce texte, pour m’aider à retrouver les évènements, les articles de presse, mais elles étaient verbeuses, comme toujours oubliaient des évènements et manquaient de rigueur. J’ai lu des dizaines d’articles, choisi des citations, sans cesse réorganisé la matière. Tout travail d’exégèse ressemblera à l’avenir à du travail d’IA.
 
 ---
 
-Quand serai-je prêt à une autre vie ? Quand serai-je capable de faire un geste vers une autre femme ? Jamais sans doute, parce que j’aurais peur, parce que le premier geste n’a jamais été mon fort, parce que je suis l’oiseau à recueillir, parce que le geste doit venir de dehors. Et, de l’extérieur, tout geste vers moi doit effrayer : peur de forcer le deuil, de forcer ma tristesse, peur de l’inconvenance. Tout ce que je peux dire : S est revenue travailler à la maison et nous avons beaucoup ri. Rire fait beaucoup de bien, c’est déjà un énorme progrès.
+Quand serai-je prêt à une autre vie ? Quand serai-je capable de faire un geste vers une autre femme ? Jamais sans doute, parce que j’aurais peur, parce que le premier geste n’a jamais été mon fort, parce que je suis l’oiseau à recueillir, parce que le geste doit venir de dehors. Et, de l’extérieur, tout geste vers moi doit effrayer : peur de forcer le deuil, de forcer ma tristesse, peur de l’inconvenance. Tout ce que je peux dire : S est revenue travailler à la maison et nous avons beaucoup ri. Rire fait du bien, c’est déjà un énorme progrès.
 
 ---
 
@@ -135,11 +135,11 @@ Demain les IA écriront des histoires mieux que nous, plus belles, mieux ficelé
 
 ---
 
-Sensation intime que tant que je ne publierai pas *L’expérience humaine*, je ne retrouverai pas ma liberté de corps. Un seul éditeur l’a lu à ce jour, Pierre, et il est incapable de me dire oui ou merde, parce que dire merde à un tel livre est difficile, parce que c’est dire merde à une morte, alors que ce n’est pas un énième livre sur le deuil, mais un texte sur la vie jusqu’au bout, ce qu’on laisse pour le monde, et non seulement à sa famille. C’est un texte sur une femme qui aurait pu faire fortune et qui a choisi à la place la discrétion, parce que l’époque exige la discrétion pour affronter ses dérèglements. C’est un texte politique et philosophique. OK, c’est parfois dur, émotionnel, mais la maladie et la souffrance illustrent le propos : notre monde aussi souffre. J’ai commencé à écrire en août 2025 quand Isa était encore bien vivante. Au présent, ce qui n’est pas commun pour ce genre, souvent écrit rétrospectivement, tout étant réédifié a posteriori (et pas mal déformé). C’est un texte saisi en direct, pas une fiction – ou seulement la fiction propre au réel.
+Sensation intime que tant que je ne publierai pas *L’expérience humaine*, je ne retrouverai pas ma liberté de corps. Un seul éditeur l’a lu à ce jour, Pierre, et il est incapable de me dire oui ou merde, parce que dire merde à un tel livre est difficile, parce que c’est dire merde à une morte, alors que ce n’est pas un énième livre sur le deuil, mais un texte sur la vie jusqu’au bout, sur ce qu’on laisse au monde, et non seulement à sa famille. C’est un texte sur une femme qui aurait pu faire fortune et qui a choisi la discrétion, parce que l’époque l’exige pour affronter ses dérèglements. C’est un texte politique et philosophique. OK, c’est parfois dur, émotionnel, mais la maladie et la souffrance illustrent le propos : notre monde aussi souffre. J’ai commencé à écrire en août 2025, quand Isa était encore bien vivante. Au présent, ce qui n’est pas commun pour ce genre, souvent écrit rétrospectivement, avec une reconstruction a posteriori et pas mal de déformations. C’est un texte saisi en direct, pas une fiction, ou seulement la fiction propre au réel.
 
 ---
 
-[L’histoire d’une légion romaine qui explore l’Inde et la Chine](https://www.thecollector.com/lost-roman-legion-vanished-china/), ça pourrait donner une belle histoire, avec quelques injections de fantastique. J’ai souvent ce genre d’idée, sans avoir le courage de les développer, mais bientôt, ce sera beaucoup plus facile.
+[L’histoire d’une légion romaine qui explore l’Inde et la Chine](https://www.thecollector.com/lost-roman-legion-vanished-china/) : ça pourrait donner une belle histoire, avec quelques injections de fantastique. J’ai souvent ce genre d’idées, sans avoir le courage de les développer, mais bientôt, ce sera beaucoup plus facile.
 
 ### Mardi 17, Balaruc
 
@@ -147,7 +147,7 @@ Chez moi, l’écriture ne provoque plus rien qui la déborde et entraîne des c
 
 ---
 
-Je change de Mac : peur d’oublier sur l’ancien des fichiers précieux, avant de le reformater et le renvoyer chez Apple.
+Je change de Mac : peur d’oublier des fichiers précieux sur l’ancien avant de le reformater et de le renvoyer chez Apple.
 
 ---
 
@@ -155,7 +155,7 @@ Des copains de mon âge quittent leur femme, en trouvent une autre. Je ne suis p
 
 ---
 
-Une des caractéristiques des éditeurs : ils ne répondent pas. Dans le business, tout le monde répond à tout le monde, mais eux, ils doivent se croire au-dessus de nous autres, ce qui les discrédite, et leur travail avec. Ça coûte quoi de dire : « Merci, je regarde » ou « Non merci, ça ne m’intéresse pas » ? Eux, ça leur coûte manifestement. Ils ont un poil dans le cul, vraiment mal placé.
+Une des caractéristiques des éditeurs : ils ne répondent pas. Dans le business, tout le monde répond à tout le monde, mais eux doivent se croire au-dessus de nous autres, ce qui les discrédite, et leur travail avec. Ça coûte quoi de dire : « Merci, je regarde » ou « Non merci, ça ne m’intéresse pas » ? Eux, ça leur coûte manifestement. Ils ont un poil dans le cul, vraiment mal placé.
 
 ![Matin](_i/2026-11-17-082122-lamaison.webp)
 
@@ -163,15 +163,15 @@ Une des caractéristiques des éditeurs : ils ne répondent pas. Dans le busine
 
 ### Mercredi 18, Balaruc
 
-Je lis, parfois une phrase me frappe, le plus souvent je me dis OK, OK, OK, ça ne présente pas d’autre intérêt, surtout dans les fictions, même des fictions célébrées. Mes propres phrases doivent produire des OK chez la plupart des lecteurs. Il ne se passe autre chose qu’avec de rares auteurs, presque tous morts. J’ai un mal avec mes contemporains : ils ne me parlent pas d’aujourd’hui, alors pour lire sur hier je préfère ceux qui vivaient hier ou avant\-hier.
+Je lis, parfois une phrase me frappe, le plus souvent je me dis OK, OK, OK, sans autre intérêt, surtout dans les fictions, même célébrées. Mes propres phrases doivent produire des OK chez la plupart des lecteurs. Il ne se passe autre chose qu’avec de rares auteurs, presque tous morts. J’ai du mal avec mes contemporains : ils ne me parlent pas d’aujourd’hui, alors, pour lire sur hier, je préfère ceux qui vivaient hier ou avant-hier.
 
 ### Vendredi 20, Balaruc
 
-J’écris pour ne pas couler. Je ne sais pas ce que je ferais si n’écrivais pas. Je ferais quoi de mes journées ? Même la mort d’Isa n’a rien changé à ma vie. C’est extraordinaire, ce rail. Même la mort n’y change rien.
+J’écris pour ne pas couler. Je ne sais pas ce que je ferais si je n’écrivais pas. Je ferais quoi de mes journées ? Même la mort d’Isa n’a rien changé à ma vie. C’est extraordinaire, ce rail. Même la mort n’y change rien.
 
 ---
 
-Je tente une expérience : j’esquisse un projet d’essai sur l’affaire Orélien et l’envoie à dix éditeurs, pas tant que j’ai envie d’écrire ce livre, ça me distrairait, que de voir comment ils ne vont pas réagir.
+Je tente une expérience : j’esquisse un projet d’essai sur l’affaire Orélien et l’envoie à dix éditeurs, pas tant par envie d’écrire ce livre, ça me distrairait, que pour voir comment ils ne vont pas réagir.
 
 « La littérature et les mathématiques ont longtemps été les piliers de notre formation. La littérature relevait de la sensibilité, les mathématiques de la raison, et toutes deux consacraient des génies, souvent placés au panthéon de notre culture.
 
