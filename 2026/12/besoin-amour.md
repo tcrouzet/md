@@ -9,11 +9,11 @@ La tentation est grande de débuter une entrée de carnet, surtout manuscrite, e
 
 Depuis que j’ai conseillé à Tim de ne plus utiliser les IA pour ses demandes de stage et lui ai suggéré de parler de lui, de ce qui lui était arrivé d’anecdotique dans sa journée, il a reçu deux offres coup sur coup. C’est un signal fort, d’autant que Tim se spécialise en IA et s’adresse à des chercheurs en IA, qui, sans doute, ne supportent plus la prose IA.
 
-Si vous me lisez, c’est peut-être parce que je suis humain, ne respecte pas un scénario calibré, louvoie dans mes développements. Il y a quelques jours, à une amie inquiète pour moi, j’ai dit que je désirais tomber amoureux. Une IA pourrait-elle écrire ça ? Oui, mais vous ne la croiriez pas. En revanche, vous savez que mon envie n’est pas surprenante, puisque j’ai répété que vivre sans amour était sans saveur. Et comme Goethe est tombé amoureux à quatre-vingts ans, je me dis que la même chose pourrait m’arriver.
+Si vous me lisez, c’est peut-être parce que je suis humain, ne respecte pas un scénario calibré, louvoie dans mes développements. Il y a quelques jours, à une amie inquiète pour moi, j’ai dit que je désirais tomber amoureux. Une IA pourrait-elle dire ça ? Oui, mais vous ne la croiriez pas. En revanche, vous savez que mon envie n’est pas surprenante, puisque j’ai répété que vivre sans amour était sans saveur. Et comme Goethe est tombé amoureux à quatre-vingts ans, je me dis que la même chose pourrait m’arriver.
 
 Si j’étais amoureux, j’aurais davantage d’envies et moins besoin d’écrire et de me mettre en compétition avec les IA. Nous autres auteurs en sommes là, impuissants alors que les machines deviennent peu à peu plus adroites que nous, et il ne nous restera que l’amour, tant qu’elles ne l’éprouveront pas.
 
-La silhouette de Sète, noire et piquée de lampadaires, se détache sur le ciel à peine bleu. Il est 7h28. La journée sera limpide et douce. Une IA n’aurait pu produire d’elle-même cette rupture narrative. Par nature, elles sont prédictives et les déviations violentes leur sont impossibles. Quant à retomber sur ses pieds après, elles manquent là encore d’adresse.
+La silhouette de Sète, noire et piquée de lampadaires, se détache sur le ciel à peine bleu. Il est 7h28. La journée sera limpide et douce. Une IA n’aurait pu produire d’elle-même cette rupture narrative. Elles sont prédictives et les déviations violentes leur sont impossibles. Quant à retomber sur ses pieds après, elles manquent là encore d’adresse.
 
 ![The End Of Everything](_i/harrrison.webp)
 
@@ -25,11 +25,11 @@ On est au sud de Londres, au bord d’une côte de falaises crayeuses, après un
 
 J’ai pris l’habitude de lire de la littérature anglaise la nuit pour laisser ma conscience flotter aux franges de l’état hypnopompique : ce que je lis et mes hallucinations se confondent et j’emporte le tout dans mes rêves. Parfois je m’éveille des heures plus tard tenant toujours mon Kindle, quand il n’a pas atterri au pied du lit.
 
-*The End Of Everything* est donc étrange, et le serait davantage sans l’invasion des créatures ectoplasmiques et polymorphes, qui me font penser aux méduses estivales, gluantes, désagréables, sans être agressives. Cormac McCarthy n’a pas eu besoin d’un tel subterfuge pour écrire la fin de tout dans *The Road*, pour moi le chef-d’œuvre de ces cinquante dernières années. Marnie aurait pu continuer à tirer sans scrupule jusqu’à sa propre destruction, parce que plus rien n’avait de sens, sans que les ectoplasmes interviennent.
+*The End Of Everything* est donc étrange, et le serait davantage sans l’invasion des créatures ectoplasmiques et polymorphes, qui me font penser aux méduses estivales, gluantes, désagréables, sans être agressives. Cormac McCarthy n’a pas eu besoin d’un tel subterfuge pour écrire la fin de tout dans *The Road*, pour moi le chef-d’œuvre de ces vingt dernières années. Marnie aurait pu continuer à tirer sans scrupule jusqu’à sa propre destruction, parce que plus rien n’avait de sens, sans que les ectoplasmes interviennent.
 
 7h45, le mistral ride l’étang, la silhouette de Sète mieux définie, mais trop peu de nuages pour une explosion chromatique. Seuls quelques pompons esseulés flottent à l’horizon sud, au-dessus de la mer.
 
-![Cumus en mer](_i/2026-12-12-074804.webp)
+![Cumulus en mer](_i/2026-12-12-074804.webp)
 
 Elle est là, toute proche, à deux kilomètres, invisible sinon par son reflet dans le ciel, qui donne à mon pays son bleu particulier. En Floride, nous vivions à une trentaine de kilomètres de l’océan, et il nous fallait nous en approcher pour que le ciel change de teinte. Je vis dans ce bleu des rivages, doublé par celui de l’étang.
 
@@ -41,7 +41,7 @@ J’en viens à parler de tout autre chose que de la nécessité de l’amour. V
 
 ![Soleil sur Balaruc](_i/2026-12-12-081640.webp)
 
-8h15, le soleil éclaire enfin le flanc est de Sète et entre dans la chambre, parallèlement au mur opposé au lit, ce qu’il ne fait ainsi que les matins de fin décembre, autour du solstice d’hiver. Le jour s’installe avec ses couleurs de plus en plus tranchées. Les goélands hurlent et se perchent sur les piquets du filet de Walter. Et je ne suis plus d’humeur aux confidences.
+8h15, le soleil éclaire enfin le flanc est de Sète et entre dans la chambre, parallèlement au mur opposé au lit, ce qu’il ne fait que les matins de fin décembre, autour du solstice d’hiver. Le jour s’installe avec ses couleurs de plus en plus tranchées. Les goélands hurlent et se perchent sur les piquets du filet de Walter. Et je ne suis plus d’humeur aux confidences.
 
 ![Ma chambre thumb](_i/2026-12-12-081814.webp)
 
