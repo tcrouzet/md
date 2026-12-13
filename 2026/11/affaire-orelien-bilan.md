@@ -436,4 +436,4 @@ L’affaire Orélien montre une chaîne du livre en crise. Elle a fabriqué Oré
 
 *PS : Je me dis qu’il y a là le sujet d’un essai. Partir de l’affaire pour discuter de l’avenir de la littérature à l’âge de l’IA, interviewer tous les acteurs, essayer d’élaborer une réflexion constructive au-delà des clivages idéologiques. Je me demande quel éditeur pourrait vouloir publier un tel livre.* 
 
-#edition #ia #y2026 #2026-11-15-20h00
+#edition #ia #orelien #y2026 #2026-11-15-20h00

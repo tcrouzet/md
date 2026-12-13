@@ -51,4 +51,4 @@ Si l’expérience de l’auteur traverse ses textes, les lecteurs le sentent. J
 
 Je suis heureux que les lecteurs continuent d’acheter le bouquin Thélyson Orélien. Dans cette affaire, ils auront toujours le dernier mot. L’IA donne accès à la littérature à des auteurs qui en étaient tenus à distance, faute d’avoir fait le conservatoire. Pas facile : [nous allons devoir apprendre à juger les œuvres plutôt que nous fier à des pedigrees en quatrième de couverture](https://tcrouzet.com/2026/10/04/je-suis%20humain/).
 
-#edition #ia #y2026 #2026-10-7-14h00
+#edition #ia #orelien #y2026 #2026-10-7-14h00

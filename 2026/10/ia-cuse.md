@@ -60,4 +60,4 @@ Quand je glisse le *Code Houellebecq* dans Pangram, il apparaît 100 % humain. 
 
 >Nous produisons de la littérature inutile depuis longtemps, et sans aucune aide technologique.
 
-#edition #ia #y2026 #2026-10-1-13h00
+#edition #ia #orelien #y2026 #2026-10-1-13h00

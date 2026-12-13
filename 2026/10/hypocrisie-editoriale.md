@@ -78,4 +78,4 @@ Un des amis de Fiat demande à Claude d’écrire un poème à la manière de Fi
 
 Fiat a été victime d’un [biais cognitif](https://fr.wikipedia.org/wiki/Effet_Barnum). Claude aurait pu lui expliquer : « La rupture amoureuse est le thème le plus générique de la poésie lyrique, surtout chez un poète comme Fiat dont l’œuvre tourne depuis toujours autour de figures féminines, de l’amour et de la perte. Demander à un modèle « écris un poème à la manière de Fiat » l’amène statistiquement à piocher dans le registre thématique le plus représenté dans son corpus d’entraînement pour Fiat – et « cœur brisé », « silence du téléphone », « côté vide du lit » sont des images tellement universelles qu’elles « tombent juste » par simple probabilité, pas par connaissance factuelle. C’est le même mécanisme qui fait qu’un horoscope ou une voyante semblent « lire » en vous : on surinterprète une formulation vague comme une révélation précise, parce qu’elle résonne avec notre vécu du moment. »
 
-#edition #ia #y2026 #2026-10-2-14h00
+#edition #ia #orelien #y2026 #2026-10-2-14h00

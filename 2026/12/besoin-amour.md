@@ -15,7 +15,7 @@ Si j’étais amoureux, j’aurais davantage d’envies et moins besoin d’écr
 
 La silhouette de Sète, noire et piquée de lampadaires, se détache sur le ciel à peine bleu. Il est 7h28. La journée sera limpide et douce. Une IA n’aurait pu produire d’elle-même cette rupture narrative. Elles sont prédictives et les déviations violentes leur sont impossibles. Quant à retomber sur ses pieds après, elles manquent là encore d’adresse.
 
-![The End Of Everything](_i/harrrison.webp)
+![Magnifique couverture](_i/harrrison.webp)
 
 Moi, je peux revenir où j’en étais, sans chercher à me justifier. Je suis humain parce que j’écris au lit, après une nuit pas mauvaise, mais agitée, où j’ai bataillé avec *The End of Everything* de M. John Harrison, le Booker Prize 2026, attribué pour la première fois à un auteur spécialiste de SF.
 

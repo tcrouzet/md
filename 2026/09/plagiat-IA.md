@@ -75,4 +75,4 @@ Mon étude a simplement mis en évidence le cahier des charges « littérature 
 
 [Jouez avec les statistiques des livres sélectionnés pour le Goncourt 2026…](https://tcrouzet.github.io/unshiter/?corpus=Goncourt2026)
 
-#edition #ia #textstat #y2026 #2026-9-23-18h00
+#edition #ia #orelien #textstat #y2026 #2026-9-23-18h00

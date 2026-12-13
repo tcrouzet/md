@@ -75,4 +75,4 @@ Tu ouvres des perspectives à tous ceux qui rêvent d’écrire et n’y parvien
 
 J’ai une prière à te soumettre. Si tu as écrit avec les IA, explique-nous ta méthode. C’est dans la maîtrise des outils d’aujourd’hui que tu es un caïd. [Tu déclares](https://www.liberation.fr/culture/livres/lia-a-ete-utilisee-dans-lecriture-du-roman-de-thelyson-orelien-annonce-son-editeur-canadien-20261021_NRWJZZYDHZFPVNC4OFTP4C3FLU/) : « Le livre a été écrit par moi, ce n’est pas comme si c’est l’IA qui l’a écrit. » Tu ajoutes : « présentement je ne pense pas que ma parole vaille quelque chose. » Au contraire, tu as beaucoup à nous apprendre.
 
-#edition #ia #y2026 #2026-10-22-19h00
+#edition #ia #orelien #y2026 #2026-10-22-19h00
