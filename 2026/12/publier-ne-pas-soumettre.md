@@ -38,7 +38,7 @@ J’ai donc contacté cinq éditeurs de mes connaissances, et plus le temps a pa
 Je vous raconte ce que j’ai éprouvé, ni une vérité ni une généralité, mais, pour en avoir parlé avec d’autres auteurs, mon expérience n’est pas hors norme. Le problème s’explique simplement :
 
 * Surproduction du côté des auteurs (et c’est très bien).
-* Augmentation exponentielle des soumissions chez les éditeurs, certains fermant leur service manuscrit.
+* Augmentation exponentielle des soumissions chez les éditeurs, certains ferment leur service manuscrit.
 * Les éditeurs se sentent en position de force, ce qui les déconnecte de la vie des auteurs (comme les politiciens sont souvent déconnectés de la vie des citoyens).
 * Dans le même temps, les ventes dans le rayon littérature ne sont pas au beau fixe, ce qui pousse les éditeurs à la prudence même s’ils publient de plus en plus (une industrie qui choisit la fuite en avant).
 * On a donc une double crise, du côté des créateurs et du côté des éditeurs. Cette crise est toxique et pollue nos relations.
