@@ -98,7 +98,7 @@ Ce premier chapitre était encore loin de comprendre l’entière série de crim
 
 Et c’est ainsi que se termine le premier chapitre de notre aventure, dans un dessein où les limites entre le bien et le mal se brouillent, où le courage d’un homme est mis à l’épreuve, où un simple détective se trouve plongé au cœur d’un labyrinthe de mystères plus épineux les uns que les autres.
 
-Dès lors, Jules Duval savait qu’il allait être embarqué dans une enquête comme aucune autre auparavant, une enquête dont l’enjeu n’était rien moins que le destin de la ville qui le tenait si profondément en son cœur. Mortellement sérieux, il reprit son pas alerte, s’enfonçant plus profondément dans le mystère qui s’étalait devant lui, sous l’œil rouge incandescent de la "Lune Sanglante".
+Dès lors, Jules Duval savait qu’il allait être embarqué dans une enquête comme aucune autre auparavant, une enquête dont l’enjeu n’était rien moins que le destin de la ville qui le tenait si profondément en son cœur. Mortellement sérieux, il reprit son pas alerte, s’enfonçant plus profondément dans le mystère qui s’étalait devant lui, sous l’œil rouge incandescent de la "Lune Sanglante".
 
 #### 2
 
@@ -252,7 +252,7 @@ Chapitre 8: Maya dépasse sa peur du noir pour sauver ses amis
 
 Chapitre 9: Dénouement des mystères et résolution de l’énigme de la disparition
 
-Chapitre 10: Maya et les autres jeunes s’échappent du manoir, transformés par l’expérience
+Chapitre 10: Maya et les autres jeunes s’échappent du manoir, transformés par l’expérience
 
 #### 1
 
@@ -276,7 +276,7 @@ Maya observe le chaos qui règne autour d’elle et sent l’urgence de trouver 
 
 Alors que la tension ne cesse de monter, une dispute éclate entre deux membres du groupe, révélant des tensions inexprimées. Maya réalise que non seulement ils doivent affronter les dangers extérieurs, mais aussi les conflits internes qui menacent de mettre en péril leur survie.
 
-Déterminée à empêcher que la situation ne dégénère davantage, Maya prend les devants pour calmer les esprits et rallier le groupe autour d’un objectif commun : découvrir la vérité cachée dans les entrailles du manoir.
+Déterminée à empêcher que la situation ne dégénère davantage, Maya prend les devants pour calmer les esprits et rallier le groupe autour d’un objectif commun : découvrir la vérité cachée dans les entrailles du manoir.
 
 #### 3
 
