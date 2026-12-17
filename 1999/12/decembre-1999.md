@@ -1,7 +1,5 @@
 # Décembre 1999
 
-![Décembre 1999](_i/cover-1999-dec.png)
-
 ### Samedi 4, Paris
 
 Dylan Thomas écrit à peu près : « Un poète ne boit pas quand il écrit, mais le reste du temps. »
