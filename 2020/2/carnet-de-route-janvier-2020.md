@@ -1,6 +1,6 @@
 # Janvier 2020
 
-### Mercredi 1er, Balaruc
+### Mercredi 1<sup>er</sup>, Balaruc
 
 L’année commence dans la clarté avec l’impératif d’explorer cette transparence.
 
