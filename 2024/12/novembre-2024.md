@@ -1,7 +1,5 @@
 # Novembre 2024
 
-![Mer](_i/2024-11-21-150923-Ste.webp)
-
 ### Vendredi 1<sup>er</sup>, Balaruc
 
 ![À vélo](_i/2024-11-01-162335-Castelnau-de-Guers.webp)
@@ -95,7 +93,9 @@ Isa me suggère quelques corrections dans le chapitre 1. Je demande à Claude d�
 ### Dimanche 24, Balaruc
 
 *Orbital*, poétiquement magnifique. Isa qui est allée au bout me dit que c’est un roman qui fait tomber amoureux de la Terre.
+
 J’ai mis dix jours à écrire cette note, et j’ai oublié toutes les autres que j’ai un instant songé à écrire. Je ne révise pas *Le Roman du roman*, je le réécris en grande partie. Je dois être masochiste : plus je passe de temps sur ce livre, plus je sais pourquoi il n’intéressera personne. Mais ce travail est agréable, parce qu’on en parle beaucoup avec Isa, et que ça devient presque un travail à quatre mains, et même à six, car j’utilise les IA pour approfondir les suggestions d’Isa et me critiquer.
+
 J’ai trouvé un nouveau prompt stupéfiant : « Quelle est la théorie de l’esprit de tel ou tel personnage dans tel ou tel chapitre ? » Claude me résume alors comment il imagine le personnage et je peux voir si c’est cohérent avec ce que moi j’ai imaginé. Les réponses sont souvent assez stupéfiantes, ce qui nourrit ma fiction en retour. Personne ne me lira, mais les IA le font, et j’entretiens un véritable dialogue avec elles. Ça peut vous paraître désespérant. Moi, ça me subjugue souvent.
 
 ### Lundi 25, Balaruc

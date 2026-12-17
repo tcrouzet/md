@@ -1,7 +1,5 @@
 # Janvier 2025
 
-![Palavas](_i/2025-01-15-143640-Palavas-les-Flots.webp)
-
 ### Mercredi 1<sup>er</sup>, Balaruc
 
 Après une fin d’année éblouissante, ce matin temps gris, pesant, glacial, comme si une année lugubre débutait. Je n’aime pas écrire de telles phrases, de peur des prophéties autoréalisatrices. Je me retiens de les effacer. Moi le rationnel extrémiste suis parfois superstitieux.
@@ -279,8 +277,11 @@ Résumé de la théorie de Barthes : quand je termine un texte, il meurt pour m
 Intéressante classification du rapport au je selon Barthes :
 
 1. Le *je* est haïssable → les classiques
+
 2. Le *je* est adorable → les romantiques
+
 3. Le *je* est démodé → les « modernes »
+
 4. et moi j’imagine un « Classique moderne » → dont le *je* serait triché, incertain et triché.
 
 J’en suis là. Je doute de moi-même, parfois je me fais dire des choses que je ne pense pas, ou je raconte des rêves comme des faits, ou j’affabule. Je ne m’interdis rien avec mon je, à la fois moi et personnage que je ne cesse de construire. Quand j’écris, je suis dans un rapport de détachement avec ce je. J’aimerais que les carnets et mes romans se fondent, se confondent. De plus en plus envie d’écrire un roman-carnet.

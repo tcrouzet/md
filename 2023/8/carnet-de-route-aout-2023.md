@@ -1,10 +1,9 @@
 # Août 2023
 
-![Luzech](_i/IMG_2989.webp)
-
-### Mardi 1er, Maillardou
+### Mardi 1<sup>er</sup>, Maillardou
 
 Quand je demande à ChatGPT ou Claude de me réécrire, et qu’ils me comprennent de travers, je me dis que je n’étais pas clair, que des humains m’auraient mal interprété. Est-ce une bonne analyse ? Peut-être je devrais écrire uniquement des textes qui font dérailler les IA. Peut-être que les IA les plus bêtes sont les meilleures juges quant à la clarté d’un texte.
+
 ![Biron](_i/IMG_2924.webp)
 
 ![Montpazier](_i/IMG_2927.webp)
@@ -64,6 +63,8 @@ Je me suis contenté de relever des approximations dans la trace, des passages �
 ![Luzech](_i/IMG_2980.webp)
 
 ![Luzech](_i/IMG_2988.webp)
+
+![Luzech](_i/IMG_2989.webp)
 
 ### Mercredi 9, Balaruc
 

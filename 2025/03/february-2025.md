@@ -1,7 +1,5 @@
 # Février 2025
 
-![Balaruc](_i/2025-02-24-180314.webp)
-
 ### Samedi 1<sup>er</sup>
 
 ![Saint Loup](_i/2025-02-01-104436-Argelliers.webp)

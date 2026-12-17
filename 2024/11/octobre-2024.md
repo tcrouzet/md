@@ -1,7 +1,5 @@
 # Octobre 2024
 
-![16h](_i/2024-10-27-165631-lamaison.webp)
-
 ### Vendredi 4, Montpellier
 
 J’attends Isa en terrasse du café du centre anticancer de Montpellier. Des perfusés en train de fumer, des taxis en train de fumer, des accompagnateurs en train de fumer. Je n’ai jamais rien vu d’aussi surréaliste. Ou si, quand je vois des gens dans leur SUV alors que la planète étouffe. Une humanité de dingue.
@@ -175,6 +173,8 @@ J’ai passé ma vie à écrire des livres qui n’intéressent personne ou pres
 Je suis devenu un vieux sans valeur pour la chaîne du livre. Un canasson qui n’a plus la moindre chance d’emporter une course. Faut que je regarde les choses en face. Il ne me reste plus que l’autopublication. Un truc ridicule pour se prétendre libre alors que c’est la preuve qu’on n’intéresse personne. Seuls les aveugles ne l’admettent pas. C’est l’humeur du soir. Demain, je penserai le contraire, mais ces pensées me traversent souvent, de plus en plus souvent. Je ne peux pas les nier. Je les écris pour les fixer dans toutes leurs dépressions et trouver, peut-être, la force de les dépasser.
 
 ![17h](_i/2024-10-27-175337-lamaison.webp)
+
+![16h](_i/2024-10-27-165631-lamaison.webp)
 
 ### Lundi 28, Balaruc
 

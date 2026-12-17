@@ -1,8 +1,6 @@
 # Juin 2023
 
-![L'orage](_i/IMG_2430.webp)
-
-### Jeudi 1er, Balaruc
+### Jeudi 1<sup>er</sup>, Balaruc
 
 J’ouvre mon fils de news et [un article m’illumine](https://www.sciencealert.com/we-may-have-misunderstood-precisely-what-makes-our-brains-tick). Des chercheurs ont découvert que la topologie du cerveau déterminait sa fonction plus que le détail des interconnexions entre les différentes zones. Ils ont comparé leur modèle topologique au modèle classique, avec des zones par fonction, et obtenu de bien meilleurs résultats prédictifs. Comme la forme et la structure du violon donne la note, et non seulement la fréquence de vibration de la corde en un point, le cerveau serait une sorte de mare où des gouttes tombent et provoquent des vaguelettes qui interagissent en rebondissant sur les berges. La forme détermine la fonction. Une idée essentielle en art.
 
@@ -93,6 +91,8 @@ ChatGPT écrit/réécrit comme je le lui demande, parfois pousse le bouchon un p
 Quand je m’en vais faire du vélo seul, je me raconte des histoires. Je me dirige vers le nord, vers le ciel noir. À une vingtaine de kilomètres, une muraille verticale barre l’horizon. Je m’imagine en chasseur d’orage. Le tonnerre gronde. La lumière est sublime. Mais je n’ai pas envie de me faire rincer, je voudrais rester à la frontière de la tourmente. Il fait de plus en plus sombre. Quelques gouttes éparses, puis à l’approche de Montagnac, c’est le déluge. J’enfile mon coupe-vent et poursuis. Je n’y vois qu’à quelques mètres. Quand j’arrive à Montagnac, les rues se transforment en torrent. L’eau monte à la hauteur de mon pédalier. Je m’arrête sous un porche. Les gens sortent sur leur devant de porte pour regarder la pluie tomber. Le tonnerre gronde toujours. Je commence à avoir froid, alors je me remets à pédaler sous les trombes d’eau. Je grimpe vers le plateau pour m’échapper des ruisseaux en crue. Après la nationale 113, je suis en terrain miné. Les éclairs déchirent le ciel. Un. Deux. La décharge fend l’air et frappe non loin. J’ai la trouille. Je pédale de toutes mes forces entre les éclairs. Bientôt l’orage s’éloigne, mais pas la pluie. Je ne retrouve le sec qu’à un kilomètre de la maison, où il fait grand soleil.
 
 ![L’orage](_i/IMG_2432.webp)
+
+![L'orage](_i/IMG_2430.webp)
 
 ### Mardi 13, Balaruc
 

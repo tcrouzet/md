@@ -1,8 +1,6 @@
 # Novembre 2023
 
-![Frontignan, 14/11](_i/IMG_3832.webp)
-
-### Mercredi 1er, Balaruc
+### Mercredi 1<sup>er</sup>, Balaruc
 
 Les réseaux sociaux ne supportent pas le vide, le silence, l’absence, encore moins la sagesse. Il faudrait un réseau des absents, des silencieux.
 
@@ -131,6 +129,8 @@ Pour promouvoir un roman, créer une app avec le texte. Offrir aux lecteurs la p
 ![Vic](_i/IMG_3824-scaled.webp)
 
 ![Frontignan](_i/IMG_3827-scaled.webp)
+
+![Frontignan, 14/11](_i/IMG_3832.webp)
 
 ### Mercredi 15, Balaruc
 

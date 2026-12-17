@@ -1,7 +1,5 @@
 # Mars 2024
 
-![Dardagny](_i/IMG_5199.webp)
-
 ### Vendredi 1<sup>er</sup>, Balaruc
 
 Je commence le mois dans l’euphorie de lancer [Genlog](https://genlog.tcrouzet.com/). Personne n’en verra l’intérêt, mais je n’ai aucun doute de l’importance de la chose, comme une démonstration de l’irrésistible avancement du monde à vitesse supersonique.

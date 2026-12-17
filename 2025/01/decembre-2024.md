@@ -1,7 +1,5 @@
 # Décembre 2024
 
-![Soir](_i/2024-12-27-171037-lamaison.webp)
-
 ### Dimanche 1<sup>er</sup>, Balaruc
 
 [Brian Doyle](https://www.themarginalian.org/2024/11/24/brian-doyle-humility-love/) : « We are all largely solitary, and spend whole lifetimes digging tunnels toward each other, do we not? » Résumé de notre vie : nous sommes des vers de terre solitaires creusant des tunnels vers d’autres vers solitaires.

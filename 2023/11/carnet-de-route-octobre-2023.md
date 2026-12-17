@@ -1,10 +1,9 @@
 # Octobre 2023
 
-![Sète](_i/IMG_3629.webp)
-
-### Dimanche 1er, Balaruc
+### Dimanche 1<sup>er</sup>, Balaruc
 
 [Jérôme Leroy se moque gentiment des joggers qui passent devant lui pendant qu’il lit sur un banc.](https://www.facebook.com/cornelius.rouge/posts/pfbid02e5aLjCRUaxAtHMCKugkfZGJ7qX9sj4N9FjGQBfTXk5H5HaGBvVY27DsExktxwumPl) Il oublie un détail : celui qui court gagne de l’énergie pour quand il ne court pas, et il peut l’utiliser pour lire, écrire, rêver… Mais celui qui n’a jamais couru, ou fait un autre sport d’endurance, ne peut pas comprendre cette subtilité. C’est un paradoxe, mais faire du sport me donne plus de temps pour vivre, là, tout de suite (sans même parler du plaisir de faire du sport). On a tout à gagner à se bouger les fesses.
+
 ![La Pointe](_i/IMG_3582.webp)
 
 ![La Pointe](_i/IMG_3584.webp)
@@ -245,7 +244,7 @@ J’ai créé un compte [crouzet.bsky.social](https://bsky.app/profile/crouzet.b
 
 ### Vendredi 27, Balaruc
 
-Poussé par un copain, j’envoie mon manuscrit à un premier éditeur. Extraits de mon mail : « *Le Code Houellebecq* est un roman sur les IA, écrit avec les IA (mais pas par les IA). (...) Le sujet du roman est de la plus haute importance (et urgence). Il s’agit du grand remplacement des humains par les machines, avec un focus sur le monde de l’édition. « Pour obtenir le prix Goncourt 2025, un éditeur ambitieux demande à Zola, une IA, de lui écrire son livre de la rentrée. » (...) Le pitch initial était sensiblement différent : « En panne d’inspiration, Michel Houellebecq demande à Zola, une IA, d’écrire son prochain roman. » Je compte reprendre le texte en ce sens. »
+Poussé par un copain, j’envoie mon manuscrit à un premier éditeur. Extraits de mon mail : « *Le Code Houellebecq* est un roman sur les IA, écrit avec les IA (mais pas par les IA). (…) Le sujet du roman est de la plus haute importance (et urgence). Il s’agit du grand remplacement des humains par les machines, avec un focus sur le monde de l’édition. « Pour obtenir le prix Goncourt 2025, un éditeur ambitieux demande à Zola, une IA, de lui écrire son livre de la rentrée. » (…) Le pitch initial était sensiblement différent : « En panne d’inspiration, Michel Houellebecq demande à Zola, une IA, d’écrire son prochain roman. » Je compte reprendre le texte en ce sens. »
 
 ### Samedi 28, Balaruc
 
@@ -258,6 +257,7 @@ Depuis que Pierre m’a dit non, je suis plus tranquille, je redeviens moi-même
 ### Dimanche 29, Balaruc
 
 ![Auteur inconnu](_i/artistVSia.webp)
+
 [Un artiste pêche et met ses poissons dans un sceau. Une IA arrive et vient pêcher dans son sceau.](https://www.facebook.com/xavier.besse/posts/pfbid02oqQg8vNYXknGQz3u9gHQAWogBK7oLX6oNnbvvoccpXXVWqxTVKMNZWXGhntedPgQl) Cette illustration exprime ce que la plupart des gens pensent. Mais un commentateur joue avec l’image. À la place d’une IA, un deuxième artiste arrive qui pêche dans le sceau du premier, puis un troisième, et ainsi de suite, avant qu’éventuellement une IA arrive et ne fasse pas autre chose. La seule différence : elle est plus rapide, infatigable. C’est ça qui fiche la trouille à beaucoup, alors que ça m’ébouriffe le cerveau. Une autre illustration postée sur le fil montre des artistes pêchant dans les sceaux d’IA qui elles-mêmes pêchent dans ceux des artistes. Nous vivons un brassage extraordinaire ou les limites de qui fait quoi se brouillent. Nous devrions nous en réjouir. Mettre notre ego de côté. Prendre tout cela, le démultiplier avec passion. Je vois surgir des arguments religieux pour défendre l’artiste qui irait chercher son inspiration auprès du divin. Il y a une grande trouille chez beaucoup de gens. Utiliser les IA comme nous sommes des millions à le faire devient presque une provocation.
 
 ### Lundi 30, Balaruc

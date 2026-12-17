@@ -1,8 +1,6 @@
 # Juillet 2023
 
-![Salagou](_i/IMG_2581.webp)
-
-### Samedi 1er, Balaruc
+### Samedi 1<sup>er</sup>, Balaruc
 
 Depuis trois jours, à cause d’un tournage à la maison, je dors chez ma mère, dehors, sur la terrasse, devant ma chambre d’adolescent, et même de plus tard. La fameuse chambre où je coinçais la porte avec une chaise de peur que mon père surgisse au milieu de la nuit.
 
@@ -23,6 +21,8 @@ Je parcours mes photos de juin avec un pincement au cœur, comme si j’étais i
 ![La-Tour-Sur-Orb](_i/IMG_2552.webp)
 
 ![Salagou](_i/IMG_2588.webp)
+
+![Salagou](_i/IMG_2581.webp)
 
 ### Lundi 3, Balaruc
 

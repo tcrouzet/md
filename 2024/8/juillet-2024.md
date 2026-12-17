@@ -1,7 +1,5 @@
 # Juillet 2024
 
-![David Hockney en Auvergne](_i/hockney.webp)
-
 ### Lundi 1<sup>er</sup>, Balaruc
 
 L’universalité du cancer me saute aux yeux quand je patiente dans le hall de l’hôpital Val d’Aurelle.
@@ -115,6 +113,8 @@ Je n’y pensais pas avant d’écrire la date en haut de cette entrée, mais c�
 ![Mécanique](_i/2024-07-23-143202-Saint-Donat-Tremouille.webp)
 
 ![Mécanique](_i/2024-07-23-143219-Saint-Donat-Tremouille.webp)
+
+![David Hockney en Auvergne](_i/hockney.webp)
 
 ### Mercredi 24, Balaruc
 

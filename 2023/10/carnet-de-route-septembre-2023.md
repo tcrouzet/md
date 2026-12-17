@@ -1,7 +1,5 @@
 # Septembre 2023
 
-![Miracle du soir](_i/IMG_3230.webp)
-
 ### Samedi 2, Paris
 
 ![Bois de Vincennes](_i/IMG_3051.webp)

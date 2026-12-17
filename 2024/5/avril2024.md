@@ -1,7 +1,5 @@
 # Avril 2024
 
-![Nizas](_i/2024-04-16-162136-Nizas.webp)
-
 ### Lundi 1<sup>er</sup>
 
 ![Sète](_i/2024-04-01-123755-Sete.webp)

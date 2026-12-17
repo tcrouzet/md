@@ -1,10 +1,9 @@
 # Février 2024
 
-![Régate](_i/IMG_4681.webp)
-
 ### Jeudi 1<sup>er</sup>, Balaruc
 
 Les copains artistes qui lisent mon journal ne s’inquiètent pas de me voir me torturer, contrairement aux autres copains. Mon journal n’est pas toujours enthousiaste ni enthousiasmant, mais je ne peux pas l’édulcorer plus que je le fais déjà.
+
 ![Matin](_i/IMG_4617.webp)
 
 ### Vendredi 2, Balaruc
@@ -174,6 +173,7 @@ Je lis les pensées de beaucoup d’auteurs : « Moi, j’écris avec mes trip
 ---
 
 J’écris quelques lignes du *Jardin de l’Éternité.*
+
 ### Mardi 20, Balaruc
 
 Bilan de l’autolancement du *Le Code Houellebecq* : 267 ebooks, 3 papiers, un commentaire élogieux sur Amazon (dont j’ai la pudeur de ne pas me gargariser sur les réseaux). Ainsi va la vie de la plupart des livres. Je n’en souffre pas du moment que je regarde vers l’avenir. L’écriture est toujours un plaisir et je devrais me contenter d’écrire.

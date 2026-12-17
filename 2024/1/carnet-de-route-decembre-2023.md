@@ -1,7 +1,5 @@
 # Décembre 2023
 
-![Tignes](_i/IMG_4173.webp)
-
 ### Vendredi 1<sup>er</sup>, Balaruc
 
 Le coup de génie de Frank Herbert : l’invention du [Jihad butlérien](https://fr.wikipedia.org/wiki/Jihad_butl%C3%A9rien). Wikipédia : « Jihad (guerre sainte) appelée des vœux de Serena Butler afin de combattre la suprématie des « machines pensantes » — un terme collectif pour les ordinateurs et l’intelligence artificielle de toute nature — qui ont asservi l’Humanité, il aboutit à leur interdiction pure et simple : toutes les analyses de données sont par la suite effectuées par des humains spécialisés, les mentats. »
