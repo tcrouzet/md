@@ -1,7 +1,5 @@
 # Novembre 2020
 
-![Novembre](_i/IMG_5136.webp)
-
 ### Lundi 2, Balaruc
 
 Je prends du plaisir à écrire mes récits à vélo, comme si j’avais trouvé une forme, un ton, je fais du Crouzet sans me poser de question. Je suis si loin de tout ce que j’avais imaginé produire. Mon grand œuvre se transforme en quelque chose qui frise le minimalisme, et ça me contente parce que ma vie s’y engage, de mon cerveau à mon corps, pas l’un sans l’autre. Dois-je me contenter de ces récits ou me lancer dans une œuvre parallèle, mais qui ne pourra qu’adopter la même forme ? Je ne sais toujours pas, j’esquive depuis la fin du livre sur mon père.
@@ -55,11 +53,17 @@ Nous pédalons en cachette, dans la nuit et la lumière de nos phares. Impressio
 Novembre nous envoie des journées d’octobre, avec une douceur étonnante et des éblouissements qui se terminent en apothéose. Quand j’étais gamin, novembre signait l’entrée dans l’hiver, avec de grands coups de vent du nord, des nuées d’étourneaux pressés de regagner l’Afrique, un spectacle que ne j’ai plus vu depuis des années. La dernière fois, c’était à Rome comme je le raconte dans *Le Peuple des connecteurs*.
 
 ![Novembre](_i/IMG_5058.webp)
+
 ![Novembre](_i/IMG_5064.webp)
+
 ![Novembre](_i/IMG_5072.webp)
+
 ![Novembre](_i/IMG_5101.webp)
+
 ![Novembre](_i/IMG_5120.webp)
+
 ![Novembre](_i/IMG_5136.webp)
+
 ![Novembre](_i/IMG_5147.webp)
 
 ### Mercredi 11, Balaruc
@@ -67,6 +71,7 @@ Novembre nous envoie des journées d’octobre, avec une douceur étonnante et d
 Parfois je regrette de ne pas être enfermé dans la littérature, de ne pas vivre uniquement dans les livres pour en écrire d’autres. Je suis enfermé dans la vie, pris par son flux, et peut-être est-ce la seule façon d’écrire des livres qui parleront à l’avenir, et qui pour commencer me parlent à moi dans le moment de leur écriture.
 
 ![Ça pousse dans le jardin](_i/IMG_5149.webp)
+
 ![Depuis la maison](_i/IMG_5155.webp)
 
 ### Vendredi 13, Balaruc
@@ -106,12 +111,19 @@ Je m’émerveille de chez moi, je m’éveille de ma chance, je n’ai plus d�
 Il y a dans la vallée de Markan une grotte qui mène dans une autre vallée où aucune route ne mène, et seulement des sentiers pour qui sait les suivre. Pas besoin d’en dire davantage, l’histoire est terminée.
 
 ![Le jardin colonisé](_i/IMG_5193.webp)
+
 ![Soir](_i/IMG_5207.webp)
+
 ![Sète](_i/IMG_5208.webp)
+
 ![Rose](_i/IMG_5222.webp)
+
 ![Sète](_i/IMG_5231.webp)
+
 ![Balaruc](_i/IMG_5233.webp)
+
 ![Zoom Pyrénées](_i/P1110198.webp)
+
 ![Zoom Balaruc](_i/P1110206.webp)
 
 ### Mercredi 18, Balaruc
@@ -157,7 +169,9 @@ Toujours éberlué par le premier soleil qui entre dans ma chambre, qui ambre le
 Une commentatrice attire mon attention vers une belle citation de Char : « Un poète doit laisser des traces de son passage, non des preuves. Seules les traces font rêver. » À méditer pour mon activité de traceur. Je trouve d’autres citations. Jacques Derrida : « Une trace ineffaçable n’est pas une trace. » William Blake : « La culture trace des chemins droits, mais les chemins tortueux sans profit sont ceux-là même du génie. »
 
 ![À vélo](_i/IMG_5343.webp)
+
 ![À vélo](_i/IMG_5368.webp)
+
 ![À vélo](_i/IMG_5372.webp)
 
 ### Dimanche 22, Balaruc
@@ -167,6 +181,7 @@ Une commentatrice attire mon attention vers une belle citation de Char : « Un
 ### Lundi 23, Balaruc
 
 ![L’étang](_i/IMG_5407.webp)
+
 ![Mèze](_i/IMG_5418-1.webp)
 
 ### Mercredi 25, Balaruc
@@ -174,7 +189,9 @@ Une commentatrice attire mon attention vers une belle citation de Char : « Un
 Je publie [un long article sur mains/aérosols](../11/covid-point-sur-la-polemique-mains-aerosols.md), trois jours de travail acharné, une documentation menée sur plusieurs semaines. Sur les réseaux sociaux, davantage de gens le critiquent et likent les critiques que de gens qui le lisent. Ou quand on bascule dans la croyance. Comment alors discuter, avancer ? J’écris parce que je doute, parce que je cherche où je me trompe, on me répond avec des croyances, des certitudes. Je vis dans un monde de plus en plus étrange, de plus en plus dérangeant, comme si je le sentais glisser sous moi, m’échapper, et s’échapper à lui-même.
 
 ![Par erreur](_i/IMG_5477.webp)
+
 ![À vélo](_i/IMG_5505.webp)
+
 ![Soir](_i/IMG_5521.webp)
 
 ### Vendredi 27, Balaruc
@@ -196,8 +213,11 @@ Un journal est un aller-retour entre les dimensions de l’existence, il se nour
 Rien n’oblige toutefois, et par chance. Je n’écris pas de poésie ou de théâtre, ces formes ne me conviennent pas. Je suis tombé dans le journal avant même de me vouloir écrivain, avant même d’avoir lu des journaux d’écrivain. Telle a toujours été ma pente et je comprends que pour d’autres la leur les mène ailleurs. Il n’y a pas UNE forme littéraire supérieure aux autres (ça serait le comble du platonisme).
 
 ![Midi](_i/IMG_5535.webp)
+
 ![À vélo](_i/IMG_5556.webp)
+
 ![À vélo](_i/IMG_5558.webp)
+
 ![Abbaye de Valmagne](_i/IMG_5576.webp)
 
 ### Samedi 28, Balaruc

@@ -1,7 +1,5 @@
 # Janvier 2017
 
-![En feu](_i/feuc.webp)
-
 ### Lundi 1er, Monts sur Guesnes
 
 ![](_i/20170101_1.webp)

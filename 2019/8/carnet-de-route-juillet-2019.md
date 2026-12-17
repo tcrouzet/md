@@ -1,7 +1,5 @@
 # Juillet 2019
 
-![Couchant](_i/P1090858.webp)
-
 ### Lundi 1er, Balaruc
 
 Un copain libraire m’écrit au sujet de *[Mon père, ce tueur](../../page/mon-pere-ce-tueur)* : « C’est très fort, parfois très dur, et c’est aussi touchant. C’est sincère, bien mené et bien écrit, ce qui ne gâche rien ! »
@@ -109,7 +107,9 @@ Quand ma première lecture de la journée est [« Les designers peuvent faire e
 Des auteurs parlent merveilleusement de la Littérature, me donnent envie de lire des dizaines de livres, mais ils sont incapables d’éveiller mon envie pour autre chose, et à ce titre quelle littérature peuvent-ils eux-mêmes produire, sinon une littérature qui se regarde le nombril ? J’ai trop perdu de temps à tenir des discours formels.
 
 ![Sète](_i/P1090784.webp)
+
 ![Balaruc](_i/P1090790.webp)
+
 ![À vélo](_i/IMG_5501.webp)
 
 ### Jeudi 11, Balaruc
@@ -121,6 +121,7 @@ Reste que le texte peut avoir un pouvoir immédiat, comme quand je suis sur le v
 ---
 
 ![L’île au trésor](_i/P1090802.webp)
+
 *Reprendre le temps.* J’écris cette légende sous la photo que je poste en m’installant au bord de l’étang, au bout d’un chemin invisible, qui se termine sur un tapis d’algues noires, à l’ombre d’un bouquet de roseaux. Un peu plus loin quelques rochers ocres, mes îles au trésor de quand j’étais enfants, aux pieds d’une petite falaise argileuse plantée de tamaris. Sur l’autre rive, les collines de Bouzigues, déchirées par la lèvre sanglante d’une carrière, plus loin, une ligne d’éoliennes, leurs pâles indolentes orientées au sud. Les roseaux frétillent dans mon dos, des sternes filent au raz de l’eau. J’ai situé ici un de mes romans de jeunesse, jamais publié, roman autobiographique. Avec *[Mon père, ce tueur](../../page/mon-pere-ce-tueur)*, j’en suis revenu à mon point de départ.
 
 Qu’est-ce qui me rend heureux ? Être là, par une douce matinée d’été, avant que la chaleur ne soit trop lourde, regarder le lointain sans but, écouter un avion invisible, renifler l’odeur parfois insistante des algues en putréfaction, noter mes sensations, non pas pour m’en souvenir, mais pour que les mots leur donnent plus de force.
@@ -174,10 +175,13 @@ Ce n’est pas en regardant une vidéo au bord de la mer que j’éprouverais un
 La littérature désormais est faite pour l’extérieur, là où les autres médias sont moins adroits qu’elle. Elle est faite pour aiguillonner, pour éveiller, pour initier. Mais qui prend le temps ? Je m’en fiche, j’écris pour ceux qui prennent le temps de vivre. Je ne me sens pas capable de réveiller les mourants, et je répugne à écrire des livres d’assassin.
 
 ![Le ponton](_i/P1090810.webp)
+
 ![Le voilier rouge](_i/P1090813.webp)
+
 *Après-midi d’un écrivain* de Peter Handke, première phrase : « Depuis l’époque où il avait vécu, presque une année durant, avec l’idée que la langue désormais lui manquait, chaque phrase était devenue pour l’écrivain un évènement, pourvu qu’il y sentît le sursaut possible d’une suite. » Plus loin « Chaque mot (…) le faisait respirer largement et le reliait au monde avec une force nouvelle. »
 
 ![À vélo, Bellevue](_i/IMG_5511.webp)
+
 ![À vélo, Bellevue](_i/IMG_5513.webp)
 
 ### Samedi 13, Balaruc
@@ -215,6 +219,7 @@ Tout le monde se donne le droit de juger en ligne et de faire mal, car celui jug
 ### Jeudi 18, Pézénas
 
 ![Porte](_i/IMG_5547.webp)
+
 ![Hôtel de Lacoste](_i/IMG_5559.webp)
 
 ### Vendredi 19, Balaruc
@@ -232,6 +237,7 @@ Tracer, m’obsède. Je veux éplucher le territoire, en parcourir les méandres
 Idée d’un texte romanesque qui serait inspirée d’une histoire vécue par la sœur d’un ami. Elle a la quarantaine quand elle apprend qu’elle a un cancer et que son mari la quitte après l’avoir trompée durant des années. Elle tombe alors éperdument amoureuse d’un collègue de travail avec qui elle vivra avec passion les deux dernières années de sa vie. Le temps des horloges n’a aucun lien avec le temps vécu, avec le temps psychologique. On peut vivre jusqu’au bout. Cette histoire bouleversante et belle nous incite à vivre, à aimer, à nous enthousiasmer. Je pourrais interroger les acteurs de cette aventure, la reconstituer, la réinventer pour en retenir ce qui nous parlerait à tous. Ce pourrait être un texte d’après *[Mon père, ce tueur](../../page/mon-pere-ce-tueur)*, dont j’apprends qu’un libraire indépendant en fera son roman de la rentrée, ce qui pourrait paraître anecdotique vu le nombre de libraires en France, mais qui signifie pour moi que ce libraire aime mon texte et a envie de le faire aimer à ses clients.
 
 ![À vélo](_i/IMG_5567.webp)
+
 ![À vélo, Bellevue](_i/IMG_5574.webp)
 
 ### Samedi 20, Balaruc
@@ -327,6 +333,7 @@ J’ai lu *La Grande Beune* de Michon, beau texte sur le désir, un texte bref a
 ### Dimanche 28, Montpellier
 
 ![Rue du Musée](_i/E69F6D8C-088B-4E5D-82C5-7BE7735C6335.webp)
+
 ![Silence du midi](_i/IMG_5641.webp)
 
 ### Lundi 29, Balaruc
@@ -340,7 +347,5 @@ Idée d’un gros livre où le texte serait flouté sauf à de rares moments, la
 ---
 
 Un homme envoie tous les jours une carte postale à une femme, elle ne les lit pas, les jette à la poubelle. Et puis, un jour, les envois cessent et elle s’inquiète, part à sa recherche.
-
-
 
 #carnets #y2019 #2019-8-1-6h36

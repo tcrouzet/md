@@ -1,13 +1,15 @@
 # Février 2020
 
-![Soir](_i/P1100867.webp)
-
 ### Samedi 1er, Balaruc
 
 Il est étonnant que certaines personnes se limitent même dans leur plaisir, se contentent d’une normalité fade et passent leur temps à s’enthousiasmer, criant ce qui n’est pas nécessaire puisque ce devrait être évident pour tous. Je me méfie des faux joyeux, un fond de méchanceté les habite. La lecture est alors le seul moyen de grandir et de prendre du recul en vivant d’autres vies, en se mettant à la place des personnages de roman, d’où la nécessité d’en écrire à chaque époque, une nécessité pas tant littéraire que thérapeutique.
+
 ![L’abbaye de Monceaux](_i/IMG_9057.webp)
+
 ![Soir](_i/IMG_9062.webp)
+
 ![Soir](_i/P1100868.webp)
+
 ![Soir](_i/IMG_9063.webp)
 
 ### Dimanche 2, TGV pour Genève
@@ -41,7 +43,9 @@ Soirée dans un salon, qui se veut inspiré de ceux du XVIIIe, un invité à l�
 Promenade dans les vignes, puis dans la ville, je retrouve un vieil ami avant de manger une traditionnelle fondue aux bains de Pâquis, et quand nous sortons, un vent glacial déboule des montagnes.
 
 ![La Croix-de-Rozon](_i/IMG_9110.webp)
+
 ![La Croix-de-Rozon](_i/IMG_9107.webp)
+
 ![Grue](_i/IMG_9135.webp)
 
 ### Jeudi 6, Genève
@@ -71,6 +75,7 @@ Didier s’est dédié aux autres. Plutôt que de partir en vacances la semaine 
 Je passe deux heures avec Alexandra, spécialiste des fake news. Elle joue à imaginer que le médecin chinois a été assassiné (alors qu’il est sans doute mort parce qu’il a reçu une charge virale trop grande). N’a-t-il pas été menacé par son gouvernement pour avoir fait courir des rumeurs ? Nous jouons pour détendre l’atmosphère.
 
 ![Genève](_i/IMG_9169.webp)
+
 ![Genève](_i/IMG_9173.webp)
 
 ### Samedi 8, Mèze
@@ -116,6 +121,7 @@ Je me sens un étranger parmi mes collègues écrivains, autant ignorant des new
 ### Dimanche 16, Niort
 
 ![Un fruit](_i/IMG_9253.webp)
+
 ![Les Halles](_i/IMG_9272.webp)
 
 ### Jeudi 20, Balaruc
@@ -129,6 +135,7 @@ Surprise de recevoir un mail d’un ancien du piton Gabriel qui se souvient trè
 ### Samedi 22, Marseillan
 
 ![À vélo](_i/IMG_9345.webp)
+
 ![À vélo](_i/IMG_9342.webp)
 
 ### Dimanche 23, Balaruc
@@ -174,6 +181,7 @@ Tout ça pour dire que si on ne gagne pas sa vie avec son travail, on n’est pa
 La publication numérique d’un journal suffit à le rendre contemporain, à en faire une forme littéraire d’aujourd’hui, parce ce que cette publication, qui implique la présence quasi en temps réel des lecteurs, en affecte le contenu. Je crois qu’il n’existe pas de forme plus présente alors même qu’elle utilise une structure ancienne. D’une certaine façon, les journaux se renouvellent de génération en génération parce que de génération en génération le temps change, son écoulement, sa perception, sa narrativité, et que la forme peut rester la même pour un résultat jamais semblable.
 
 ![Valras-Plage, à vélo](_i/IMG_9400-1.webp)
+
 ![Valras-Plage, à vélo](_i/IMG_9402.webp)
 
 #carnets #y2020 #2020-3-6-19h24

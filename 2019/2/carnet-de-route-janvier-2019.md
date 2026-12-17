@@ -1,7 +1,5 @@
 # Janvier 2019
 
-![Matin](_i/P1080470.webp)
-
 ### Mardi 1er, Weston
 
 J’oscille entre enthousiasme à l’idée de partir en exploration à vélo et le désir de fuir la Floride. Après cinq mois, je me demande toujours ce que je fiche là, d’autant plus quand les enfants se replient sur eux-mêmes, refusent ce que l’Amérique leur offre. Mais quelle Amérique ? La Floride n’est pas l’Amérique, la plupart des gens n’y parlent même pas anglais au quotidien.
@@ -23,6 +21,7 @@ Ce matin, je vais dans une boutique à Fort Lauderdale où j’espère pouvoir c
 Je rentre la tête en vrac. Pour me changer les idées, je m’en vais rouler. Il fait un temps limpide, 28, une légère brise sud-sud-est. Je baigne dans l’ambre tiède jusqu’au coucher du soleil avant de replonger dans mes chiffres.
 
 ![Couchant](_i/IMG_2787.webp)
+
 ![Couchant](_i/IMG_2812.webp)
 
 ### Vendredi 4, Weston
@@ -30,9 +29,13 @@ Je rentre la tête en vrac. Pour me changer les idées, je m’en vais rouler. I
 Toujours dans mes chiffres, dans mes géométries de vélo, à en perdre le sommeil. Puis je roule jusqu’à la tombée de la nuit. Les *levees* me lassent, besoin d’autre chose, d’autant que mes épaules souffrent à force d’encaisser les secousses du gravel. Me faut rouler avec une fourche télescopique pour les reposer. Je discute avec les futurs participants de l’HuRaCan. Quelques-uns ont décidé comme moi d’effectuer le raid en quatre ou cinq jours.
 
 ![Même pas peur](_i/P1080379.webp)
+
 ![Même pas peur](_i/P1080392.webp)
+
 ![Soir](_i/P1080398.webp)
+
 ![Soir](_i/P1080404.webp)
+
 ![Soir](_i/P1080409.webp)
 
 ### Samedi 5, Weston

@@ -1,7 +1,5 @@
 # Avril 2020
 
-![Walter](_i/P1100974.webp)
-
 ### Mercredi 1er, Balaruc
 
 Temps gris, froid, humide. Pas le courage de faire mes 20 km à vélo dans ce maudit cercle de 1 km autorisé. Je marche avec Isa. Mal au dos à rester trop assis, de vieilles pathologies se réveillent d’habitude chassées par le sport intensif.
@@ -73,7 +71,9 @@ Puis j’ai commencé à pédaler. [Pour rouler à 25 km/h, je devais dépenser 
 Pas envie de faire mon bilan météo ce soir. Pourtant, les chiffres n’ont jamais été aussi bons, on dirait que nous avons franchi le col.
 
 ![Moteur rouge](_i/IMG_0126.webp)
+
 ![Port Sutel](_i/IMG_0128.webp)
+
 ![Port Sutel](_i/IMG_0134.webp)
 
 ### Dimanche 5, Balaruc
@@ -141,6 +141,7 @@ Pourquoi j’écris ces articles sur le coronavirus et notre déplorable gestion
 Je termine *Des milliards de tapis de cheveux*, magnifique livre de SF de l’Allemand Andreas Eschbach (1995). Forme limpide, pas de héros, le lecteur doit se prendre en main de chapitre en chapitre, peinture pointilliste d’un univers terrifiant et mystérieux. Dénonciation du totalitarisme à travers un éloge de l’artisanat. Un livre universel, entre *Star Wars* et *Siddhartha*.
 
 ![Entrées maritimes](_i/IMG_0254-2.webp)
+
 ![Un hélico passe](_i/IMG_0275.webp)
 
 ### Lundi 13, Balaruc
@@ -166,6 +167,7 @@ Le geste qui sauve version anglaise se retrouve sur [un montage qui buzze](https
 Des touristes s’installent dans le mobil-home des voisins. Un couple avec deux enfants. D’où viennent-ils ? Je ne vais pas me transformer en délateur, la délation étant devenue un sport national, ce qui en dit long sur la santé mentale de notre pays.
 
 ![Walter](_i/P1100937.webp)
+
 ![Pédalo](_i/IMG_0312.webp)
 
 ### Mercredi 15, Balaruc
@@ -221,7 +223,9 @@ Le 3 février Didier m’a dit que les flacons de gels hydro-alcooliques étaien
 Je découvre que [la chancelière Merkel est une chimiste quantique](https://www.theatlantic.com/international/archive/2020/04/angela-merkel-germany-coronavirus-pandemic/610225/) alors que nous sommes gouvernés par des juristes, des littéraires, des fonctionnaires, des banquiers et des saltimbanques.
 
 ![Brume](_i/IMG_0413.webp)
+
 ![Walter](_i/IMG_0427.webp)
+
 ![Canadair](_i/IMG_0418.webp)
 
 ### Vendredi 24, Balaruc
@@ -255,7 +259,9 @@ J’en suis presque au bout d’*Adapter pour adopter*, du moins de ce que je pe
 Je ne dois pas être malade, juste fatigué, un coup de mou, pas de fièvre, de rhume, de toux, je suis à plat, victime du confinement. Tout devrait être changé dans le monde et rien ne le sera. Une fatigue d’impuissance politique avec la tentation de retourner dans mes jardins, la littérature et le vélo.
 
 ![Soir](_i/P1110009.webp)
+
 ![Soir](_i/P1110016.webp)
+
 ![Arc en ciel](_i/IMG_0568.webp)
 
 ### Mercredi 29, Balaruc

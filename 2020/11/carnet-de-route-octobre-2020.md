@@ -1,8 +1,6 @@
 # Octobre 2020
 
-![Sète depuis Marseillan](_i/IMG_4339.webp)
-
-### Jeudi 1er, Balaruc
+### Jeudi 1<sup>er</sup>, Balaruc
 
 Je dépile les paperasses en retard. Ma société Thaulk est clôturée depuis le 31/12/2019, mais les impôts, l’URSSAF et la Cipav continuent de me ponctionner, et pour faire cesser leurs surenchères je rebondis des uns aux autres, chacun demandant des justificatifs dépendants des autres. Une des plus belles : l’URSSAF a validé la fermeture de Thaulk, mais pour résilier mon statut de gérant il faut que je leur adresse les justificatifs qui leur prouvent que la boîte est fermée !
 
@@ -17,6 +15,7 @@ Je n’ai pas encore retrouvé le niveau d’énergie pour penser à la littéra
 ### Samedi 3, Balaruc
 
 ![À vélo](_i/IMG_3920.webp)
+
 ![À vélo](_i/IMG_3923-1.webp)
 
 ### Dimanche 4, Balaruc
@@ -84,7 +83,9 @@ Ce type n’arrête pas de renifler. Peut-être il se sait malade et a envie de 
 ### Dimanche 11, Sommières
 
 ![À vélo](_i/IMG_4291.webp)
+
 ![À vélo](_i/IMG_4312.webp)
+
 ![Aqueduc de Castries](_i/IMG_4321.webp)
 
 ### Mardi 13, Balaruc
@@ -96,9 +97,13 @@ Le covid est devenu une sorte de drogue. Je n’arrive plus à écrire sur autre
 Je lis *Kronos*, le journal intime de Gombrowicz, dont la publication m’avait échappé. Pour le moment, je n’y découvre que sa sexualité pathologique. On en fait toute une affaire de cette histoire de sexualité alors qu’il s’agit de notre lien le plus évident avec le monde animal. La tendresse et le respect me paraissent des arts plus délicats et difficiles.
 
 ![À vélo](_i/IMG_4343-1.webp)
+
 ![À vélo](_i/IMG_4344-1.webp)
+
 ![À vélo](_i/IMG_4349-1.webp)
+
 ![À vélo](_i/IMG_4351-1.webp)
+
 ![À vélo](_i/IMG_4353-1.webp)
 
 ### Mercredi 14, Balaruc
@@ -164,6 +169,7 @@ Suis rentré à trois heures du matin de l’hôpital après IRM, électrocardio
 ### Vendredi 23, Balaruc
 
 ![Sète](_i/IMG_4570.webp)
+
 ![L’étang](_i/IMG_4573.webp)
 
 ### Samedi 24, Balaruc
@@ -203,6 +209,7 @@ Impression de vivre dans un pays gouverné par des fous. Moi-même je deviens fo
 Je roule dans la nuit, la lune se lève sur les collines puis, au col, elle se reflète sur la mer. Un mulot court sur le chemin où je roule depuis mon enfance, mais je ne reconnais rien. Dans le silence, un bruit sur ma gauche, quatre sangliers me coupent la route et disparaissent.
 
 ![Vélo de nuit](_i/IMG_5004.webp)
+
 ![Vélo de nuit](_i/IMG_5011.webp)
 
 #carnets #y2020 #2020-11-4-11h11

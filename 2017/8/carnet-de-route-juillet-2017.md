@@ -1,7 +1,5 @@
 # Juillet 2017
 
-![Godafoss](_i/isj8-7.webp)
-
 ### Dimanche 2, Balaruc
 
 Depuis vendredi, c’est le vingtième festival du roman noir à Frontignan, tout à côté de chez moi, avec quelques stars du genre et ma pomme. Je me sens toujours aussi sale après une journée passée sur un salon. Heureusement, j’y retrouve quelques amis, mais jamais on ne parle de littérature, la littérature paraît absente de la vie des auteurs quand ils sont ensemble.
@@ -30,7 +28,7 @@ Nous faisons une sieste dans l’herbe, comme j’en avais l’habitude, alors q
 
 ---
 
-Je fais une boucle avec Tim : Saint Paul, New Tate, Tamise, Leicester Square... je le motive à coups de frappuccino à la vanille chez Starbuck. Il me fait de beaux sourires et on ne cesse de parler, je lui raconte le Londres que j’aime.
+Je fais une boucle avec Tim : Saint Paul, New Tate, Tamise, Leicester Square… je le motive à coups de frappuccino à la vanille chez Starbuck. Il me fait de beaux sourires et on ne cesse de parler, je lui raconte le Londres que j’aime.
 
 ### Vendredi 7, Londres
 
@@ -43,7 +41,9 @@ Au son d’une guitare électrique, des militants anti-Brexit expliquent que tou
 Autour de moi ça picole des bières et joue au ping-pong. De génération en génération, nous devons tous éprouver les mêmes sensations pour nous comprendre les uns les autres. Alors mon travail est-il de décrire ce qui ne change pas ou, au contraire, de saisir ce qui est propre à mon train d’existence ? Un peu les deux, sans doute. M’appuyer sur ce qui est commun pour réussir à décrire ce qui ne l’est pas, et faire que plus tard cela reste intelligible.
 
 ![](_i/london2.webp)
+
 ![Canary Warf](_i/london1.webp)
+
 ![Greenwich](_i/london3.webp)
 
 ---
@@ -101,7 +101,9 @@ Le jour n’en finit pas de tomber, tout autant que les voitures qui font chante
 Le vent pique alors que le soleil s’est débarrassé des derniers nuages sous lesquels il s’est glissé, en lévitation au-dessus de la plaine, où il semble devoir désormais se maintenir indéfiniment, pendant que les voitures espacent leurs flèches, laissant leur bruit mourir au loin. Et dans chacune, il y a des touristes, car les Islandais ne peuvent pas être aussi nombreux, et surtout aussi industrieux à une heure aussi tardive.
 
 ![Lumière du soir](_i/isj1-2.webp)
+
 ![Route le soir](_i/isj1-3.webp)
+
 ![Lumière du soir](_i/isj1-4.webp)
 
 ---
@@ -123,9 +125,13 @@ Nous quittons le motel sous un ciel limpide, il fait déjà 16° en ce milieu de
 Sur le seuil du motel, soit au bord de la route, je gratte ces quelques notes pendant qu’Isa et les enfants sont à la piscine voisine. Un vent de plus en plus fort se lève. Devant moi, comme au bord de beaucoup de routes du sud de l’Islande, poussent des peupliers baumiers, importés d’Alaska. J’aime nommer, même si ce besoin ne s’impose que pour les formes récurrentes du paysage. Décidément, le vent est trop fort, je rentre glacé.
 
 ![ça paraît presque idyllique](_i/2017-07-10-1.webp)
+
 ![Islande](_i/2017-07-10-2.webp)
+
 ![Un lac](_i/2017-07-10-3.webp)
+
 ![Landmannalaugar](_i/2017-07-10-4.webp)
+
 ![Landmannalaugar](_i/2017-07-10-5.webp)
 
 ### Mardi 11, Brautarholt, Islande
@@ -163,6 +169,7 @@ Pour réfuter l’essentialisme, il suffit de faire du sport, et de constater qu
 Dans *L’été 80*, Duras distille des faits d’actualités : des souvenirs me reviennent, parce que cet été-là j’ai eu dix-sept ans. Pour mes fils, ces références seront incompréhensibles.
 
 ![No Drone](_i/2017-07-11-2.webp)
+
 ![Bord de mer](_i/2017-07-11-4.webp)
 
 ### Mercredi 12, Brautarholt, Islande
@@ -170,10 +177,15 @@ Dans *L’été 80*, Duras distille des faits d’actualités : des souvenirs m
 La malbouffe islandaise a déjà eu raison de mon intestin. Résultat : un cauchemar. Isa et les enfants vivaient dans une secte, au fond d’une forêt, une secte dirigée par une amie auteure populaire. Comme j’étais rebelle, je devais porter une combinaison rouge, que je n’arrivais pas à poser, puis pour rejoindre ma famille je devais déchirer le film plastique qui les protégeait de l’extérieur. Ce matin, il pleut, et nous changeons de cambuse.
 
 ![Le vert, la pluie](_i/isj4-2.webp)
+
 ![La mousse sur la lave](_i/isj4-3.webp)
+
 ![Glacier](_i/isj4-4.webp)
+
 ![Les enfants](_i/isj4-5.webp)
+
 ![Iceberg](_i/isj4-6.webp)
+
 ![Iceberg](_i/isj4-7.webp)
 
 ### Mercredi 12, Höfn, Islande
@@ -225,8 +237,11 @@ Randonnée, sous un soleil caressant. Après un premier col, le chemin verse dan
 Un autre col me ramène vers la route qui, après avoir traversé le village et ses maisons posées en arc de cercle autour de la mer, serpente jusqu’à un petit port de pêche que protège une île où nichent des macareux, des sortes de perroquet de mer. Une fois sur le macadam, tout en regagnant l’hôtel, j’ai suivi sur mon mobile l’étape du jour du Tour de France, sans même en éprouver la moindre mauvaise conscience.
 
 ![La plage](_i/isj6-1.webp)
+
 ![La cabane](_i/isj6-2.webp)
+
 ![La cabane](_i/isj6-3.webp)
+
 ![Le fameux macareux](_i/isj6-4.webp)
 
 ### Samedi 15, Borgarfjörður Eystri, Islande
@@ -246,6 +261,7 @@ De retour dans le 4x4, trempés, nous avons repris la route vers notre guest hou
 Cette ville est aussi morte que les autres. Les Islandais nous y regardent avec mépris. Je ne me suis jamais senti aussi indésirable en un endroit. J’ai envie de vomir. J’ai bien du mal à contenir ma rage. Je n’arrive pas à lire. J’ai même fini par jouer à un jeu vidéo sur mon iPad, ce qui ne m’arrive que dans les moments de détresse, et même dans ce cas, en général, je préfère aller courir, pas aujourd’hui, non, je suis épuisé à force de déception et de kilomètres inutiles. Partir en Islande, c’est un peu comme jouer ses vacances à la roulette. On aurait dû nous prévenir !
 
 ![Dettifoss](_i/isj7-1.webp)
+
 ![Dettifoss](_i/isj7-2.webp)
 
 ---
@@ -269,10 +285,15 @@ Puis nous sommes arrivés à l’hôtel, un accueil inacceptable, une chambre en
 J’ai toujours l’impression d’être un voyageur débutant. Je sais qu’il faut se poser en un endroit pour s’y creuser une niche, et au contraire je me laisse dévorer par la curiosité, alors je trace la route, passant trop vite devant les endroits sublimes, que je ne vois pas mieux que si je les voyais en photo. Au final, je suis frustré, j’ai claqué du fric et de l’énergie… et les mois passent et je recommence la même ânerie. Mais comment aurais-je pu savoir que Borgarfjörður était l’endroit qui nous convenait ?
 
 ![Whale Watching](_i/isj8-1.webp)
+
 ![Gravel road](_i/isj8-4.webp)
+
 ![Ciel](_i/isj8-5.webp)
+
 ![Ciel](_i/isj8-6.webp)
+
 ![Godafoss](_i/isj8-7.webp)
+
 ![Ciel](_i/isj8-8.webp)
 
 ### Lundi 17, Draflastaðakirkja, Islande
@@ -306,6 +327,7 @@ Après la tempête, Duras parle de Gdansk, de la Pologne, des prémices de la ch
 Hier soir, je suis allé faire un dernier tour du village, avec l’appareil photo en main, à tenter de capter les couleurs qui frappaient le ciel gris. Un sens architectural dans certaines maisons, pour la plupart moins horribles que nos pavillons néoprovençaux. Elles s’étagent en lignes parallèles à la côte, cherchant à se dresser les unes au-dessus des autres pour apercevoir l’eau. Cette vue nourricière agrandit l’espace intérieur, celui de la demeure comme celui de l’esprit. Voilà qui explique la forme des villes, du moins celles que j’aime, qui vallonnent et qui, quand la mer ou la montagne manquent, se regardent elle-même.
 
 ![Silo](_i/isj10-1.webp)
+
 ![Silo](_i/isj10-2.webp)
 
 ### Mercredi 19, Bjarkarholt, Islande
@@ -325,6 +347,7 @@ Nous sommes retournés explorer la cascade derrière notre bungalow. Nous avons 
 Ciels gris, verts écrasés au-dessous, reflet des falaises brumeuses dans les eaux immobiles des fjords, routes tortueuses et graveleuses, praires infinies, des paysages sombres et menaçants, des cascades chargées des humeurs éternelles, j’ai les ingrédients de descriptions puissantes, qui pourraient réveiller des peurs ataviques, des menaces sourdes et aussi agréables, parce qu’elles nous rapprocheraient les uns des autres, nous uniraient contre les éléments. On peut faire de la littérature avec de mauvaises expériences de vie, et c’est peut-être un devoir pour l’écrivain de ne pas toujours être dans l’extase.
 
 ![Plongée dans les nuages](_i/isj12-2.webp)
+
 ![Herbe](_i/isj12-4.webp)
 
 ### Vendredi 21, Ferry Baldur, Islande
@@ -340,7 +363,9 @@ Notre ferry s’éloigne du quai, nous quittons les fjords de l’ouest et leur 
 Isa parle avec des touristes ravis de leur voyage. Pas choqués par les prix, admiratifs des brumes, des oiseaux, des cascades. Ils en redemandent. C’est nous qui avons un problème. Peut-être simplement parce que, après une bonne marche, nous aimons nous poser lire, rêver, méditer, nous adonner au temps long… et ici le froid nous en empêche. Nous voyons les autres touristes, descendre de leur voiture, prendre des photos, courir jusqu’à un truc à voir comme si au Louvre ils allaient jusqu’à la Joconde, puis reprenaient la route, pour s’arrêter à Orsay ou à l’Orangerie. Ils sautent d’activités programmées en activités programmées, en groupe ou avec des guides, à écouter leurs explications, comme à l’école. Nous sommes plus intuitifs, nous aimons nous laisser prendre, nous ne voyageons pas pour apprendre, mais pour que le lieu change notre regard. Et parfois ça ne marche pas, d’autant plus quand les enfants s’ennuient, que nous n’arrivons pas à les attirer jusqu’à la Joconde, quand ils s’en fichent de son sourire équivoque, et que nous aussi d’ailleurs. Parce que pour la goûter la Joconde, il faut passer des heures avec elle, il faut l’explorer sur toutes ses pentes. Nous n’avons pas réussi à trouver le temps islandais, à nous glisser dans une temporalité compatible avec le lieu. Pendant que les autres touristes rejoignaient tard leur logement pour repartir tôt, avec le désir de tout voir, de tout circonscrire, nous étions déjà rassasiés d’images et en rajouter devenait chez nous inutile. Peut-être que nous l’avons en nous maintenant cette Islande, quelles qu’aient été nos impressions du moment, et nous saurons l’aimer à distance. Il nous faudra un peu plus de temps qu’aux autres.
 
 ![Attente du ferry](_i/isj13-1.webp)
+
 ![Passerelle](_i/isj13-2.webp)
+
 ![Stykkishólmur](_i/isj13-3.webp)
 
 ### Samedi 22, Arnarstapi, Islande

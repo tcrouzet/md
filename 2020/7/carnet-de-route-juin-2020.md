@@ -1,7 +1,5 @@
 # Juin 2020
 
-![La Fouly](_i/IMG_1536.webp)
-
 ### Lundi 1er, Balaruc
 
 ![À vélo](_i/IMG_1117.webp)
@@ -9,6 +7,7 @@
 ### Samedi 6, Balaruc
 
 ![À vélo](_i/IMG_1158.webp)
+
 ![À vélo](_i/IMG_1164.webp)
 
 ### Lundi 8, Balaruc
@@ -60,6 +59,7 @@ Sortie vélo, sans jambes dès le départ, et souffrance durant 90 kilomètres, 
 Je retrouve des copains auteur à Puéchabon, recoupant sur le trajet des routes parcourues plus tôt à vélo, retrouvant une belle table dans la mi-ombre face aux derniers contreforts verdoyants de la Serrane.
 
 ![À vélo](_i/IMG_1247.webp)
+
 ![Chez les copains](_i/IMG_1257.webp)
 
 ### Lundi 15, Balaruc
@@ -77,8 +77,11 @@ Sortie vélo dans une lumière ébouriffante. J’aime ces longues soirées d’
 ### Samedi 20, Balaruc
 
 ![Bikepacking](_i/IMG_1291.webp)
+
 ![Bikepacking](_i/IMG_1303.webp)
+
 ![Bikepacking](_i/IMG_1318.webp)
+
 ![Bikepacking](_i/IMG_1345.webp)
 
 ### Dimanche 21, Balaruc
@@ -86,9 +89,13 @@ Sortie vélo dans une lumière ébouriffante. J’aime ces longues soirées d’
 Hier, vers quatorze heures, Patrick me téléphone. Tu sais qu’on fait un bivouac ce soir ? Je ne sais rien du tout. Départ vers dix-sept heures Rue du Vélo à Montpellier. Je ne lui promets rien. Je suis vanné à force de peu dormir. Je m’allonge, essaie de faire la sieste, puis sur le coup de trois heures je me décide. Je prépare mon matériel de bikepacking, charge mon vélo dans la Kangou et fonce à Montpellier. Nous quittons bientôt la ville, puis montons dans l’arrière-pays balayé par un mistral brûlant. Vers vingt et une heures, nous arrivons au lac de Boissière, où nous campons. Quelques autres campeurs, au loin une fête, qui ne se prolongera pas tard dans la nuit. Ciel limpide. Quand je m’éveille par intermittence, je devine l’ombre du vélo appuyé à un sapin, derrière lui la Grande Ourse tourne sa casserole jusqu’à ce que pointent les premières lueurs de l’aube. Retour vers le sud, par des chemins connus, d’autres plus mystérieux. J’aime être dehors. Faire l’amour avec le territoire.
 
 ![Bikepacking](_i/IMG_1362.webp)
+
 ![Bikepacking](_i/IMG_1369.webp)
+
 ![Bikepacking](_i/IMG_1382.webp)
+
 ![Bikepacking](_i/IMG_1396.webp)
+
 ![](_i/IMG_1420.webp)
 
 ### Lundi 22, Genève
@@ -127,12 +134,20 @@ En 2012, je suis amouraché de sa cause, parce qu’elle entrait en résonance a
 
 J’ai tout de même le projet d’écrire encore un livre sur Didier, à la première personne, à sa place, en ghostwriter, pour le servir encore une fois, parce que j’ai tout dans la tête, et que pour lui c’est la solution la plus pratique. Nous attendons de voir si un éditeur nous fait une offre, parce que j’en ai assez de prendre tous les risques dans cette histoire.
 
+![La Fouly](_i/IMG_1536.webp)
+
 ![La Fouly](_i/IMG_1509.webp)
+
 ![La Fouly](_i/IMG_1521.webp)
+
 ![La Fouly](_i/IMG_1542.webp)
+
 ![La Fouly](_i/IMG_1555.webp)
+
 ![La Fouly](_i/IMG_1559.webp)
+
 ![La Fouly](_i/IMG_1567.webp)
+
 ![Devant, derrière](_i/IMG_1578.webp)
 
 ### Jeudi 25, Genève
@@ -140,7 +155,9 @@ J’ai tout de même le projet d’écrire encore un livre sur Didier, à la pre
 Écriture le matin, vélo l’après-midi, avec entre les deux une vidéoconférence sur zoom où j’ai parlé déconnexion, lieu bien paradoxal pour parler d’être ailleurs. Pendant ce temps, Didier avec Macron. News aussitôt rendue publique. Parfois je me dis que ce n’est pas une si bonne idée qu’il ait accepté cette mission, les chacals politiques lui tomberont dessus… surtout quand il conclura que la France ne s’en est pas mal sortie, parce c’est la vérité. Les erreurs ont été dans la com, dans l’excès d’autoritarisme, pas dans la réponse sanitaire. Les masques manquaient, mais les masques ne servent pas à grand-chose, moins qu’on a voulu nous le faire croire tout au moins.
 
 ![À vélo](_i/IMG_1596.webp)
+
 ![À vélo](_i/IMG_1608.webp)
+
 ![À vélo](_i/IMG_1637.webp)
 
 ### Vendredi 26, Genève
@@ -152,6 +169,7 @@ Je travaille d’arrache-pied à *Adapt to Adopt*, interrogeant Didier sur la ge
 Je retourne pédaler sur le Salève. Mal aux jambes, pas l’habitude des montées interminables, je me fais dépasser par une fille à vélo de route peu avant le sommet du col des pitons à 1307 mètres. J’aurais dû me tuer pour la suivre avec mon gravel. Descente vertigineuse. Je double les voitures, faisant chauffer mes freins, puis me calme me disant que je suis dingue. Je ne trouve pas le chemin escompté au bord de l’Arve, finis sur une route bondée, rentre vanné.
 
 ![À vélo](_i/IMG_1687.webp)
+
 ![À vélo](_i/IMG_1698.webp)
 
 ### Dimanche 28, Genève

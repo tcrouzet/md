@@ -1,11 +1,11 @@
 # Août 2020
 
-![Maguelonne](_i/IMG_2434-1.webp)
-
 ### Mardi 4, Balaruc
 
 Je boucle aujourd’hui le premier jet de *Vaincre les épidémies*, 290 000 signes écrits en exactement un mois. Je passe le reste de la journée à défoncer la haie qui me sépare de l’étang. Je ne la supportais plus depuis des années et j’ai besoin de changements. Je tombe sur une corde verte, une des cordes utilisées par mon père, attachée au grillage que je dois découper, alors je défais les nœuds retenant cette corde, des nœuds noués il y a vingt ans par mon père quand nous avons construit la maison, et défaisant ses nœuds je refais ses gestes à l’envers, je suis avec lui, comme si je recopiais un texte écrit par lui.
+
 ![Défrichage](_i/IMG_2325.webp)
+
 ![Défrichage](_i/IMG_2328.webp)
 
 ### Mercredi 5, Balaruc
@@ -21,6 +21,7 @@ Ma psy me dit que mon problème est de ne pas dire ce que je ressens, de garder 
 ### Vendredi 7, Balaruc
 
 ![Émile dort sur le toit](_i/IMG_2398.webp)
+
 ![Tim aussi](_i/IMG_2399.webp)
 
 J’apprends que [Bernard Stiegler](https://fr.wikipedia.org/wiki/Bernard_Stiegler) est mort. Je ne l’ai jamais rencontré, n’ai jamais goûté ses idées, mais on a arpenté le même champ et c’est comme si tout au bout un grand chêne venait de tomber.
@@ -30,14 +31,20 @@ J’apprends que [Bernard Stiegler](https://fr.wikipedia.org/wiki/Bernard_Stiegl
 C’est la canicule, mais ce soir je gèle en terrasse et dois même mettre une chemise. Des entrées maritimes, après avoir agréablement nappé Sète, me plongent dans la brume.
 
 ![Entrées maritimes](_i/P1110168.webp)
+
 ![Entrées maritimes](_i/P1110171.webp)
+
 ![Entrées maritimes](_i/P1110178.webp)
 
 ### Samedi 8, Balaruc
 
 ![Villeneuve les Maguelone](_i/IMG_2435.webp)
+
 ![Villeneuve les Maguelone](_i/IMG_2436.webp)
+
 ![Villeneuve les Maguelone](_i/IMG_2437.webp)
+
+![Maguelonne](_i/IMG_2434-1.webp)
 
 ### Lundi 10, Balaruc
 
@@ -68,6 +75,7 @@ Le [*Journal extime*](https://fr.wikipedia.org/wiki/Journal_extime) de Michel To
 Quel est mon diaphragme ? Encore plus serré que celui de Balzac, au point où les personnages du premier plan s’effacent pour ne laisser que de grands paysages. Je ne cesse de revenir à deux photos prises [lors de ma randonnée de vendredi](../8/la-trace-bikepacking-ontologique.md). Voilà ma littérature : une immense horizontalité propice à l’errance.
 
 ![Vallée de la Buège](_i/IMG_2590-2.webp)
+
 ![Hortus et Pic Saint Loup](_i/IMG_2607-1.webp)
 
 ### Dimanche 16, Croix-de-Rozon
@@ -83,7 +91,9 @@ Mon journal n’est ni intime ni extime, je suis dans l’entre d’eux, pouvant
 Petite boucle gravel entre campagne et ville. Je descends vers le Rhône, tentant désespérément de dénicher des chemins. Trop de trafic, d’autoroutes, et puis je me retrouve sur des pistes cyclables, une autre forme d’autoroute en secteur urbain. Je ne les apprécie pas beaucoup. Je n’aime pas plus rouler à côté des voitures que parmi elles.
 
 ![Le Jura](_i/IMG_2684.webp)
+
 ![Le Jura](_i/IMG_2688.webp)
+
 ![Le Rhône](_i/IMG_2695.webp)
 
 ### Mercredi 19, Croix-de-Rozon
@@ -93,7 +103,9 @@ J’expérimente le vélo taff. Je pars de chez Didier par la campagne, longe le
 ### Dimanche 23, Croix-de-Rozon
 
 ![Salève](_i/IMG_2751.webp)
+
 ![Salève](_i/IMG_2757.webp)
+
 ![Salève](_i/IMG_2756.webp)
 
 ### Mercredi 26, Balaruc
@@ -116,7 +128,7 @@ Je pars à vélo, décider à me lancer dans une longue boucle d’étang en ét
 
 J’ai toujours pensé que la conscience était un process et non une chose, mais ce matin un [article m’éclaire d’une façon nouvelle](https://aeon.co/essays/consciousness-is-not-a-thing-but-a-process-of-inference).
 
-> My favourite trick to illustrate the notion of consciousness as a process is to replace the word ‘consciousness’ with ‘evolution’ – and see if the question still makes sense. For example, the question What is consciousness for? becomes What is evolution for? Scientifically speaking, of course, we know that evolution is not for anything. It doesn’t perform a function or have reasons for doing what it does – it’s an unfolding process that can be understood only on its own terms. Since we are all the product of evolution, the same would seem to hold for consciousness and the self.
+>My favourite trick to illustrate the notion of consciousness as a process is to replace the word ‘consciousness’ with ‘evolution’ – and see if the question still makes sense. For example, the question What is consciousness for? becomes What is evolution for? Scientifically speaking, of course, we know that evolution is not for anything. It doesn’t perform a function or have reasons for doing what it does – it’s an unfolding process that can be understood only on its own terms. Since we are all the product of evolution, the same would seem to hold for consciousness and the self.
 
 ---
 

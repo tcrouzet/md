@@ -1,7 +1,5 @@
 # Octobre 2019
 
-![Soir](_i/P1100527.webp)
-
 ### Mardi 1er, Balaruc
 
 Seconde séance home-trainer : 6 km en 22 minutes, trois minutes de mieux que la veille et moins de douleurs. Je réapprends la normalité.
@@ -75,13 +73,17 @@ Je grimpe jusqu’à mon bureau et reprends ma vie d’avant. Mes *Ravissements*
 Séance kiné sportive, je monte en tour, transpire, passe à quinze kilos de pression. Quelques raideurs avant l’échauffement, puis ça roule. Quand je rentre à la maison, le ciel explose. La plus belle saison commence.
 
 ![École de voile](_i/P1100099.webp)
+
 ![Couchant](_i/P1100102.webp)
+
 ![Paddle](_i/P1100128.webp)
+
 ![Couchant](_i/P1100139.webp)
 
 ### Mercredi 9, Balaruc
 
 ![Matin](_i/P1100165.webp)
+
 ![Couchant](_i/P1100183.webp)
 
 ### Jeudi 10, Balaruc
@@ -133,6 +135,7 @@ Je relis mes *Ravissements* sur l’iPad quand je laisse tomber mon stylet, me l
 Rencontre avec Serge Barnel, le truculent pape du VTT en France, co-organisateur des premiers championnats du monde en 1987 et du Rock d’Azur, aujourd’hui avant tout adepte du gravel et du bikepacking.
 
 ![Kayak à pédale](_i/P1100217-1.webp)
+
 ![Kayak à pédale](_i/P1100228.webp)
 
 ### Jeudi 17, Balaruc
@@ -156,13 +159,17 @@ Je fais quelques pas sans béquille. Olivier m’annonce que la semaine prochain
 L’écriture de mes *Ravissements* aura rythmé ma convalescence et je me retrouve dans le post-partum de l’après-texte. J’aurais aimer écrire davantage, mais voilà, j’en suis arrivé au bout, je ne choisis pas la taille de mes livres, à un moment donné j’ai dit ce que j’avais à dire.
 
 ![Port de Balaruc](_i/IMG_6461.webp)
+
 ![Ponton](_i/IMG_6464.webp)
+
 ![Couchant](_i/P1100238.webp)
 
 ### Dimanche 20, Balaruc
 
 ![Vent de sud](_i/P1100245.webp)
+
 ![Soir](_i/P1100276.webp)
+
 ![Soir](_i/P1100295.webp)
 
 ### Lundi 21, Balaruc
@@ -174,8 +181,13 @@ De nouveaux ravissements s’imposent alors que je relis l’ensemble. Je contin
 Je peux marcher sans béquille, plus facile quand mon articulation est chaude. Il y a de l’étrangeté à retrouver un fonctionnement normal, jusqu’à vider la machine à laver et à étendre le linge.
 
 ![Soir](_i/P1100319.webp)
+
 ![Soir](_i/P1100376.webp)
+
 ![Soir](_i/P1100432.webp)
+
+![Soir](_i/P1100527.webp)
+
 ![Sète](_i/IMG_6602.webp)
 
 ### Mardi 22, Balaruc
@@ -201,6 +213,7 @@ Lecture d’une [chronique](http://www.bernard-deschamps.net/2019/10/regards-d-e
 Ce matin, je termine mes *Ravissements*, après en avoir écrit quatre supplémentaires ces derniers jours, et cet après-midi je remonte à vélo pour la première fois, parcourant vingt-cinq kilomètres sur la piste cyclable du tour de l’étang. Mes ravissements s’achèvent avec ma convalescence. Ils ont une tonalité que je ne me connaissais pas. J’ai été heureux de les écrire, mais j’ignore s’ils intéresseront quelques lecteurs. Ce n’est pas le plus important, moins que ma jambe, qui tiraille encore, mais qui sur le vélo s’est bien comportée, sauf quand j’ai dû tourner la tête pour regarder derrière, ce mouvement produisant une torsion de la hanche plutôt désagréable. Lors de ma séance de kiné, Olivier m’a dit que je récupérais à une vitesse incroyable. Peut-être qu’écrire des textes positifs m’a aidé. Et puis la lumière m’a gâté, surtout depuis que je peux la saisir depuis mon bureau panoramique.
 
 ![Première sortie vélo](_i/IMG_6624.webp)
+
 ![Soir](_i/P1100467-1.webp)
 
 ### Vendredi 25, Balaruc
@@ -220,7 +233,9 @@ La lumière n’en finit pas d’éblouir, une pure merveille qui n’est possib
 Depuis quelques jours, mes robots Instagram tournent et des bookgrameuses me houspillent, comme si elles ne voyaient pas d’un bon œil mon incursion dans leur pré gardé. Je ferais n’importe quoi, ma méthodologie serait bidon… mais alors, pourquoi perdre du temps à s’intéresser à mes bricolages ? Mardi prochain, je publierai [un article pour résumer mes investigations](../10/bookstragram-arnaque-ou-pas.md). Je parlerai des robots utilisés par certains éditeurs et surtout certaines bookgrameuses.
 
 ![Dans la lumière](_i/IMG_6654.webp)
+
 ![Le Moure Blanc](_i/IMG_6669.webp)
+
 ![Le Moure Blanc](_i/IMG_6667.webp)
 
 ### Dimanche 27, Balaruc
@@ -232,9 +247,13 @@ Je ne lis pas de littérature quand j’écris, peut-être parce qu’alors je m
 Extraordinaire sensation de liberté de pédaler avec des pédales plates style VTT de descente, avec de simples baskets. Est-ce une illusion parce que je retrouve mon vélo après deux mois et que les conditions lumineuses et thermiques sont proches de la perfection ?
 
 ![Matin](_i/IMG_6702.webp)
+
 ![Matin](_i/IMG_6704.webp)
+
 ![Bellevue](_i/IMG_6722.webp)
+
 ![Bellevue](_i/IMG_6715.webp)
+
 ![Bellevue](_i/IMG_6729.webp)
 
 ### Mardi 29, Balaruc

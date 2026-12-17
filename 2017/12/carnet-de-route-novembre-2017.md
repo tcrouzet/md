@@ -1,7 +1,5 @@
 # Novembre 2017
 
-![Balaruc](_i/20171111-2.webp)
-
 ### Mercredi 1er, Balaruc
 
 Je passe plusieurs heures à sélectionner les photos pour illustrer mon carnet du mois dernier, et je prends conscience que cet exercice mensuel, doublé de celui de photographier, affûte peu à peu mon regard, me donnant envie de photographier davantage. L’art c’est comme le vélo, plus on en fait, plus on a envie d’en faire.
@@ -27,6 +25,7 @@ Je découvre que Simon Stephens a écrit [une pièce intitulée *One Minute*](ht
 Grande tempête de mistral. Des inconscients sortent en aviron, sans être trop couverts, avec une enfant coincée entre les jambes du barreur qui a beau hurler, rien n’y fait, ils n’ont d’autre choix que de s’échouer devant la maison et se jeter à l’eau.
 
 ![Les naufragés](_i/20171105-1.webp)
+
 ![Après la tempête](_i/20171105-2.webp)
 
 ### Mercredi 8, Balaruc
@@ -52,8 +51,11 @@ Cette semaine, j’ai esquissé un début de [*One Second*](https://www.wattpad.
 En rentrant du vélo à midi, je découvre un mail de Thanh Nghiem, l’initiatrice avec Cédric Villani, du [*Manisfeste du crapaud fou*](#). Il y a dix ans je croyais que les *[crapauds fous](../../books/les-crapauds-fous.md)* seraient aujourd’hui innombrables.
 
 ![Sète](_i/20171111-4.webp)
+
 ![Horizon](_i/20171111-3.webp)
+
 ![Balaruc](_i/20171111-2.webp)
+
 ![Sète](_i/20171111-1.webp)
 
 ### Jeudi 16, Balaruc
@@ -71,6 +73,7 @@ De mon côté, je suis un auteur sismographe, du moins c’est l’auteur qui me
 ### Samedi 18, Balaruc
 
 ![Pyrénées](_i/20171118-1.webp)
+
 ![Pêcheur](_i/20171118-2.webp)
 
 ### Dimanche 19, Balaruc
@@ -98,6 +101,7 @@ Je me suis débarrassé de *Mon père était un tueur*, j’ai même mis quelque
 Après *Boyhood*, nous regardons la trilogie *Before sunrise*, *Before sunset*, *Before midnight* de Richard Linklater. Longtemps que des films ne m’avaient pas autant enthousiasmé, sans doute à cause d’une connivence formelle.
 
 ![Rouge](_i/20171120-1b.webp)
+
 ![Rouge](_i/20171120-2b.webp)
 
 ### Mardi 21, Balaruc
@@ -105,7 +109,9 @@ Après *Boyhood*, nous regardons la trilogie *Before sunrise*, *Before sunset*, 
 Un éditeur dit de *Mon père était un tueur*, « J’aime le fond mais c’est trop linéaire », alors que dans cette histoire je ne cesse de faire des aller-retour dans le temps. Si je donne à lire *One Minute* à cet éditeur, il me dira que c’est trop non-linéaire. Souvent les gens se cherchent de mauvaises excuses pour ne pas dire qu’ils n’aiment pas. Un besoin français de tout justifier rationnellement quitte à invoquer une logique fautive.
 
 ![Classico](_i/20171121-1.webp)
+
 ![Pyrénées](_i/20171121-2.webp)
+
 ![Vedette](_i/20171121-3.webp)
 
 ### Mardi 28, Marseille

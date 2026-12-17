@@ -1,8 +1,6 @@
 # Mai 2020
 
-![Les salins](_i/IMG_1002.webp)
-
-### Vendredi 1er, Balaruc
+### Vendredi 1<sup>er</sup>, Balaruc
 
 Vent du nord, ciel tourmenté, sans volonté d’aller vers l’été, peut-être que la planète elle-même attend la fin du confinement, avec une certaine inquiétude. Les humains reprendront-ils leurs délires ?
 
@@ -55,6 +53,7 @@ Hier à vélo, un point de contraction s’est réveillé à ma cuisse gauche, a
 L’été nous tombe dessus par surprise. Je me suis baigné pour la première fois cette année. Ce soir, l’étang est sublime, d’une paix incroyable, parce qu’autour aucune voiture ne circule. Voilà peut-être le moment historique de ce confinement, ce calme d’un soir, ce calme d’une vie et qui peut-être ne se répètera jamais.
 
 ![Immobile](_i/IMG_0624.webp)
+
 ![Immobile](_i/IMG_0627.webp)
 
 ### Jeudi 7, Balaruc
@@ -94,7 +93,9 @@ Parfois la décence exige le silence, mais le silence est en lui-même une épre
 ### Dimanche 17, Balaruc
 
 ![Le filet](_i/P1110092.webp)
+
 ![Reprise de la pêche](_i/P1110094.webp)
+
 ![Les pirates](_i/P1110102.webp)
 
 ### Mardi 19, Balaruc
@@ -112,7 +113,9 @@ En me cantonnant autour de chez moi, le confinement ne m’a pas laissé voir le
 ### Samedi 23, Balaruc
 
 ![À  vélo](_i/IMG_0836.webp)
+
 ![Après le vélo](_i/IMG_0842.webp)
+
 ![Après le vélo](_i/IMG_0856.webp)
 
 ### Dimanche 24, Balaruc
@@ -132,19 +135,31 @@ Depuis des années, une molaire me fait des misères, mal dévitalisée, elle é
 ### Vendredi 29, Balaruc
 
 ![Col du vent](_i/IMG_0913.webp)
+
 ![Col du vent](_i/IMG_0914.webp)
+
 ![Col du vent](_i/IMG_0926.webp)
+
 ![Col du vent](_i/IMG_0933.webp)
+
 ![L’Hérault](_i/IMG_0940.webp)
 
 ### Dimanche 31, Balaruc
 
 ![L’angle](_i/IMG_0957.webp)
+
+![Les salins](_i/IMG_1002.webp)
+
 ![Les salins](_i/IMG_0992.webp)
+
 ![L’étang](_i/IMG_1011.webp)
+
 ![L’étang](_i/IMG_1021.webp)
+
 ![La digue à vélo](_i/IMG_1038.webp)
+
 ![Sète](_i/IMG_1094.webp)
+
 ![L’étang](_i/IMG_1096.webp)
 
 #carnets #y2020 #2020-6-9-14h51

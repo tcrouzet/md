@@ -1,7 +1,5 @@
 # Juillet 2020
 
-![Aire saunante](_i/IMG_2004-1.webp)
-
 ### Jeudi 2, Balaruc
 
 Je bataille pour terminer le premier jet d’*Adapter pour adopter*, qu’aujourd’hui j’ai peut-être renommé *L’effet Pittet*, titre initial du *Geste qui sauve*. Une fois ce travail bouclé, je poursuis dans cette affaire de santé publique et tente d’écrire la vie de Didier durant le covid, de son point de vue, un travail quasi romanesque.
@@ -17,8 +15,11 @@ J’ai consulté un psy durant ma déconnexion, une expérience peu saillante, q
 ### Samedi 4, Balaruc
 
 Quand j’écris, je ne pense plus que j’écris, à pourquoi j’écris, j’écris, c’est tout, et c’est ainsi que ça devrait être. Je parle d’écriture quand je suis en crise littéraire, pas quand je suis dans la littérature. [Petit écho à la lettre apériodique de Philippe Castelneau.](https://castelneau.substack.com/p/rien-que-du-bruit-33)
+
 ![Campagne à vélo](_i/IMG_1729.webp)
+
 ![Campagne à vélo](_i/IMG_1732.webp)
+
 ![Bleu de l’été](_i/IMG_1746.webp)
 
 ### Dimanche 5, Balaruc
@@ -40,6 +41,7 @@ Nuit de mal au ventre, de douleur, de pas de repos, nuit venteuse, d’abord br�
 ### Mardi 8, Balaruc
 
 ![Bleu plus bleu](_i/IMG_1766.webp)
+
 ![Train train](_i/IMG_1768.webp)
 
 ### Jeudi 9, Balaruc
@@ -81,7 +83,9 @@ Je prends conscience peu avant minuit de la date, l’anniversaire de la naissan
 Samedi 18, Balaruc
 
 ![Matin](_i/P1110132.webp)
+
 ![À vélo](_i/IMG_1899.webp)
+
 ![L’Hérault](_i/IMG_1901-1.webp)
 
 ### Dimanche 19, Balaruc
@@ -115,7 +119,10 @@ Je me prépare mon bol de céréales-fruits du matin et France Info balance de l
 ### Samedi 25, Balaruc
 
 ![Passerelles](_i/IMG_1985.webp)
+
 ![Patrick](_i/IMG_2013.webp)
+
+![Aire saunante](_i/IMG_2004-1.webp)
 
 ### Mercredi 29, Balaruc
 

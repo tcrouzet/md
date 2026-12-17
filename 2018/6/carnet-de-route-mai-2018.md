@@ -1,10 +1,9 @@
 # Mai 2018
 
-![Pointe](_i/P1050823.webp)
-
 ### Jeudi 3, Balaruc
 
 N m’annonce que la messagerie Telegram a été bloquée en Iran, mais que c’est sans importance puisque tout le monde utilise des proxys. À quoi ça rime, alors ? Les mollahs doivent être bien désespérés pour prendre une telle mesure, mais les gens désespérés peuvent commettre des horreurs. Isa me dit que je ne comprends rien à la politique. « Au contraire, les mollahs se donnent ainsi une raison de plus d’emprisonner les gens qui ne respectent pas leurs dictats. C’est tout. »
+
 ### Samedi 5, Balaruc
 
 Il pleut ce matin, pas de sortie VTT, et voilà que je plonge dans le code. Tout ça sous prétexte d’envoyer à un ami [un lien vers mon photoblog](../../page/category/photoblog) d’où les images un peu anciennes ont disparu, la faute à Instagram qui change sans cesse ses URL… et ça m’énerve, parce que d’une certaine façon je ne suis pas propriétaire de ces images, simplement parce qu’elles ne sont pas sauvegardées chez moi. Alors je récupère un plug-in pour synchroniser mon blog et Instagram, un plug-in défectueux, que je dois bidouiller pendant plusieurs heures avant que la moulinette fonctionne.
@@ -14,6 +13,7 @@ Il pleut ce matin, pas de sortie VTT, et voilà que je plonge dans le code. Tout
 Je reçois des mails excédés, j’ai spammé plusieurs de mes lecteurs fidèles. Comment ça se fait ? Je finis par comprendre : à chacune de mes photos ajoutées en tant que nouveau billet, un message a été envoyé, 1 200 messages. J’ai touché du doigt la complexité de notre monde avec ses interconnexions invisibles, ou oubliées, qui mettent en œuvre des causalités inattendues.
 
 ![Assis à mon bureau](_i/20180505_1.webp)
+
 ![Maison soleil couchant](_i/P1050744.webp)
 
 ### Lundi 7, Balaruc
@@ -30,7 +30,7 @@ Les études se multiplient pour montrer les bienfaits du Yoga, de la méditation
 
 J’ai enfin replongé dans mon petit roman d’amour, qui évolue de manière surprenante. En parallèle, je lis un très bon essai sur l’écriture [*Wired for story*](https://www.amazon.fr/Wired-Story-Writers-Science-Sentence/dp/1607742454/) qui, bien que proposant parfois une vision réductrice de la littérature (toute histoire devrait avoir un protagoniste), reste lumineux, notamment quand il s’agit de confronter l’art du roman à la neurologie.
 
-> So what is a story? A story is how what happens affects someone who is trying to achieve what turns out to be a difficult goal, and how he or she changes as a result. Breaking it down in the soothingly familiar parlance of the writing world, this translates to “What happens” is the **plot**. “Someone” is the **protagonist**. The “goal” is what’s known as the **story question**. And “how he or she changes” is **what the story itself is actually about**.
+>So what is a story? A story is how what happens affects someone who is trying to achieve what turns out to be a difficult goal, and how he or she changes as a result. Breaking it down in the soothingly familiar parlance of the writing world, this translates to “What happens” is the **plot**. “Someone” is the **protagonist**. The “goal” is what’s known as the **story question**. And “how he or she changes” is **what the story itself is actually about**.
 
 Avec mon histoire d’amour, je n’ai jamais autant collé à cette logique. Mon intrigue : un écrivain cherche à tromper sa femme pour retrouver l’inspiration. Mon protagoniste : l’écrivain. Son but : écrire un livre. Le véritable sujet de l’histoire : éloge du couple et de la fidélité, une lettre d’amour. Je suis en train d’écrire un roman d’amour initiatique, dont le sujet est les changements que l’histoire induit dans le personnage principal.
 
@@ -64,11 +64,13 @@ Avec la mort de Tom Wolfe, tout le monde confond celui qui qualifie un genre dé
 ### Vendredi 18, Maillardou
 
 ![En VTT](_i/IMG_0512.webp)
+
 ![Biron](_i/IMG_0519.webp)
 
 ### Samedi 19, Maillardou
 
 ![Matin](_i/IMG_0524.webp)
+
 ![Avec les copains](_i/4250554a-4a93-4db6-a079-3fc18c8ed61a.webp)
 
 ### Dimanche 20, Maillardou
@@ -110,7 +112,9 @@ Premier contact avec Malte. Routes fleuries de géraniums et de lauriers roses. 
 On amène les enfants se baigner dans une crique réputée, juste en contrebas d’une immense usine de desalination. Eau moyennement propre (la Grèce est bien loin). Émile plonge, il ressort immédiatement en hurlant. Il s’est fait piquer par une méduse. On s’en va à la recherche d’une pharmacie, on atterrit dans une ville portuaire, Il-Brolli, pas prétentieuse, face à un immense dépôt de conteneurs. On aime ce côté brut, en prime on découvre un très bon restaurant.
 
 ![Desalinisation](_i/P1050782.webp)
+
 ![Port](_i/P1050793.webp)
+
 ![Port](_i/P1050808.webp)
 
 ### Mercredi 30, Malte
@@ -130,8 +134,11 @@ Samedi, j’ai terminé le premier jet de mon histoire d’amour. Je relis, je l
 Cette campagne me donne l’idée d’un projet d’écriture, dont les chapitres ne seraient débloqués qu’au fil des souscriptions. Plus les lecteurs souscriraient, plus le livre serait long, par exemple, avec des options, genre des thèmes s’ajouteraient peu à peu.
 
 ![Ferry](_i/P1060015.webp)
+
 ![Gozo](_i/P1060021.webp)
+
 ![Ir-Rabat](_i/P1060036.webp)
+
 ![Forteresse](_i/IMG_0720-1.webp)
 
 #carnets #y2018 #2018-6-3-7h38

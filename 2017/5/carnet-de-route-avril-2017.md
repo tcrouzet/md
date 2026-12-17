@@ -1,7 +1,5 @@
 # Avril 2017
 
-![](_i/20170413-2.webp)
-
 ### Samedi 1er avril, Balaruc
 
 ![](_i/20170401-1.webp)
@@ -44,11 +42,13 @@ J’en suis à un embranchement assez ordinaire de ma vie d’écrivain. Sa simp
 2. *Résistants* ne marche pas, et je n’ai vraiment plus aucune raison d’embêter les éditeurs avec ma camelote. Ce qui implique de continuer seul, librement, mais seul.
 
 ![](_i/20170412-1.webp)
+
 ![](_i/20170412-2.webp)
 
 ### Jeudi 13, Sainte-Croix-Vallée-Française
 
 ![](_i/20170413-1.webp)
+
 ![](_i/20170413-2.webp)
 
 ### Lundi 17, Balaruc

@@ -1,7 +1,5 @@
 # Juin 2018
 
-![Orage](_i/P1060064.webp)
-
 ### Vendredi 1er, Malte
 
 Coup de foudre pour La Valette, ville avec une multitude de perspectives sur la mer et les ports qui entourent sa presqu’île. Une ville musée, une ville orthonormée, mais une ville qu’il faut explorer, en prenant le temps que seuls possèdent ses familiers. Peut-être qu’il y a trop de touristes, trop de passage, reste que j’aimerais y revenir, y traîner pour y écrire, ce que je n’ai pas fait, la tête prise en étaux par notre projet d’expatriation d’un an.
@@ -22,19 +20,19 @@ Passage coupé de mon roman d’amour. C’est l’histoire d’un écrivain, ma
 
 Dans son chapitre 4, Lisa Cron explique que le protagoniste d’une histoire doit avoir un agenda.
 
-> The driving question is: what would it cost, emotionally, to achieve that goal?
+>The driving question is: what would it cost, emotionally, to achieve that goal?
 
 Dans mon roman, pour écrire son best-seller, mon héros pense qu’il doit tromper sa femme qu’il aime. Ça va donc lui coûter très cher émotionnellement, peut-être trop cher.
 
-> If you don’t provide your protagonist with a driving deep-seated need that he believes his quest will fulfill, the things that happen will feel random.
+>If you don’t provide your protagonist with a driving deep-seated need that he believes his quest will fulfill, the things that happen will feel random.
 
 Si le protagoniste n’a pas de but, il est impossible de lier les évènements de la trame narrative et le récit perd toute intelligibilité. Lisa Cron précise :
 
-> It’s like watching football with no idea what the rules are.
+>It’s like watching football with no idea what the rules are.
 
 Perso, j’adorerais voir un match de foot sans en connaître les règles et jouer justement à les reconstruire.
 
-> Simply knowing that Wanda wants a boyfriend real bad isn’t enough. We also have to know why and what issue she needs to come to grips with before she can succeed.
+>Simply knowing that Wanda wants a boyfriend real bad isn’t enough. We also have to know why and what issue she needs to come to grips with before she can succeed.
 
 Pourquoi mon héros veut-il écrire un best-seller ? Au-delà du succès qu’il appelle, il veut que ses enfants l’admirent, que sa femme le respecte, il veut exister au regard des autres, il ne veut plus être un loser, il veut vivre intensément, pleinement, en se respectant.
 
@@ -42,7 +40,7 @@ Dans tous les romans réussis, le protagoniste se retrouverait avec deux buts, l
 
 Lisa Cron explique qu’un protagoniste lancé dans une histoire parce qu’il lui arrive quelque chose, genre un accident, ne fait pas une bonne histoire, parce que le double but du protagoniste n’est pas profondément ancré en lui, antérieurement au début de l’histoire.
 
-> We care passionately about what your protagonist would do—as long as we know why.
+>We care passionately about what your protagonist would do—as long as we know why.
 
 D’où la nécessité d’expliciter les buts interne et externe assez vite dès le début, ce qui est le cas dès le premier paragraphe de mon roman.
 
@@ -51,18 +49,23 @@ Lisa Cron termine son chapitre par une check-list.
 **Do you know what your protagonist wants?** What does she desire most? What is her agenda, her raison d’être?
 
 *Mon héros veut éprouver des émotions fortes. Il veut se sentir vivre. Il veut s’arracher à l’ordinaire de sa vie ennuyeuse. Il ne veut plus vivre par procuration. Ses désirs sont universels. Les lecteurs peuvent les comprendre et les partager.*
+
 **Do you know why your protagonist wants what he wants?** What does achieving his goal mean to him, specifically? Do you know why? In short, what’s his motivation?
 
 *Prisonnier de la normalité, il ne ressent plus rien. Il doit changer quelque chose dans sa vie pour se remettre en route.*
+
 **Do you know what your protagonist’s external goal is?** What specific goal does his desire catapult him toward? Beware of simply shoving him into a generic “bad situation” just to see what he will do. Remember, achieving his goal must fulfill a longstanding need or desire—and force him to face a deep-seated fear in the process.
 
 *Écrire un best-seller.*
+
 **Do you know what your protagonist’s internal goal is?** One way of arriving at this is to ask yourself, What does achieving her external goal mean to her? How does she think it will affect how she sees herself? What does she think it will say about her? Is she right? Or is her internal goal at odds with her external goal?
 
 *Il veut s’aimer et que les autres l’aiment (reformulation du but interne)*
+
 **Does your protagonist’s goal force her to face a specific longstanding problem or fear?** What secret terror must she face to get there? What deeply held belief will she have to question? What has she spent her whole life avoiding that she now must either look straight in the eye or wave the white flag of defeat? »
 
 *Interroger son rapport à sa femme, aux femmes en général, à pondérer la valeur de l’amour, de la fidélité. Interroger sa position dans le monde, passer du rôle de spectateur à celui d’acteur.*
+
 ### Samedi 9, Balaruc
 
 [Neil Jomunsi s’interroge sur le temps nécessaire à la création.](https://page42.org/le-temps-de-lecrivain-sorganiser-pour-ecrire-malgre-le-monde/) Je ne pense pas qu’il s’agisse d’une question de temps, mais plutôt d’énergie. Quand j’ai de l’énergie, je trouve toujours le temps. Et quand j’en manque, j’ai beau avoir du temps, je n’écris rien de bon. Voilà pourquoi je fais du sport, c’est une façon de me charger en énergie, même si ça me prend beaucoup de temps.
@@ -74,6 +77,7 @@ Je suis sorti de l’époque où je croyais que je n’aurais jamais assez de te
 ### Lundi 11, Balaruc
 
 ![Orage](_i/P1060064.webp)
+
 ![Orage](_i/P1060073.webp)
 
 ### Vendredi 15, Balaruc

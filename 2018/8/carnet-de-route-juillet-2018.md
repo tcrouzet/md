@@ -1,7 +1,5 @@
 # Juillet 2018
 
-![La tentation d'Ève](_i/P1060133.webp)
-
 ### Lundi 2, Balaruc
 
 Ce carnet est le lieu de ma médiocrité. Il exprime mes errements. Mes malaises. Mes flottements, et peut-être eux plus que toute autre chose, parce que quand je suis plongé dans la création, donc dans une forme d’extase, j’écris peu ici, sauf quand je voyage.
@@ -71,9 +69,13 @@ Je parle de ma déconnexion de 2011. Je parle d’internet comme territoire. On 
 Au café, avec un photographe dont j’ai oublié le nom. Je parle de la barque de mon père qui pourrit dans mon jardin. Personne n’en veut. J’évoque l’idée de la détruire à coups de masse. « Casser la barque », me dit le photographe. Oui, peut-être ainsi finir par digérer mon père.
 
 ![Autun, cathédrale](_i/P1060108.webp)
+
 ![Autun, cathédrale](_i/P1060115.webp)
+
 ![Autun, jardin](_i/P1060116.webp)
+
 ![Autun, cathédrale](_i/P1060117.webp)
+
 ![Autun, verdure](_i/P1060123.webp)
 
 ### Samedi 14, Autun
@@ -85,6 +87,7 @@ Je m’en vais courir dans la forêt au-dessus de la ville, dont la cathédrale 
 Autun, ville ancienne, à l’aspect ancien, impression délectable d’être au XIXe ou dans un roman de Simenon. Des panneaux à vendre à toutes les fenêtres. La population serait passée de 25 000 habitants à 15 000 en une décennie. Un drame : au contraire, le charme de cette dépopulation est certain, la ville respire sur un rythme unique en notre temps. Je visite le musée Rolin. Avec ses mille ans d’âge, l’Ève à la belle poitrine me fait de l’œil. Puis nous parlons encore, déjeunons, prenons le bus jusqu’au mont Beuvray où se prolonge le festival. Je ne me sens pas très bien dans cette espèce de pelouse arrachée d’un parc parisien. Retour avant la nuit, dans la ville où à 21 heures il est déjà difficile de se faire servir à manger.
 
 ![La tentation d’Ève](_i/P1060132.webp)
+
 ![La tentation d’Ève](_i/P1060133.webp)
 
 ### Dimanche 15, Autun
@@ -100,6 +103,7 @@ Dans la semaine, j’ai cherché à rétablir le contact avec un vieil ami qui, 
 ### Lundi 16, Autun
 
 ![Autun, la gare](_i/P1060149.webp)
+
 ![Autun, la gare](_i/P1060153.webp)
 
 ### Lundi 16, Balaruc

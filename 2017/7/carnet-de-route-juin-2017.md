@@ -1,7 +1,5 @@
 # Juin 2017
 
-![Le Lac](_i/lelac.webp)
-
 ### Jeudi 1er, Paris
 
 J’ai commencé la journée par *[Europe 1](../../page/resistants)*, puis j’ai enchaîné avec les amis… et, peu à peu, ils éveillent des envies, parce que la ville avec son agitation impose d’exister ou de succomber. Y venir, y charger des désirs et s’enfuir.
@@ -181,6 +179,7 @@ Voilà peut-être que sans le vouloir j’en reviens à son histoire, et voilà 
 Parfois je me demande si ma capacité à jouir n’est pas liée à l’incapacité des autres à m’imiter. Pendant que je suis sur mon banc, eux sont enfermés dans la salle de conférence. Ce soir, comment leur avouer que je me suis shooté tout l’après-midi avec un cocktail de drogues neurales exsudées par mon cerveau avec la même générosité que les blés transpirant sous la canicule ?
 
 ![Bossey 1](_i/2017_6_19b.webp)
+
 ![Bossey 2](_i/2017_6_19c.webp)
 
 ### Mardi 20, Chateau-Bossey
@@ -198,7 +197,9 @@ J’ai un hôtel hors de prix avec une chambre qui donne sur les voies de triage
 La ville est moins propice à l’extase que la campagne, parce qu’elle est bruyante, et surtout animée, construite pour attirer l’attention, donc déclencher des désirs. Bateaux qui invitent à traverser le lac, filles délurées, boutiques, pâtisseries, terrasses ombragées… Comment méditer dans ces conditions ? Je peux bien faire le vide en moi, mais cet exercice accapare toute mon attention, là où, à la campagne, il ne me demande aucun effort, laissant de la place pour que jaillissent des pensées.
 
 ![Bleu Léman](_i/2017_6_20a.webp)
+
 ![Bleu Léman 2](_i/2017_6_20b.webp)
+
 ![Bleu Léman 3](_i/2017_6_20c.webp)
 
 ### Mercredi 21, Genève
@@ -229,7 +230,7 @@ Finalement, j’ai été obligé d’admettre que j’étais assez conventionnel
 
 ### Dimanche 25, Balaruc
 
-Une animatrice bénévole de Wattpad m’annonce qu’elle a mis en avant [*Adam*](https://www.wattpad.com/story/108637519-adam). Je réponds : « Super… je vais voir si ça fait bouger les vues. » Un petit échange s’en suit où je résume mes *a priori* quant à l’évolution vers la socialisation à outrance de Wattpad. Réponse de l’animatrice : « Eh bien ce n’est clairement pas notre expérience de la plateforme et pas, non plus, notre façon d’être autrices dessus. » Puis elle ajoute : « Excuse-moi d’être aussi directe, mais, je t’annonce un truc plutôt cool avec la mise en avant d’*Adam* et tu dois être la seule personne sur les quelques deux cent comptes que j’ai contacté qui ait une réaction aussi... blasée ? »
+Une animatrice bénévole de Wattpad m’annonce qu’elle a mis en avant [*Adam*](https://www.wattpad.com/story/108637519-adam). Je réponds : « Super… je vais voir si ça fait bouger les vues. » Un petit échange s’en suit où je résume mes *a priori* quant à l’évolution vers la socialisation à outrance de Wattpad. Réponse de l’animatrice : « Eh bien ce n’est clairement pas notre expérience de la plateforme et pas, non plus, notre façon d’être autrices dessus. » Puis elle ajoute : « Excuse-moi d’être aussi directe, mais, je t’annonce un truc plutôt cool avec la mise en avant d’*Adam* et tu dois être la seule personne sur les quelques deux cent comptes que j’ai contacté qui ait une réaction aussi… blasée ? »
 
 Je finis par comprendre que j’aurais dû m’extasier d’avoir été choisi (avec 200 autres), que j’aurais dû lancer des mercis à n’en plus finir, tout cela parce qu’une plateforme tente de me tondre la laine sur le dos (en exploitant au passage des bénévoles). Cet échange démontre ce que je pressentais, soit que Wattpad évolue vers la socialisation plutôt que vers la littérature, et que la plupart des jeunes qui y publient n’en sont même pas conscients. Parce que mon animatrice, en contactant 200 auteurs en son nom propre, ne fait pas autre chose que sa promo, tout ça bien sûr pour notre plus grand bénéfice collectif.
 

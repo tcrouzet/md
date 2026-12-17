@@ -1,7 +1,5 @@
 # Mars 2020
 
-![5 mars au soir](_i/IMG_9449.webp)
-
 ### Lundi 2, Balaruc
 
 Je termine de monter mon nouveau vélo pour le bikepacking. Démangeaisons dans les pattes, envie de partir explorer avec les copains.
@@ -11,6 +9,7 @@ Je termine de monter mon nouveau vélo pour le bikepacking. Démangeaisons dans 
 ### Mardi 3, Balaruc
 
 Dans la boulangerie, ils portent tous des gants, mais ils n’en changent jamais. Comment leur dire que ça ne sert à rien ? Le virus ne pénètre pas par la peau. Ils feraient mieux pratiquer l’hygiène des mains à longueur de journée, de refuser les paiements en liquide, de n’avoir jamais le moindre contact direct ou indirect avec les clients.
+
 ![Sète au loin](_i/IMG_9443.webp)
 
 ### Mercredi 4, Balaruc
@@ -20,6 +19,8 @@ Le mois a commencé, je ne m’en suis pas rendu compte. Je cours après le temp
 ### Jeudi 5, Balaruc
 
 L’OMS relève le taux de mortalité du coronavirus à 3,4 %. C’est absurde. Pour connaître le taux de mortalité, il faut connaître le nombre réel de cas, or nous ne connaissons que les cas identifiés, seulement une fraction de la totalité. Annoncer un tel taux de mortalité, presque celui de la grippe espagnole de 1918-1919, c’est juste irrationnel, à moins qu’il ne s’agisse d’une stratégie pour faire réagir les gouvernements et leur faire prendre des mesures radicales (même Trump n’y croit pas, pour une fois je suis d’accord avec lui).
+
+![5 mars au soir](_i/IMG_9449.webp)
 
 ### Vendredi 6, Balaruc
 
@@ -46,7 +47,9 @@ J’attrape par hasard un livre d’Annie Ernaux, *L’Occupation*, c’est une 
 Longue balade gravel. Je roule vers l’ouest, toujours plus loin, avec les Pyrénées blanches en ligne de mire. C’est somptueux. Je ne voudrais être nulle part ailleurs, pas même devant mon clavier à écrire. J’ai déjà assez écrit. Un lecteur, je ne sais pas si je dois l’appeler ainsi, suite à [la republication d’un vieil article](../3/lhistoire-du-pape-des-solutions-hydro-alcooliques.md), me demande de le lui résumer en dix lignes parce que justement je tirerais à la ligne. Dire que cet article est déjà [le résumé du *Geste qui sauve](../../page/le-geste-qui-sauve). Si lire vous fatigue, ne lisez plus, et ne m’emmerdez pas. Comme ces chasseurs qui ce matin, alors que la chasse est fermée, faisaient une battue administrative ordonnée par le préfet. Foutage de gueule. S’il y a trop de sangliers, installez des pièges et arrêtez de nous menacer avec vos armes. La chasse ne devrait être autorisée que sur les terrains privés. Là, ils m’ont imposé un détour par une route alors que je voulais passer par un chemin public, en plus balisée VTT par la fédération française de cyclisme. Tout est normal, comme ces avions qui volent à vide pour que les compagnies ne perdent pas leurs lignes au profit d’autres compagnies. Il y a des jours où l’absurdité m’ensevelit, heureusement la lumière est encore plus forte. Elle surpasse les pingreries et les fait oublier. Même à la veille de la fin du monde, elle pourrait encore être sublime.
 
 ![Les Pyrénées au bout de la route](_i/IMG_9551.webp)
+
 ![Les chemins que j’aime](_i/IMG_9560.webp)
+
 ![Toujours les Pyrénées](_i/IMG_9563.webp)
 
 ### Jeudi 12, Balaruc
@@ -128,6 +131,7 @@ Première sortie pour aller faire des courses. Les clients prudents. Les caissi�
 Tim 15 ans, c’est une date dans la vie. Puis je vais faire mon cercle à vélo. Dans le petit bois, une nana qui promène son chien m’insulte alors qu’elle m’empêche de prendre le chemin barré par sa laisse démesurément longue.
 
 ![Avant de me faire insulter](_i/IMG_9855.webp)
+
 ![Sète](_i/IMG_9863.webp)
 
 ### Jeudi 26, Balaruc

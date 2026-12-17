@@ -1,7 +1,5 @@
 # Octobre 2018
 
-![Wynwood](_i/P1070585.webp)
-
 ### Lundi 1er, Vol pour New York
 
 Je lis *La recherche* depuis trente ans et j’ai toujours l’impression de lire un nouveau livre. Je visite un pays familier, mais chaque fois m’arrête dans des villes différentes où seule la qualité de l’air ne varie pas. Proust me reste insaisissable. Convexe. Cyclique. J’ai souvent du mal à savoir dans quelle partie de son œuvre je suis, tant les couches narratives s’empilent et se répondent. La lecture électronique intensifie cette sensation, arrêtée un jour, reprise des semaines plus tard au point où elle a été laissée, sans besoin de passer par une couverture, d’atteindre un marque-page, et de revivre ainsi le livre en accéléré.
@@ -31,10 +29,15 @@ Je marche vers le sud, accompagnant les joggeurs et les cyclistes, puis bifurque
 Je me souviens de 1991, de mon excitation, de ma boulimie. Je croise des gens qui visitent New York pour la première fois. L’énergie est palpable, un peu enivrante, je rentre épuisé. Et là, pas de Kindle, je l’ai perdu, sans doute dans l’avion. Toutes mes lectures en cours envolées, tous mes surlignages depuis des années. Je me sens un peu nu sans le compagnon de mes nuits d’insomnie, mais l’appart de mon ami déborde de bouquins. Je me couche avec [*Le roi mystère*](http://www.fabula.org/actualites/a-cohen-le-roi-mystere-entretiens_34071.php), un livre d’entretiens avec Albert Cohen, où j’y découvre de l’intérieur ce qu’être juif a été pour les gens de sa génération, ou plutôt ce que les regards extérieurs ont fait vivre aux Juifs. Je savais, mais là je ressens, je vis, j’ai mal.
 
 ![Centralo Park](_i/P1060943.webp)
+
 ![West Side](_i/P1060999.webp)
+
 ![West Side](_i/P1070004.webp)
+
 ![West Side](_i/P1070023.webp)
+
 ![West Side](_i/P1070082.webp)
+
 ![De ma chambre](_i/P1070093.webp)
 
 ### Mardi 2, New York
@@ -72,9 +75,13 @@ Je quitte mon amie, marche jusqu’à Brooklyn Bridge, bascule sur l’autre riv
 Je marche, je marche, et ça pétarade de partout. Oublier la Floride, c’est ici que je veux vivre. La ville s’est détendue par rapport aux années 1990, les gens sont cools, bourrés d’énergie sans paraître stressés. Je vois la ville comme je la rêve, avec de longues promenades au bord de l’eau, des jardins suspendus au-dessus du courant, des immeubles jaillis de partout, et toujours la mer qui entre, qui se glisse entre les yeux et les narines.
 
 ![Jardin-Cimetière](_i/P1070127.webp)
+
 ![Building](_i/P1070134.webp)
+
 ![Brooklyn Bridge](_i/P1070162.webp)
+
 ![Manhattan](_i/P1070192.webp)
+
 ![Brooklyn](_i/P1070196.webp)
 
 ### Mercredi 3, New York
@@ -84,10 +91,15 @@ Je suis retourné du côté de Brooklyn apporter un truc à une amie d’une ami
 J’ai longuement regardé la skyline, chaque fois fuyant son gigantisme pour m’attacher à des détails, des passants, des bateaux, des rêveurs enracinés comme moi au bord de l’Hudson. Quand je prenais conscience que j’avais détourné mon attention du paysage général, je sursautais, tentais de l’appréhender, mais insidieusement mes yeux revenaient s’attacher à des détails, comme si l’énormité de la ville m’était inaccessible. Une fois mes sens saturés, je ne parviens pas à rester visé sur cette peinture all-over, qui par son absence de sujet met mon cerveau en panique. Les gens éprouvent-ils la même chose dans les régimes trop libertaires ? Malgré eux, ils veulent un retour de l’autorité, comme moi d’un sujet à mes observations, parce que je m’en trouve rassuré.
 
 ![De ma chambre](_i/P1070217.webp)
+
 ![Manhattan Bridge](_i/P1070223.webp)
+
 ![Brooklyn](_i/P1070227.webp)
+
 ![Manhattan depuis Brooklyn](_i/P1070230.webp)
+
 ![Manhattan](_i/P1070240.webp)
+
 ![Manhattan](_i/P1070299.webp)
 
 Après plus d’une heure de bateau de Brooklyng Bridge jusqu’à Bay Ridge, puis retour jusqu’à Wall Street, je suis un peu ivre de tout ce que j’ai vu, imaginée aussi, me voyant immigrant accueilli par la Statue de la Liberté, en un autre temps, où la ville devait être charbonneuse et fumeuse alors qu’aujourd’hui ses vitres éclaboussent de bleu et d’argent (au propre et au figuré).
@@ -99,6 +111,7 @@ Je comprends pourquoi les terroristes ont frappé là, juste devant moi, un lieu
 La double fontaine de Ground Zero (ça marche avec *Temps Zéro*) ressemble à un trou noir, une boucle infinie à la Escher. Et tous ces noms de victimes, difficile de ne pas être ému, surtout quand on a vu en direct les tours s’écrouler, puis les images passer en boucle, avec les petits corps se jetant dans le vide.
 
 ![Wall Street](_i/P1070317.webp)
+
 ![Ground Zero](_i/P1070328.webp)
 
 Je marche jusqu’au Whitney Museum pour prendre la High Line, coulée verte inspirée de celle de Paris. Trop tard, elle est fermée, je m’assois au soleil sur une des chaises mises à disposition des passants. Toutes les villes devraient prendre cette habitude de transformer le moindre espace en parc public.
@@ -140,9 +153,13 @@ Je reste longuement assis sous un mur de verre, à regarder les agencements mill
 Arrivé au bout de la High Line, j’observe des ouvriers détruire un bâtiment, défaisant avec méthode le travail que d’autres ont fait un siècle plus tôt avec tout autant de méthode. La ville se construit comme une œuvre sans cesse remise en question. Rien n’est déifié, uniquement de la matière à moudre, à vivre.
 
 ![9th Street](_i/P1070347.webp)
+
 ![High Line](_i/P1070381.webp)
+
 ![High Line](_i/P1070387.webp)
+
 ![High Line](_i/P1070392.webp)
+
 ![High Line](_i/P1070401.webp)
 
 J’entre dans le Whitney Museum. Il y a la queue aux caisses et dehors l’air est trop doux pour que je m’enferme, d’autant que pour demain s’annonce une sérieuse chute de température. Alors je prends le métro A jusqu’au Cloister, cette église en partie piquée du côté de Saint-Guilhem-le-Désert.
@@ -192,6 +209,7 @@ Parfois, je déraille. Hier, j’ai aperçu dans une vitrine une espèce de tour
 Le pire, pas plutôt dépassé la 50th street, en remontant la 9th avenue, j’ai enchaîné les devantures appétissantes, avant que ça devienne quasi irrésistible dans l’Upper West Side, que j’ai arpenté jusqu’au sommet de la 10th avenue, avant de descendre vers l’Hudson et de rentrer tout doucement vers la jetée où j’ai échouée lundi soir à mon arrivée.
 
 ![West Side](_i/P1070450.webp)
+
 ![Sun set](_i/P1070425.webp)
 
 ### Samedi 6, New York
@@ -309,11 +327,17 @@ Je boucle ma nouvelle *Temps Zéro*, avec tant de difficultés que j’ai l’im
 Je tourne en rond, la Floride me paralyse à tous les étages de ma vie. Je n’écris pas, je suis incapable d’acheter un vélo, incapable de ne rien faire sans fainéanter, même lire me devient difficile. Ça cogne partout. Je n’ai plus de place nulle part. Je voudrais sans cesse être ailleurs. À Miami Beach, je ne vois que des femmes vulgaires en mousselines argentées, montant leurs fesses flasques sans le moindre complexe. À Wynwood, j’attrape une image par-ci par-là, sans réussir à me dire que je mets un pas devant l’autre pour avancer, au contraire je me perds, ou pire je fais du sur place.
 
 ![Miami Beach](_i/P1070483.webp)
+
 ![Wynwood](_i/P1070533.webp)
+
 ![Wynwood](_i/P1070543.webp)
+
 ![Wynwood](_i/P1070554.webp)
+
 ![Miami Beach](_i/P1070558-1.webp)
+
 ![Wynwood](_i/P1070585.webp)
+
 ![Wynwood](_i/P1070589.webp)
 
 ### Lundi 22, Weston
@@ -393,7 +417,9 @@ Homestead n’est pas seulement la terre brûlée décrite par Rahmy. C’est au
 Jardin du musée Pérez. Cocotiers plantés dans un parvis de béton, pavage granuleux, en devers sur Biscayne Bay. Une brise douce, un air de printemps. Sensation d’un temps altéré, de déjà sortir de l’hiver pour entrer dans une saison magique.
 
 ![Musée Pérez](_i/P1070613.webp)
+
 ![Musée Pérez](_i/P1070618.webp)
+
 ![Musée Pérez](_i/P1070620.webp)
 
 J’ai commencé mes recherches pour *Adapt to Adopt*. Une question. Depuis quand l’alcool est-il utilisé comme désinfectant ? Depuis quand sait-on qu’il tue les germes ? Cette découverte est nécessairement postérieure à la découverte des germes par Pasteur en 1861. Elle est aussi postérieure à 1865 quand Joseph Lister, au fait des travaux de Pasteur, découvre que le phénol tue les germes et l’utilise dès lors comme désinfectant. Après, en 1878, Robert Koch découvre que la stérilisation à la vapeur est plus efficace que le phénol. Mais aucune référence à l’alcool. Si ces médecins avaient su pour l’alcool, ils l’auraient utilisé. Alors quand ? Je ne trouve rien sur le Net. Didier lui-même ne sait pas. Cette évidence ne l’était pourtant pas encore à la fin du XIXe. Isa en conclut qu’une femme a découvert le pouvoir désinfectant de l’alcool et que l’histoire l’a oubliée. « Normal, c’était une femme. »
@@ -411,12 +437,19 @@ J’aime ces moments qui font deviner une apocalypse douce. Tous les humains aur
 Un seul banc face au lac, déroulé dans sa plus grande longueur, avec un méandre qui là-bas pourrait partir loin, et qui finalement s’achève par une boucle comme une autre, connecté à une autre, puis aux Everglades.
 
 ![Savanna](_i/P1070677.webp)
+
 ![Savanna](_i/P1070678.webp)
+
 ![Savanna](_i/P1070684.webp)
+
 ![Savanna](_i/P1070682.webp)
+
 ![Savanna](_i/P1070700.webp)
+
 ![Savanna](_i/P1070706.webp)
+
 ![Savanna](_i/P1070753.webp)
+
 ![Savanna](_i/P1070754.webp)
 
 ### Mardi 30, Weston

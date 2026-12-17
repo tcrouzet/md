@@ -1,7 +1,5 @@
 # Novembre 2018
 
-![Bahia Honda Bridge](_i/P1070969.webp)
-
 ### Jeudi 1er, Weston
 
 On nous demande sans cesse « Alors c’est comment la Floride ? » Je réponds : « C’est très plat à tous les sens du terme. » Il me faudrait développer. Parler des contrastes entre les populations qui se tiennent à l’écart les unes des autres : Latinos, Black, White… Nous n’appartenons à aucune de ces communautés, et bien sûr pas davantage à celle des invisibles, des nouveaux émigrants fuyant la pauvreté en Amérique Centrale et en Amérique du Sud, tout juste aperçus tant ils se font petits sur leurs grosses tondeuses.
@@ -27,10 +25,15 @@ J’ai toujours fait le contraire de mon père pour finir par découvrir que je 
 Design district. Sorte de mall à ciel ouvert où les marques de luxe ont ouvert leurs échoppes. Architecture plaisante, mais le concept est déprimant, d’autant qu’après nous roulons jusqu’à un restaurant conseillé par le Lonely Planet, l’odeur me noue immédiatement le ventre, il y fait si sombre que nous devons éclairer les menus avec nos portables, je ne commande rien, je sors marcher le long de l’US1, remonte un chaos de bouibouis, de motels, un désordre périurbain qui répond à ma confusion mentale. Qu’est-ce que je fous là ? Pourquoi je m’impose ça ? Pourquoi je l’accepte ?
 
 ![Art District](_i/P1070811.webp)
+
 ![Art District](_i/P1070818.webp)
+
 ![Art District](_i/P1070822.webp)
+
 ![Art District](_i/P1070825.webp)
+
 ![Art District](_i/P1070836.webp)
+
 ![Art District](_i/P1070866.webp)
 
 ### Dimanche 6, Key Biscayne
@@ -160,8 +163,11 @@ Coup de barre monstre après 90 km. Je fais le plein de Gatorade dans une stati
 J’en reviens toujours aux arbres, aux nuages de Floride, leur ajoutant ici des maisons à claire-voie, leurs persiennes inclinées rappelant une douceur d’avant la climatisation. Mais au moindre pas de travers, je franchis l’entrée du centre commercial de Duval Street.
 
 ![Route des keys à vélo](_i/IMG_1938.webp)
+
 ![Banian](_i/P1070926.webp)
+
 ![Banian house](_i/P1070931.webp)
+
 ![Kapok](_i/P1070939.webp)
 
 ---
@@ -185,7 +191,9 @@ Je me vois visitant ma propre maison transformée après ma mort en musée. Je n
 Retour en voiture par la route des Keys. Nous déroulons une bande blanche entre des bleus blondis par les sables, des aigues-marines virant aux turquoises, des verts bouteille se perdant dans l’azur. Nous nous arrêtons aux pieds de l’ancien pont de chemin de fer de Bahia Honda. Une idée de ce que pourrait être la fin de notre civilisation, une route détruite comme on en voit dans les films postapocalyptiques, des iguanes à l’affût dans les buissons, la nature irradiée reprenant le dessus.
 
 ![Bahia Honda Bridge](_i/P1070969.webp)
+
 ![Old bridge](_i/P1070975.webp)
+
 ![Old bridge](_i/P1070985.webp)
 
 ### Mardi 20, Weston
@@ -195,6 +203,7 @@ Hemingway écrit dans une lettre : « The hardest thing in the world to do is t
 ### Mercredi 21, Everglades
 
 ![Sawgrass](_i/IMG_1979.webp)
+
 ![Grue](_i/IMG_1987.webp)
 
 ### Jeudi 22, Weston
@@ -218,7 +227,9 @@ Il suffit de coder pour comprendre l’origine du [*junk DNA*](https://fr.wikipe
 J’en ai terminé avec la remise en forme du blog, la simplification du code, aussi de l’interface, du moins il est plus en accord avec ce que je veux faire : publier mon carnet, des livres, travailler à des séries. *[Born to Bike](../../page/borntobike)* ressemblera à un livre, diffusé par chapitre, à lire dans l’ordre chronologique. Impression que ce travail technique a dévoré novembre, que je n’ai pas vécu, ou peu. La technique a toujours cet effet pernicieux sur moi. Je devrais la détester, je n’y arrive pas, pourtant elle me montre son fond pervers. Je ne suis pas sûr que les autres techniciens soient mieux protégés que moi. La technique dévore ses producteurs avant de dévorer ses utilisateurs, dans les deux cas dans l’espoir d’un monde meilleur, d’une vie meilleure. Il ne faut pas hésiter à rire.
 
 ![Nouvelle version du blog](_i/P1080068.webp)
+
 ![À vélo](_i/P1080048.webp)
+
 ![À vélo](_i/P1080061.webp)
 
 ### Lundi 26, Weston

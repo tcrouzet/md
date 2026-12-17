@@ -1,10 +1,9 @@
 # Mars 2018
 
-![Pyrénées, le matin](_i/20180306-1.webp)
-
 ### Samedi 3, Balaruc
 
 *[One Minute](../../page/une-minute)* est le roman de l’hypermobilité. Nous sautons de personnage en personnage et de lieu en lieu comme nous autres d’un bout à l’autre du monde. Si je crée la version numérique du texte, l’application révélera un nouveau chapitre qu’après une distance parcourue, ou qu’après un certain nombre d’activités numériques, ou qu’après un certain temps… afficher le message à l’heure exacte de la scène, peut-être…
+
 ![Chez moi](_i/20180303-1.webp)
 
 ### Dimanche 4, Balaruc
@@ -16,6 +15,7 @@ Je publie aujourd’hui mon carnet de février. Immédiatement, un inconnu comme
 De gros nuages noirs de pluie remontent de la Méditerranée et l’eau de l’étang verdit, pendant qu’à l’horizon une lumière blanche perce des nuages moins épais, traçant un contour éblouissant. Je ne photographie pas, ce spectacle se joue dans une infime frange qui pour être appréciée impliquerait de grossir démesurément mes images.
 
 ![Soir](_i/20180304-1.webp)
+
 ![Soir](_i/20180304-2.webp)
 
 ### Lundi 5, Balaruc
@@ -57,6 +57,7 @@ Je viens de rénover mon blog, notamment en plaçant une image en tête des bill
 Je vois passer un appel pour une bourse d’écriture numérique où il est expliqué que le format ePub 3 doit être mis en avant. Comment dire ? Si dans le monde numérique une innovation ne prend pas au bout de dix ans, on peut en conclure qu’il s’agissait d’une mauvaise idée. C’est le cas de l’ePub 3, qui avait l’espoir de nous aider à créer des livres enrichis sans trop plonger dans le code. Mais cette approche ne permet pas d’exploiter toute la puissance des appareils de lecture, voilà pourquoi il est désormais plus simple de créer des applications avec des frameworks comme [React Native](http://facebook.github.io/react-native/). Adieu l’ePub 3.
 
 ![Capitelle](_i/20180311-1.webp)
+
 ![Garrigue](_i/20180311-2.webp)
 
 ### Lundi 12, Paris
@@ -76,9 +77,13 @@ Quand je me connecte au Wifi, je dois cliquer la case « 50+ », il n’y a ri
 Il m’arrive souvent de m’imaginer mort, brutalement, et alors que mes proches reconstituent mes derniers instants à travers mes dernières phrases, mes dernières photos, enfouies dans un disque dur, peut-être dupliquées dans le cloud et immédiatement rescynchonisées sur les machines que je n’aurais pas emportées avec moi, et qui n’auraient pas péri avec moi. Ça pourrait être le sujet d’une fiction. Les derniers moments d’un tel, un texte en spirale, avec toujours de nouveaux détails qui surgiraient. Ce scénario me paraît si évident qu’il a déjà dû être écrit cent fois.
 
 ![CDG](_i/20180312-2.webp)
+
 ![CDG](_i/20180312-3.webp)
+
 ![CDG](_i/20180312-4.webp)
+
 ![CDG](_i/20180312-6.webp)
+
 ![CDG](_i/20180312-7.webp)
 
 ### Mardi 13, Bucarest
@@ -114,8 +119,11 @@ Ce matin, j’ai vu un blogueur expliquer comment publier une histoire qui march
 Bucarest est une ville sans énergie, la chape communiste pèse encore sur ses épaules, comme tous ces nuages si épais, si empilés, qu’ils en deviennent indiscernables. La nuit approche, je vais reprendre mes zigzags, cette fois dans le but de regagner mon hôtel.
 
 ![Maison des architectes](_i/20180313-1.webp)
+
 ![Ruelle des parapluies](_i/20180313-2.webp)
+
 ![Taxis](_i/20180313-3.webp)
+
 ![Perspective parisienne](_i/20180313-4.webp)
 
 ### Mercredi 14, Bucarest
@@ -131,6 +139,7 @@ Je signe des *[Le geste qui sauve](../../page/le-geste-qui-sauve)*, ou plus pré
 En fin d’après midi, nous quittons la lépreuse Bucarest pour Brasov. Bientôt la route approche la chaîne enneigée des Carpates, avant de se faufiler entre des haies de sapins et de maisons colorées, aux façades sculptées. Impression d’être quelque part à mi chemin entre les hauts plateaux mexicains et les Rocheuses. Nous atteignons la ville tant vantée, et nous voilà installés dans un nouvel hôtel de luxe si moderne que je dois pisser dans le noir parce que je ne réussis pas à allumer la lumière. Et puis, c’est la nouvelle conférence de Didier devant une salle bondée, et moi après de signer non-stop pendant une heure, parfois j’ai envie d’exploser de rire tant les gens se pressent autour de moi quitte à m’étouffer. Mais que de joie chez tous ces membres de la gent médicale. Nous sommes merveilleusement accueillis et peut-être que demain des vies seront sauvées à cause de tout ce qui aura été glissé dans les esprits. Je participe à ma petite échelle à cette noble œuvre. Pendant que Didier parle, je découvre la mort de Stephen Hawking. Je le croyais immortel.
 
 ![Je signe](_i/20180314-1.webp)
+
 ![J’étouffe](_i/20180314-2.webp)
 
 ---
@@ -218,6 +227,7 @@ Je regarde mon écran, je regarde l’étang, je dois me remettre au travail et 
 ### Mardi 27, Balaruc
 
 ![Soir](_i/20180327-1.webp)
+
 ![Soir](_i/20180327-2.webp)
 
 ### Mercredi 28, Nîmes
@@ -229,7 +239,9 @@ Ce matin, nous avons testé ma géolecture nîmoise, en troupeau, ce qui n’est
 Tous les passants photographient la Maison Carrée, et moi, au premier plan, je me retrouverai dans des mémoires numériques peut-être partagées des milliers de fois, et plus tard des IA dénicheront ma trace en des lieux où j’ai déjà oublié être allé.
 
 ![Une conf](_i/20180328-3.webp)
+
 ![Fac](_i/20180328-1.webp)
+
 ![Quai de la fontaine](_i/20180328-2.webp)
 
 ### Jeudi 29, Nîmes
@@ -241,6 +253,7 @@ Ce matin, je suis arrivé à la Fac par le chemin du Tire cul, une rue en pente,
 Parfois j’ai du mal à comprendre de quoi les universitaires parlent, ce qu’ils entendent par design me reste flou, chacun des mots pris un à un m’est familier sans que le discours global ne s’éclaire. Design d’interface, design d’interaction, design de navigation textuelle, design d’architecture narrative, de paragraphe, de phrase… Tout est design selon moi, et je sens le désir d’inventer des classifications qui permettent de parler de tout, mais au prix de contorsions destinées à tromper l’administration. Trop de perte d’énergie. Faire. Interroger le faire pour mieux refaire ou faire autre chose, autrement, ne pas s’épuiser à des circonvolutions qui me paralyseraient. Le théorique peut stériliser.
 
 Quelques mots sur le théâtre avec Arnaud. Quand on se quitte, il me dit : « Si tu as des envies. » C’est étrange, [*Wilhelm Meister*](https://fr.wikipedia.org/wiki/Les_Ann%C3%A9es_d%27apprentissage_de_Wilhelm_Meister) est un de mes livres cultes. [*L’amour fou*](https://fr.wikipedia.org/wiki/L%27Amour_fou_(film)) de Rivette un de mes films culte. Tous les deux au sujet du théâtre et je n’ai jamais pensé écrire pour le théâtre. Une histoire de rencontre, et même pas. Peut-être la peur de me confronter au vivant, de demander à des corps d’obéir à mes phrases, mais n’est-ce pas cela la géolecture. Pourquoi pas une géolecture théâtrale, où le réel serait mis en scène au fil de balades. Il y a quelque chose par là-bas, quelque chose de flou. Une certitude : aujourd’hui le corps m’intéresse plus que le virtuel. Je dois renier le titre d’auteur numérique. Je suis un auteur, point. [Le dire, le crier…](../3/la-litterature-numerique-est-morte.md)
+
 ![François se joue de moi](_i/20180329-1.webp)
 
 ### Samedi 31, Balaruc

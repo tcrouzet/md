@@ -1,10 +1,9 @@
 # Octobre 2017
 
-![Bleu](_i/20171005-2.webp)
-
 ### Lundi 2, Balaruc
 
 ![Couché de soleil](_i/20171002-2.webp)
+
 ![Soir](_i/20171002-3.webp)
 
 ### Mardi 3, Balaruc
@@ -12,6 +11,7 @@
 Après quelques journées intenses et crispantes de débuging, ma [géolecture](#geolecture) tourne sur iOS et Android. Il ne me reste plus qu’à achever le texte, et trouver des cobayes pour lire dans Montpellier. Pour le moment, nous partons demain faire un petit break en Italie, où je participe à une conférence.
 
 ![Soir](_i/20171003-1.webp)
+
 ![Space invader](_i/20171003-2.webp)
 
 ### Mercredi 4, Bergame
@@ -19,6 +19,7 @@ Après quelques journées intenses et crispantes de débuging, ma [géolecture](
 Nous quittons la maison sous le soleil, passons Grenoble, puis pénétrons dans une sublime vallée de la Maurienne, jaune et rouge, les sommets parfois entourés de ronds de brouillard soufflés par un invisible fumeur de cigares. Après le tunnel du Fréjus, une fois en Italie, le ciel a disparu dans une nappe laiteuse, tout s’est aplati, jusqu’à ce que jaillisse de la brume les tours et les coupoles de Bergame. Cette ville vous attrape tout de suite, avec ses alignements rectilignes encore accrochés à la plaine du Po qui soudain cognent les collines dévalant des Alpes où se perche la ville haute, musée vivant, paysage de conte de fée, avec des empilements de palais enchevêtrés les uns dans les autres, évasés autour de places bordées de monuments glorieux.
 
 ![Vers Grenoble](_i/20171004-1.webp)
+
 ![Bergame](_i/20171004-2.webp)
 
 ---
@@ -48,10 +49,15 @@ Des vagues battent le quai et la plage, émises depuis l’autre bout du lac, qu
 Quand j’écris en extérieur, je devrais noter mes coordonnées GPS, que plus tard vous puissiez voir par mes yeux, vous asseoir sur le même banc, par une semblable après-midi ensoleillée de début octobre. La littérature deviendrait une expérience du corps, et non seulement un jeu d’esprit. Je n’aurais pas besoin de décrire la brume bleutée, ce nimbe qui délave le bleu, vous pourriez le savourer, et alors nous partagerions quelque chose de plus, nous serions amis, côte à côte, dans une proximité du même ordre que celle suscitée par certains grands auteurs, bien après leur mort, et que des aficionados suivent pas à pas.
 
 ![Bellagio](_i/20171005-3.webp)
+
 ![Bellagio](_i/20171005-4.webp)
+
 ![Bellagio](_i/20171005-5.webp)
+
 ![Bellagio](_i/20171005-6.webp)
+
 ![Couple](_i/20171005-7.webp)
+
 ![Géolocalisation](_i/20171005-8.webp)
 
 ---
@@ -71,6 +77,7 @@ Parce que cette question de la reconnaissance est toujours là. Je n’ai pas to
 Nous farnientons. De l’hôtel, nous atterrissons sur la place voisine, où nous nous échouons en terrasse au soleil, et je regarde les gens, leur façon de s’habiller, avec leurs jeans ridiculement déchirés à la hauteur des genoux, comme s’ils étaient tous des ouvriers. Moi, j’ai des jeans comme ça, parce que je les utilise pour bricoler, je ne vais plus oser sortir avec. Ces gens m’envoient aussi la fumée de leurs immondes clopes. Puis leurs cris, leur voix. Pour résumer, ils m’agressent. J’ai de plus en plus de mal avec cette musique de la ville, qu’avant j’aimais tant, et qui m’insupporte maintenant que je me cloître le plus souvent dans ma bulle au bord de l’eau. Je croyais que ce spectacle de la place publique serait inépuisable, et non, c’est sans doute ça vieillir, se lasser des choses sans en trouver d’autres pour les remplacer. Je n’en suis pas encore à ce point de non-retour. J’ai envie de traverse le monde à la course ou en vélo.
 
 ![Bergme](_i/20171006-2.webp)
+
 ![Bergame](_i/20171006-3.webp)
 
 ### Samedi 7, Bergame
@@ -88,7 +95,9 @@ Je devrais être heureux. J’ai un livre traduit en plus de vingt langues, mais
 ### Dimanche 8, Bergame
 
 ![Bergame](_i/20171008-1.webp)
+
 ![Bergame](_i/20171008-2.webp)
+
 ![EDF](_i/20171008-3.webp)
 
 ### Jeudi 12, Montpellier
@@ -130,6 +139,7 @@ Je cherche encore à vendre quelques idées et, en même temps, j’ai l’impre
 Tous mes derniers livres publiés chez les éditeurs ont été des bides entre 500 et 3 000 exemplaires, pas simple après de vendre de nouveaux projets. Seul *Le geste qui sauve* a marché, mais il est en Creative Common. Je suis persuadé que nous n’en serions pas à vingt traductions si je l’avais publié sous copyright traditionnel.
 
 ![Les Halles](_i/20171017-1.webp)
+
 ![Les Halles](_i/20171017-2.webp)
 
 ### Vendredi 20, Balaruc
@@ -153,6 +163,7 @@ Relire *One Minute* m’électrise le cerveau. Ce texte est une véritable dope 
 ### Jeudi 26, Maillardou-Monpazier
 
 ![Mauvert](_i/20171026-1.webp)
+
 ![Monpazier](_i/20171026-2.webp)
 
 ### Dimanche 29, Maillardou

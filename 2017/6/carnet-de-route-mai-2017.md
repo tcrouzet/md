@@ -1,7 +1,5 @@
 # Mai 2017
 
-![](_i/mai2017_19_1.webp)
-
 ### Lundi 1er, Genève
 
 Je lis une biographie de Camus par Onfray, ramassée au hasard sur une table de la maison Pittet. J’y trouve une belle définition d’anarchiste : « Qui refuse de suivre autant que de guider. » Voilà pourquoi j’aime me contredire, changer de point de vue, pour éviter de me transformer en maître à penser. Un être libre doit être capable de perdre ceux qui cherchent à le suivre.
@@ -57,6 +55,7 @@ Voilà d’où je parle, depuis un milieu où on n’est pas censé parler, mais
 J’ai dû acquérir la culture, je n’ai pas baigné dans son cocon, et contrairement à Camus je n’ai pas eu de maître pour m’initier, j’ai dû partir à l’aventure, persuadé qu’il y avait quelque chose dans cette direction. J’ai nécessairement perdu du temps, je suis un penseur qui ne trouve sa voix que peu à peu. Si Camus se savait condamné à mourir jeune, je dois mourir vieux, par nécessité.
 
 ![](_i/bienne1.webp)
+
 ![](_i/bienne2.webp)
 
 ### Mercredi 3, Balaruc
@@ -160,6 +159,7 @@ Je ne peux pas être seulement hédoniste. Une fois que j’ai joui du monde, j�
 ### Vendredi 19, Maguelone
 
 ![](_i/mai2017_19_1.webp)
+
 ![](_i/mai2017_19_2.webp)
 
 ### Mercredi 25, Maillardou

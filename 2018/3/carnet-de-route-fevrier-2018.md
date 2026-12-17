@@ -1,7 +1,5 @@
 # Février 2018
 
-![Alpes](_i/20180220_1.webp)
-
 ### Jeudi 1er, Balaruc
 
 Sur les dos des livres anglo-saxons, les titres ne sont pas imprimés dans le même sens que chez nous. J’avais toujours pensé qu’il s’agissait d’une convention sans importance. Je viens de comprendre que nous étions stupides. Quand un livre est posé à plat sur une table, on peut lire le dos d’un livre anglo-saxon, pas celui d’un livre français, qui apparaît à l’envers. C’est particulièrement sensible quand on empile des dizaines de livres pour attirer l’attention des acheteurs potentiels. Chez nous, on les empêche de lire. Ce petit détail résume l’opposition entre deux cultures.
@@ -36,7 +34,7 @@ Je lis un article énervé de Karl Bubost sur [les fausses promesses du HTTPS](h
 
 J’ai milité pour la décentralisation la plus totale, sous prétexte qu’elle augmentait l’intelligence collective, j’ai bien été refroidi depuis. Cette décentralisation a donné naissance à Google et Facebook notamment. Des chercheurs ont analysé Bitcoin, une monnaie décentralisée, et [constatée qu’elle s’était automatiquement recentralisée](http://hackingdistributed.com/2018/01/15/decentralization-bitcoin-ethereum/).
 
-> Both Bitcoin and Ethereum mining are very centralized, with the top four miners in Bitcoin and the top three miners in Ethereum controlling more than 50% of the hash rate.
+>Both Bitcoin and Ethereum mining are very centralized, with the top four miners in Bitcoin and the top three miners in Ethereum controlling more than 50% of the hash rate.
 
 Comme pour le Web, on peut trouver des explications. Google et Facebook ont bénéficié de l’argent d’un monde financier centralisé, les quatre acteurs principaux du Bitcoin d’une technologie qui avantage les premiers entrants. Quoi qu’il en soit, il semble évident que la décentralisation absolue est une utopie. Pire, un monde décentralisé est sans doute bien plus injuste qu’un monde avec une petite dose de centralisation qui ambitionne la justice sociale. Sans régulation, un système décentralisé implique quelques gagnants qui emportent le jackpot et qui, de fait, recentralisent le système. En résumé, la décentralisation technique n’implique pas la décentralisation des usages, le contraire se produit.
 
@@ -59,7 +57,9 @@ Repérage officiel de la géolecture…
 Ce matin, avant le départ, je passe chez le dermato. Il me trouve un truc dans le dos, « Rien de grave, me dit-il. Faisons une biopsie dans un mois pour voir si c’est cancéreux ou non. » J’ai tenté de rester stoïque. Au même moment, mon ami scénariste me confirme que mon projet de roman d’amour est retenu. Me reste à écrire ce roman, maintenant.
 
 ![Aube rose](_i/20180216_1.webp)
+
 ![Aube rose](_i/20180216_2.webp)
+
 ![Aube rose](_i/20180216_3.webp)
 
 ### Dimanche 18, Tignes
@@ -111,7 +111,9 @@ Balade glaciale sous une lumière aveuglante pour boucler ma géolecture autour 
 Il neige… c’est assez rare pour nous émerveiller.
 
 ![Neige](_i/20180228_2.webp)
+
 ![Neige](_i/20180228_1.webp)
+
 ![Neige](_i/20180228_3.webp)
 
 #carnets #y2018 #2018-3-4-8h25

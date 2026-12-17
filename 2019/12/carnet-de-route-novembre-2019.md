@@ -1,17 +1,19 @@
 # Novembre 2019
 
-![À vélo](_i/IMG_7415.webp)
-
 ### Vendredi 1er, Sète
 
 ![Sète](_i/IMG_6792.webp)
+
 ![Cimetière marin](_i/IMG_6810.webp)
+
 ![Cimetière marin](_i/IMG_6822.webp)
+
 ![Cimetière marin](_i/IMG_6825.webp)
 
 ### Vendredi 1er, Balaruc
 
 ![Baignade interdite](_i/IMG_6838.webp)
+
 ![Sète](_i/IMG_6844.webp)
 
 ### Dimanche 3, Sète
@@ -37,14 +39,19 @@ Il y a la vue d’une ville, avec des toits verts de pluie, un arrière plan de 
 Arrêt dans la salle Paul Valéry, avec une perspective sur le cimetière marin, puis le théâtre de la Mer, puis la mer elle-même, balayée de trains d’énormes vagues parallèles à la côte, qui défilent, amples, creuses, méchantes, faisant onduler le paysage jusqu’à me donner le vertige. Des gerbes blanches jaillissent à l’extrémité droite du brise-lame, côté du phare vert, peu habitué à être fracassé sur cette face. Et les cyprès se couchent, se redressent, devant les tombes impassibles, étagées face à la tourmente dont elles ne manquent rien.
 
 ![Musée Paul Valéry](_i/IMG_6847.webp)
+
 ![Musée Paul Valéry](_i/IMG_6899.webp)
+
 ![La mer](_i/IMG_6900.webp)
+
 ![La mer](_i/IMG_6918.webp)
+
 ![Le port](_i/IMG_6930.webp)
 
 ### Dimanche 3, Villeveyrac
 
 ![Les champs, à vélo](_i/IMG_6935.webp)
+
 ![À vélo](_i/IMG_6937.webp)
 
 ### Lundi 4, Balaruc
@@ -52,8 +59,11 @@ Arrêt dans la salle Paul Valéry, avec une perspective sur le cimetière marin,
 Première neige sur les Pyrénées. Dix semaines depuis la fracture. Je suis encore incapable de courir, mais je marche presque normalement. Tour de l’étang en gravel dans la transparence ultra légère. Après, séance chez Olivier, qui me dit que je suis opérationnel.
 
 ![La neige](_i/P1100550.webp)
+
 ![Sète depuis Marseillan, à vélo](_i/IMG_6946.webp)
+
 ![Canal du Midi](_i/IMG_6949.webp)
+
 ![Sète, la Corniche, à vélo](_i/IMG_6954.webp)
 
 ### Mardi 5, Montpellier
@@ -77,6 +87,7 @@ Un ami me dit que mon roman n’est pas davantage mis en avant parce qu’il par
 Une idée avec les copains. Écrire un texte, pourquoi pas un roman entier, avec les trois cents mots les plus utilisés dans les recherches Google. Titre proposé par Hubert : *L’appauvrissement*.
 
 ![Montmartre](_i/IMG_6983.webp)
+
 ![Montmartre](_i/IMG_6984.webp)
 
 ### Jeudi 7, Paris
@@ -92,7 +103,9 @@ Nuit infecte dans mon studio pollué par un visiteur fumeur. Odieuse agression. 
 Conversation saisie dans la rue. « Les gens à la campagne vivent encore comme avant. » Parfois, j’ai envie de me retourner et de donner des claques.
 
 ![La tour](_i/IMG_7004.webp)
+
 ![La tour](_i/IMG_7028.webp)
+
 ![La tour](_i/IMG_7038.webp)
 
 ### Vendredi 8, Étampes
@@ -138,6 +151,7 @@ Je ne peux pas encore écrire mon histoire de femme, alors pourquoi ne pas écri
 Quand j’étais à Brive, parmi les auteurs, je me sentais énergisé, avec des envies d’écrire encore et encore, et puis de retour à la maison, je ne retrouve plus cette énergie. Quel intérêt d’écrire sur moi ? Pourquoi les gens s’intéresseraient à ma vie ? Pourquoi on s’intéresse à une vie ? Sans doute parce qu’elle nous permet de la vivre par procuration et d’apprendre à travers elle. Alors toute vie mérite d’être racontée, la mienne comme une autre, et pourquoi pas elle puisque je la connais mieux que les autres. Michon a écrit des vies minuscules parce que ses personnages n’avaient pas raconté la leur. Peut-être raconter la mienne sous une multitude de perspectives, comme autant de vies minuscules. *Mes vies minuscules*.
 
 ![Les vignes](_i/IMG_7179.webp)
+
 ![Les vignes](_i/IMG_7184.webp)
 
 ### Jeudi 14, Balaruc
@@ -157,8 +171,11 @@ Premier coup de froid de l’hiver. Un petit 3°C ce matin, les doigts qui pique
 ### Dimanche 16, Balaruc
 
 ![Regate](_i/P1100635.webp)
+
 ![Regate](_i/P1100640.webp)
+
 ![Regate](_i/P1100652.webp)
+
 ![Soir](_i/P1100615.webp)
 
 ### Lundi 17, Balaruc
@@ -178,11 +195,13 @@ Je n’aime pas ne pas écrire. J’ai souffert de ce mal tout au long de mon s�
 Furieux contre les profs qui maltraitent les enfants, font tout pour les décourager, comme s’ils ne voulaient pas qu’ils réussissent mieux qu’eux-mêmes. On ne devrait être autorisé à enseigner qu’après au moins dix ans dans la vie active. Passer de l’école à l’enseignement est un non-sens. On enseigne quoi ? On a vécu quoi quand on reste à l’école toute sa vie ?
 
 ![Pêcheur](_i/IMG_7369.webp)
+
 ![Mèze, à vélo](_i/IMG_7382.webp)
 
 ### Mercredi 20, Balaruc
 
 ![Matin](_i/IMG_7396.webp)
+
 ![À vélo](_i/IMG_7415.webp)
 
 ### Jeudi 21, Balaruc
@@ -208,16 +227,23 @@ Je me pleins de ne pas écrire, pourtant j’ai déjà publié 800 000 signes s
 Belle sortie gravel par un temps maussade entre pluie et rafales de mistral, passages inondés, pieds vites trempés, mais récompense à la fin quand le soleil couchant se glisse sous les nuages et embrase les platanes. Je suis bien dehors, j’y suis mieux que devant mon écran, et je n’ai plus envie d’écrire que pour mieux me pousser dehors.
 
 ![Sortie gravel](_i/IMG_7553.webp)
+
 ![Sortie gravel](_i/IMG_7555.webp)
+
 ![Sortie gravel](_i/IMG_7556.webp)
+
 ![Platanes en feu](_i/IMG_7564.webp)
 
 ### Lundi 25, Sète
 
 ![Sète](_i/IMG_7570.webp)
+
 ![Sète](_i/IMG_7581.webp)
+
 ![Sète](_i/IMG_7584.webp)
+
 ![Sète](_i/IMG_7599.webp)
+
 ![Sète](_i/IMG_7611.webp)
 
 ### Mardi 26, Balaruc

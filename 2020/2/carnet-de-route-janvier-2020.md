@@ -1,18 +1,23 @@
 # Janvier 2020
 
-![Brume](_i/P1100835.webp)
-
 ### Mercredi 1er, Balaruc
 
 L’année commence dans la clarté avec l’impératif d’explorer cette transparence.
 
 ![Thau](_i/IMG_8405.webp)
+
 ![Sète](_i/IMG_8408.webp)
+
 ![Marseillan](_i/IMG_8423.webp)
+
 ![Phare des Onglous](_i/IMG_8424.webp)
+
 ![Phare des Onglous](_i/IMG_8430.webp)
+
 ![Un final en beauté](_i/IMG_8444.webp)
+
 ![Un final en beauté](_i/IMG_8445.webp)
+
 ![Un final en beauté](_i/P1100757.webp)
 
 ### Jeudi 2, Balaruc
@@ -28,18 +33,27 @@ Dans le premier texte *D’un certain Lucas*, Cortázar compare son héros à un
 Temps sublime. Je manque une grande boucle gravel à cause d’un problème mécanique. Alors je m’en vais marcher en garrigue, impression d’être avec Calvino, sur un chemin parallèle au sien. Sa *Route de San Giovanni* préfigure la trace, c’est un méticuleux récit de pérégrination comme j’aime les vivre pour les écrire. En nous racontant son chemin, Calvino nous donne envie de le suivre comme Stevenson dans les Cévennes. Balayant l’horizon je découvre les Pyrénées, le Ventoux et le Haut-Languedoc.
 
 ![Pyrénées](_i/P1100789.webp)
+
 ![En Gardiole](_i/IMG_8501.webp)
+
 ![En Gardiole](_i/IMG_8515.webp)
+
 ![Frontignan](_i/IMG_8529.webp)
+
 ![Fin de balade](_i/IMG_8534.webp)
+
 ![Fin de balade](_i/P1100802-1.webp)
 
 ### Mercredi 8, Maguelone
 
 ![À vélo](_i/IMG_8551-1.webp)
+
 ![À vélo](_i/IMG_8554-1.webp)
+
 ![À vélo](_i/IMG_8557-1.webp)
+
 ![À vélo](_i/IMG_8572-1.webp)
+
 ![À vélo](_i/IMG_8575.webp)
 
 ### Jeudi 9, Balaruc
@@ -49,8 +63,11 @@ Je me suis mis à lire le Stevenson dans les Cévennes. Il parle de son ânesse 
 ### Lundu 13, La Grande-Motte
 
 ![Canal du Rhône à Sète](_i/IMG_8626.webp)
+
 ![Canal du Rhône à Sète](_i/IMG_8630.webp)
+
 ![Canal de Lunel](_i/IMG_8638.webp)
+
 ![Lunel](_i/IMG_8648.webp)
 
 ### Mardi 14, Balaruc
@@ -62,6 +79,7 @@ Depuis une semaine, je me suis mis à écrire un roman, soixante mille signes, s
 J’envoie mon texte à Pierre, je veux son avis, c’est comme si un autre l’avait écrit et que je l’avais trouvé. Je n’ai pas eu le temps d’y penser, de le rêver, il s’impose presque trop vite.
 
 ![Soir](_i/IMG_8679.webp)
+
 ![Soir](_i/IMG_8680.webp)
 
 ### Mercredi 15, Balaruc
@@ -141,7 +159,9 @@ Quand le soleil transperce les nuages, je ferme les yeux, j’ai presque envie d
 ### Mercredi 29, Balaruc
 
 ![À vélo](_i/IMG_8934.webp)
+
 ![À vélo](_i/IMG_8939.webp)
+
 ![À vélo](_i/IMG_8943.webp)
 
 ### Jeudi 30, Balaruc
@@ -167,7 +187,9 @@ Lu chez Calvino dans *Ermite à Paris*. « Je suis plus libre dans mes rapports
 « On comprend que l’Amérique est un pays qui à 95 % manque totalement de beauté, de souffle et d’individualité, en somme un pays d’une platitude sans issue. » Je ne dirais pas ça de toute l’Amérique, mais à coup sûr d’une bonne partie de la Floride du Sud.
 
 ![Turner](_i/P1100854.webp)
+
 ![Turner](_i/P1100860.webp)
+
 ![Turner](_i/P1100862.webp)
 
 #carnets #y2020 #2020-2-2-6h43

@@ -1,7 +1,5 @@
 # Mars 2019
 
-![Everglades](_i/IMG_4207.webp)
-
 ### Samedi 2, Weston
 
 Nous allons voir *Dragon 3* avec les enfants. Tim est déjà trop grand, ça marche encore pour Émile. Ce film comme bien d’autres de sa catégorie porte des valeurs rétrogrades : la royauté, la hiérarchie, l’obéissance et l’amour comme totem unificateur. Pas ainsi que nous fabriquerons une génération audacieuse et capable de régler nos problèmes. Tous les signaux pointent vers la décadence, comme en Alexandrie : une science prospère et une morale déplorable.
@@ -183,7 +181,5 @@ En repartant du tennis où je dépose les enfants, je vois un oisillon style moi
 Je roule sur les levees jusqu’à l’écœurement. Je n’en peux plus de ces lignes droites, de cette poussière, de cette perspective infiniment plate. Dans le magnifique [*Besoin de vélo*](https://www.amazon.fr/Besoin-v%C3%A9lo-Paul-Fournel/dp/2020551349/), [Paul Fournel](https://fr.wikipedia.org/wiki/Paul_Fournel) écrit au sujet d’un voyage dans la vallée de la Mort : « Le spectacle est exceptionnel, grandiose, sublime, etc., mais il n’est pas cycliste. Comme beaucoup de paysages américains, le rythme du vélo ne lui convient pas. Ou bien le vélo ne va pas assez vite, ou bien le paysage ne varie pas assez rapidement, mais quelque chose résiste à leur mariage. Ces paysages-là ont été taillés sur mesure pour l’auto. Perdu sur ces immenses lignes droites, j’avais le sentiment d’être un animal déplacé (…) » Sur les levees, j’ai une boule au fond de la gorge, surtout à l’idée d’y retourner, un peu comme à l’école en fin d’année. Je persévère pour me tenir en forme, pour me préparer à mon voyage dans le Tennessee.
 
 ![Depuis une levee](_i/IMG_4312-1.webp)
-
-![J’ai jamais autant roulé](_i/strava.png)
 
 #carnets #y2019 #2019-4-2-14h15

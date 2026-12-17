@@ -1,7 +1,5 @@
 # Janvier 2018
 
-![Après la tempête](_i/20180104-2.webp)
-
 ### Lundi 1er, Nancy
 
 Depuis quelques jours, je suis privé de perspectives. Nancy est une ville fermée, enfermée, où pour voir un peu loin il faut se placer au centre d’une des avenues rectilignes. Si je devais m’attarder dans ce quadrilatère, j’étoufferais. Même la douceur exceptionnelle en cette saison ne réussit pas à pondérer mon jugement catégorique. J’ai besoin de l’horizon miroitant.
@@ -11,8 +9,11 @@ Depuis quelques jours, je suis privé de perspectives. Nancy est une ville ferm�
 La veille de notre départ à Nancy, un violent vent de l’ouest, appelé chez nous Narbonnais ou Largade, soufflait. Je le retrouve ce matin. Il est assez exceptionnel, surtout en cette saison. Il témoigne d’une tempête atlantique.
 
 ![Tempête](_i/20180103-2.webp)
+
 ![Tempête](_i/20180103-3.webp)
+
 ![Tempête](_i/20180103-4.webp)
+
 ![Tempête](_i/20180103-5.webp)
 
 ### Jeudi 4, Balaruc
@@ -24,12 +25,15 @@ Souvent on me dit tel ou tel livre marche bien. Je regarde son classement sur Am
 Pourquoi je ne créerais pas une App pour interagir avec mes lecteurs ? Ce serait plus intime, moins déballage en public… en même temps, ce serait un peu plus tourner le dos au Web.
 
 ![Après la tempête](_i/20180104-1.webp)
+
 ![Après la tempête](_i/20180104-2.webp)
+
 ![Après la tempête](_i/20180104-3.webp)
 
 ### Vendredi 5, Balaruc
 
 [Je reçois mon blog par la Poste.](../../books/les-annees-blog.md)
+
 ![Version papier](_i/20180105-1.webp)
 
 ### Samedi 6, Balaruc
@@ -127,6 +131,7 @@ Des bittes entourent la place, limitent les rues, les trottoirs, dans un combat 
 J’ai voulu arriver tôt à Bordeaux pour vagabonder, sans en trouver la force. J’ai somnolé dans le train, je suis encore sur un faux rythme, peut-être parce ma vie hésite à se choisir une direction avec fermeté. Les rails de la famille nous emprisonnent, mais nous tentons de les bouleverser, de nous en échapper, prenant conscience que bien des forces antagonistes veulent nous maintenir immobiles.
 
 ![Bordeaux](_i/20180123-1.webp)
+
 ![Bordeaux](_i/20180123-2.webp)
 
 ### Mercredi 24, Bordeaux

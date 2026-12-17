@@ -1,7 +1,5 @@
 # Février 2019
 
-![Pépère](_i/P1080551.webp)
-
 ### Vendredi 1er, Weston
 
 Demain, je serai en train de pédaler dans la forêt d’Ocala et j’apprends que l’[US Navy y lâchera quelques bombes pour s’entraîner](https://www.wesh.com/article/bombs-on-ocala-national-forest-this-weekend/26110575).
@@ -39,7 +37,9 @@ Les réseaux sociaux amplifient ce phénomène plus encore que les anciens médi
 Une foule d’êtres individualisés n’est pas bonne pour le business, car ses membres ne répondent à aucune injonction marketing, mais seulement à des rêves passagers et innombrables, avec une profonde tendance à la contradiction.
 
 ![Fin des temps](_i/IMG_3278.webp)
+
 ![Fairchild Tropical Garden](_i/IMG_3297.webp)
+
 ![Fairchild Tropical Garden](_i/IMG_3314.webp)
 
 ### Lundi 11, Weston
@@ -97,6 +97,7 @@ Dans la nuit, une idée de roman sur le modèle de *[One minute](../../page/une-
 Après avoir exploré les sentiers d’Alafia, nous nous attaquons à ceux de Boyette, sous une belle chaleur humide, déjà presque étouffante. Ces deux parcs sont tracés sur les vestiges d’anciennes mines de manganèse. Autour de lacs couverts d’une mousse verte fluo, nous escaladons les anciens terrils recouverts d’une épaisse forêt de chênes et de conifères.
 
 ![Boyette](_i/3b07a0a2-7ed4-4b79-b755-ec04d105c04c.webp)
+
 ![Boyette](_i/IMG_3369.webp)
 
 ---
@@ -112,12 +113,19 @@ J’ai fait du vélo sous un soleil brûlant. Drôle de février tout de même.
 Nous traversons l’heure dorée à bord d’un hovercraft. Nous fonçons à la surface des Everglades, dérapons sur l’eau, accélérons, droit vers le soleil plongeant. Magique, mais inaccessible au quotidien, sauf à posséder un hovercraft ou débourser une fortune. Cette nature se dérobe à nous et je ne fais que l’entrevoir quand je fais du vélo. Je voulais écrire un manifeste *Pour un droit au coucher de soleil*, ce sera plutôt quelque chose de plus poétique intitulé *L’heure dorée*. Un jour peut-être. Pour le moment rien ne vient, toujours enlisé dans ce pays au ciel traversé de montagnes nuageuses.
 
 ![Pépère](_i/P1080551.webp)
+
 ![Mark’s Fish Camp](_i/P1080562.webp)
+
 ![Mark’s Fish Camp](_i/P1080563.webp)
+
 ![Everglades](_i/P1080569.webp)
+
 ![Everglades](_i/P1080603.webp)
+
 ![Everglades](_i/P1080620.webp)
+
 ![Everglades](_i/P1080665.webp)
+
 ![Everglades](_i/P1080688.webp)
 
 ### Vendredi 22, Weston

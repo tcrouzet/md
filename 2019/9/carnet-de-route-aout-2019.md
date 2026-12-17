@@ -1,7 +1,5 @@
 # Août 2019
 
-![Émile arrête plus de peindre](_i/emile.webp)
-
 ### Vendredi 2, Balaruc
 
 Je ne pédale pas depuis une semaine et voilà que j’attrape un rhume. Je ne peux pas croire à un hasard. Arrêter le sport place mon corps dans une indolence que je n’aime pas.
@@ -81,6 +79,7 @@ Aux urgences après une gamelle à VTT dans un sentier familier près de chez me
 ### Lundi 26, Montpellier
 
 ![Depuis ma chambre à la clinique](_i/IMG_6243.webp)
+
 ![Hilare après l’opération](_i/d5e28fb7-7674-4355-af77-b3738c30dc50.webp) 2
 
 ### Mardi 27, Montpellier
@@ -128,6 +127,7 @@ Je suis maintenant chez moi, face à moi-même, dans un espace beaucoup plus vas
 J’aime raconter ce qui m’arrive par le détail, avec juste assez de recul pour en rire, prendre le temps de la narration, j’ai au fil des années perfectionné cette technique qui me semble a trouvé sa forme avec mes récits de vélo. Je sens que je peux entraîner les lecteurs, les empoter où je veux, pourquoi ne pas employer ce pouvoir pour les entraîner plus loin dans l’univers et le temps ?
 
 ![Retour à la maison](_i/IMG_6261.webp)
+
 ![De mon lit](_i/IMG_6275.webp)
 
 ### Samedi 31, Balaruc

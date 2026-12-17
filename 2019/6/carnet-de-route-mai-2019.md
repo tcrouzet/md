@@ -1,7 +1,5 @@
 # Mai 2019
 
-![Promenade du soir](_i/IMG_4683.webp)
-
 ### Mercredi 1er, Weston
 
 Je voudrais publier mon journal d’avril, mais je n’y arrive pas, parce que WordPress ne comprend plus mon Markdown et le convertit en HTML. J’active, désactive des plug-ins, lis des articles, mais WordPress a franchement compliqué mon travail à force de vouloir simplifier celui des autres blogueurs. Je suis obligé de réinventer un processus éditorial (activer Markdown de Jetpack, installer le plug-in Disable Gutenberg, virer tout autre plug-in Markdown, patcher le Markdown déficient d’Ulysses).

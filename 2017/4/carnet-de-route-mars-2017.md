@@ -1,10 +1,9 @@
 # Mars 2017
 
-![](_i/20170317a.webp)
-
 ### Lundi 1er, Balaruc
 
 ![](_i/20170301a.webp)
+
 ![](_i/20170301b.webp)
 
 ### Mardi 2, Balaruc
@@ -34,6 +33,7 @@ Quand je dis que je ne voterai pas contre Le Pen, on me dit que j’accepte imp
 ### Mercredi 8, Balaruc
 
 ![](_i/20170308a.webp)
+
 ![](_i/20170308b.webp)
 
 ### Jeudi 9, Bouzigues
@@ -119,6 +119,7 @@ Si je devais réécrire un thriller médical, il mettrait en scène un adversair
 Comment faire la promo d’un livre ? Inventer de fausses publicités.
 
 ![](_i/cuisine.webp)
+
 ![](_i/20170329a.webp)
 
 ### Jeudi 30, Montpellier

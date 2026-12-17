@@ -1,7 +1,5 @@
 # Août 2017
 
-![Surprise au matin](_i/20170826-1.webp)
-
 ### Vendredi 4, Balaruc
 
 J’ai publié [mon journal d’Islande](../8/carnet-de-route-juillet-2017.md). Un lecteur me dit que je ne suis qu’un enfant gâté. Et alors ? Est-ce mal d’avoir les exigences d’un enfant gâté ? Surtout, je crois que je suis un consommateur comme un autre, en regard d’un certain prix j’attends une certaine qualité de service, sinon j’estime que je me fais rouler. Ce lecteur aurait mieux fait de me reprocher de manquer d’humour, mais j’étais si furieux durant tout ce voyage que j’avais du mal à prendre du recul sur moi-même comme sur l’Islande.
@@ -115,6 +113,7 @@ Je n’ai pas le temps d’avoir peur de manquer de projets que des idées émer
 Je pense aussi à écrire *J’ai débranché mes ados*, une sorte de suite de *J’ai débranché*, où je raconterais notre stratégie numérique avec nos fils, nos batailles, tout en faisant le point sur des dizaines d’études divergentes. Un travail de plus en plus urgent : Tim entre en quatrième. Dans sa classe, ils se sont plus que deux à ne pas avoir de smartphone.
 
 ![Sète le soir](_i/20170831-1.webp)
+
 ![Balaruc le soir](_i/20170831-2.webp)
 
 #carnets #y2017 #2017-9-1-11h17

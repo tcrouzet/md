@@ -1,7 +1,5 @@
 # Décembre 2017
 
-![Je pense à mon père](_i/20171213-1.webp)
-
 ### Vendredi 1er, Balaruc
 
 Je reçois le mail d’un copain qui me rappelle que nous dînons ensemble la semaine prochaine. Il précise qu’il supporte bien les rayons, sauf qu’il ne m’avait jamais parlé de son cancer. J’ai trouvé cette annonce très élégante. Faite l’air de rien, sur le ton « One more thing ».

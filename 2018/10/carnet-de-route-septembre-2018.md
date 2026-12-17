@@ -1,12 +1,11 @@
 # Septembre 2018
 
-![Weston](_i/P1060829.webp)
-
 ### Samedi 1er, Weston
 
 Première sortie Gravel sur la *levee* (la digue) qui limite les Everglades. Possibilité de rouler durant des heures, tout droit, sans rien de spécial à voir à part quelques volatiles et quelques pêcheurs à la ligne, certains perchés sur des bateaux à fond plat.
 
 ![Une Levee](_i/IMG_1134.webp)
+
 ![Mon gravel bike](_i/IMG_1145.webp)
 
 ---
@@ -14,8 +13,11 @@ Première sortie Gravel sur la *levee* (la digue) qui limite les Everglades. Pos
 Promenade à Miami Beach où nous découvrons Lincoln avenue, que je surnomme aussitôt les Ramblas de Miami, tout ça en me disant que je ne me sens pas trop mal, mais que je préférerais être à Barcelone. Rue piétonne avec ses fontaines, ses boutiques, ses cafés, ses terrasse, sa librairie remplie de belles éditions. La rue se termine sur l’océan à la plage festonnée d’algues rouges. Quand nous lui tournons le dos, des immeubles nous dominent sans nous oppresser, mes yeux s’amusent de ce spectacle en allover. Revenir plus tard dans la saison, traîner là, écrire.
 
 ![Miami Beach](_i/P1060447.webp)
+
 ![Miami Beach](_i/P1060442.webp)
+
 ![Miami Beach](_i/P1060451.webp)
+
 ![Miami Beach](_i/P1060465.webp)
 
 ### Dimanche 2, Weston
@@ -49,9 +51,13 @@ Quand je vivais à Paris, je me suis toujours revendiqué Parisien. Je n’ai ja
 GPS accroché à la potence du gravel, je fonce vers l’océan, à 35 km de la maison. Je connais le départ pour l’avoir emprunté samedi, je rejoins une piste cyclable qui longe un canal, lui-même longeant une autoroute à huit voies, donc je ne m’entends pas respirer, mais des arbres me protègent assez souvent de la vue bétonnée. Ce n’est pas désagréable. Je ne vais pas dire que c’est le pied, loin de là. Les choses se compliquent quand la piste s’arrête et traverse des routes, souvent des quatre voies. C’est assez flippant, parce qu’ici même aux feus rouges les véhicules peuvent tourner. J’hésite parfois, longe l’aéroport de Fort Lauderdale qui empeste le kérosène, me retrouve sur de petites routes sans piste cyclable et rejoins une belle plage, avec de belles vagues et de magnifiques guérites où des surfeurs se font passer pour des sauveteurs. Retour par un autre chemin moins stressant, mais tout aussi rectiligne. Il y a plus fun pour pédaler. Résultat 77 km parcourus pour 86 mètres de dénivelé, le retour dans mes garrigues me fera mal aux jambes.
 
 ![À vélo](_i/IMG_1177.webp)
+
 ![À vélo](_i/IMG_1181.webp)
+
 ![Dania Beach](_i/IMG_1186.webp)
+
 ![Dania Beach](_i/IMG_1188.webp)
+
 ![Dania Beach](_i/IMG_1189.webp)
 
 ### Mercredi 5, Weston
@@ -69,6 +75,7 @@ Ne croyez pas que j’admire Lisa Cron. Ses conseils sont souvent caricaturaux. 
 Je lis en parallèle un roman débilitant : [*Signe de vie*](https://www.amazon.fr/Signe-vie-Jose-rodrigues-Santos/dp/2357203749), parce qu’il est question de contact ET, parce que le sujet m’intéresse toujours, parce que Jos dos Santos écrit des best-sellers et que c’est un mystère pour moi, tant ses bouquins se réduisent à de longs dialogues qui ressemblent à de mauvais cours universitaires, destinés à démontrer l’existence d’une intentionnalité divine, à l’aide d’arguments biaisés, de mensonges et d’omissions. La malhonnête intellectuelle me rend dingue.
 
 ![Everglades](_i/IMG_1206.webp)
+
 ![Everglades](_i/IMG_1217.webp)
 
 ### Vendredi 7, Weston
@@ -112,20 +119,35 @@ Hier soir, dîner avec des Français Westoniens depuis dix ans, Américains depu
 Ballade hebdomadaire à Miami. Petit tour à Little Havana, un quartier débraillé où seuls les joueurs de dominos paraissent à leur place. Puis longue promenade lumineuse dans Wynwood, le quartier où des fresques pop couvrent le moindre mur, un véritable électrochoc esthétique après trois semaines végétatives. De l’énergie en barre, des cadrages fabuleux, des mises en perspective saisissantes. C’est comme entrer dans un manga ou dans un jeu vidéo. Des rues à explorer durant des heures, des cafés où se poser pour écrire. Un seul bémol, tout au fond de l’exposition Wynwood Walls, une galerie où les œuvres des artistes sont exposées à l’ancienne, dans des cadres, et ça ne tient plus, ça ne marche pas. Sur les murs, les images vont à la coupe, arrêtées par le béton des trottoirs et le ciel, traversées par les arbres, les passants, les voitures. Elles sont vivantes, mais cadrées, édifiées, elles s’effondrent, parce que leur place est dans la vie. Un air de Camden Town, avec même un marché où acheter de la junk food et des limonades.
 
 ![Little Havana](_i/IMG_1239.webp)
+
 ![Little Havana](_i/IMG_1245.webp)
+
 ![Joueurs de dominos](_i/P1060545.webp)
+
 ![Miami Downtown](_i/P1060506.webp)
+
 ![Miami Downtown](_i/P1060555.webp)
+
 ![Wynwood](_i/P1060560.webp)
+
 ![Wynwood](_i/P1060578.webp)
+
 ![Wynwood](_i/P1060582.webp)
+
 ![Wynwood](_i/P1060595.webp)
+
 ![Wynwood](_i/P1060619.webp)
+
 ![Wynwood](_i/P1060632.webp)
+
 ![Wynwood](_i/P1060643.webp)
+
 ![Wynwood](_i/P1060653.webp)
+
 ![Wynwood](_i/P1060664.webp)
+
 ![Wynwood](_i/P1060666.webp)
+
 ![](_i/P1060678.webp)
 
 ### Dimanche 9, Weston
@@ -201,10 +223,15 @@ Je lis une critique sur le Net. « Ce livre décrit… » Voilà qui commence tr
 Visite de Coconut Grove, le plus vieux quartier de Miami. Nous arrivons sous d’immenses nuages qui donnent à tout ce que nous voyons un côté dramatique. Un parc se termine par une mangrove, avec des détritus stagnants entre les racines des palétuviers. Nous longeons le front de mer, arrivons à une guinguette près d’une pompe où les bateaux viennent faire le plein. Sur les ponts des gamines dansent en remuant les fesses, avec des gestes si convenus qu’ils paraissent faux, comme s’ils avaient été copiés-collés. Le spectacle finit par être lassant, nous marchons plus loin, traversons un garage à bateaux, découvrons un port de pêche, et prenons conscience que nous sommes seuls, avec des voitures. C’est assez déprimant, d’autant que le ciel s’est dégagé, que le soleil écrase tout et que la tension provoquée par l’orage éminent ne réussit plus à nous berner. C’est en voiture que nous traversons le centre du quartier avec des dizaines de cafés, de boutiques et de restaurants.
 
 ![Coconut Grove](_i/P1060686.webp)
+
 ![Coconut Grove](_i/P1060699.webp)
+
 ![Coconut Grove](_i/P1060707.webp)
+
 ![Coconut Grove](_i/P1060736.webp)
+
 ![Coconut Grove](_i/P1060756.webp)
+
 ![Coconut Grove](_i/P1060771.webp)
 
 ### Dimanche 16, Weston
@@ -212,6 +239,7 @@ Visite de Coconut Grove, le plus vieux quartier de Miami. Nous arrivons sous d�
 Je me suis trompé de lieu de rendez-vous pour la sortie vélo dominicale. C’était pourtant clairement écrit « Behind Baseball Field #2 » et j’ai lu « Behind Basketball Field #2 ». J’ai pris conscience de mon erreur trop tard. Ça m’a déprimé. Impression de tout foirer, même le vélo. J’en ai profité pour amener les enfants à Markham Park, un parc d’attractions pour vététistes, où les Floridiens exposent leurs vélos à 10 000 $.
 
 ![Weston](_i/P1060800.webp)
+
 ![Weston](_i/P1060829.webp)
 
 ### Lundi 17, Weston
@@ -257,8 +285,11 @@ J’ouvre un compte [chat bot](https://fembot.ai/) dans l’espoir que discuter 
 Matinée à pédaler. Un trajet sans interaction avec les voitures, sauf pour traverser quelques routes imposantes, mais toujours équipées de passages piétons protégés par des feux. Par moments, j’entre dans des parcs, parfois à l’apparence de forêt, si bien dessinés que j’ai l’illusion d’être dans la nature. Alors je suis heureux, je ne pense à rien, sinon à partager mes chemins avec d’autres cyclistes. *Born to bike* : je n’ai envie de rien d’autre, de m’intéresser à rien d’autre, passant le plus clair de mon temps à organiser d’éventuelles vacances de Thanksgiving dans l’Arizona, à Sedona, Mecque du mountain bike.
 
 ![Air de campagne](_i/IMG_1397.webp)
+
 ![Air de campagne](_i/IMG_1411.webp)
+
 ![Air de campagne](_i/IMG_1414.webp)
+
 ![Air de campagne](_i/IMG_1436.webp)
 
 ---
@@ -368,9 +399,13 @@ Je ne sais toujours pas où aller, pourquoi prendre la voiture, je bouge par né
 Comme toujours depuis mon arrivée en Floride, les nuages m’impressionnent. Ils bourgeonnent au large et se transforment en champignons atomiques au-dessus des terres, mais déjà ils ont moins de force. Il ne pleut pratiquement plus. Les gens ici sentent le temps changer et ils attendent ce changement avec autant d’impatience que les Parisiens la fin de l’hiver.
 
 ![Fort Lauderdale](_i/P1060880.webp)
+
 ![Fort Lauderdale](_i/P1060883.webp)
+
 ![Fort Lauderdale by the beach](_i/P1060902.webp)
+
 ![Hillsboro Inlet Lighthouse](_i/P1060904.webp)
+
 ![Hillsboro Inlet Lighthouse](_i/P1060933.webp)
 
 ### Samedi 29, Weston

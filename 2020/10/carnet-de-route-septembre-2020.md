@@ -1,7 +1,5 @@
 # Septembre 2020
 
-![Avène à VTT](_i/IMG_3191-1.webp)
-
 ### Jeudi 3, Balaruc
 
 Nous avons plongé dans la lumière merveilleuse de septembre. Je la savoure depuis la cuisine où j’aime travailler avec l’eau qui clapote derrière la baie vitrée. Je me suis réveillé à quatre heures ce matin. Incapable de me rendormir, je décide de travailler quand j’entends des voix dehors. Je vais à la fenêtre et découvre quatre ombres joyeuses dans le jardin.
@@ -27,8 +25,11 @@ L’équipe de Candice Renoir vient en repérage. Ils veulent simuler une inonda
 ### Lundi 7, Balaruc
 
 ![Fin de journée à VTT](_i/IMG_2997.webp)
+
 ![Fin de journée à VTT](_i/IMG_2999.webp)
+
 ![Fin de journée à VTT](_i/IMG_3017.webp)
+
 ![De retour à la maison](_i/IMG_3029.webp)
 
 ### Mardi 8, Balaruc
@@ -60,9 +61,15 @@ Pas davantage le temps de penser, sinon à des statistiques sur le covid, qui en
 ### Mardi 15, Avène
 
 ![Le Larzac, là-bas](_i/IMG_3206-1.webp)
+
 ![Avène à VTT](_i/IMG_3219-1.webp)
+
 ![Avène à VTT](_i/IMG_3223-1.webp)
+
 ![Avène à VTT](_i/IMG_3225-1.webp)
+
+![Avène à VTT](_i/IMG_3191-1.webp)
+
 ![Avène](_i/IMG_3227.webp)
 
 ### Vendredi 18, Villepassans
@@ -94,7 +101,9 @@ Ma mère m’apprend qu’un de mes très bons copains d’enfance est mort depu
 ### Mercredi 23, Balaruc
 
 ![Brume](_i/IMG_3356.webp)
+
 ![Brume](_i/IMG_3359.webp)
+
 ![Brume](_i/IMG_3360.webp)
 
 ### Jeudi 24, Balaruc

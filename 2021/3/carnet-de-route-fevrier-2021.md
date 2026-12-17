@@ -1,10 +1,9 @@
 # Février 2021
 
-![Frontignan, 21 février](_i/IMG_7817-1.webp)
-
 ### Lundi 1er, Balaruc
 
 Quand j’écrivais *[Ératosthène](../../comments/page/eratosthene.md)* et forgeais ma conception du généralisme, j’avais en mémoire un roman de Van Vogt lu dans ma jeunesse, où il était question de la même idée, sans réussir à en retrouver le titre. Après avoir lu [le chapitre 8 de mon autobiographie littéraire](../1/histoire-dun-nerdeux-en-litterature-8.md), Michel Torres me demande si le lien avec [le nexialisme](https://fr.wikipedia.org/wiki/La_Faune_de_l%27espace#Le_Nexialisme) est voulu, la science inventée par Van Vogt dans *La faune de l’espace*. J’aime ces imprévus provoqués par les mots.
+
 ![Soir](_i/10.webp)
 
 ### Mardi 2, Balaruc
@@ -100,6 +99,7 @@ Facebook me révèle la crasse bêtise de certains commentateurs, passant à cô
 ### Jeudi 11, Balaruc
 
 ![Sérignan](_i/IMG_7655-1.webp)
+
 ![Sérignan](_i/IMG_7675.webp)
 
 ### Vendredi 12, Balaruc
@@ -153,9 +153,13 @@ Journée printanière à ne pas rater, d’autant que la grisaille doucereuse l�
 Mais dans un bois épais, sillonné de sentes, des chasseurs abrutis ont piégé les passages de branches et de pierres pour nous compliquer le pédalage et nous détourner de ce secteur, qu’ils voudraient se réserver pour eux-mêmes. Cette ultraminorité dangereuse voudrait interdire la nature à la foule des promeneurs. Et nos préfets leur accordent des prérogatives inexplicables. Leur activité ne devrait plus être autorisée que dans des propriétés privées, dûment clôturées pour que d’innocents touristes ne viennent pas s’y faire occire.
 
 ![Vendres](_i/IMG_7707.webp)
+
 ![Vendres](_i/IMG_7725.webp)
+
 ![Nissan](_i/IMG_7745.webp)
+
 ![Nissan](_i/IMG_7750.webp)
+
 ![Lespignan](_i/IMG_7792.webp)
 
 ### Vendredi 19, Balaruc
@@ -213,14 +217,19 @@ Je n’écris que pour vivre, même quand j’écris ma vie.
 ### Vendredi 25, Balaruc
 
 ![Minervois](_i/0IMG_7965.webp)
+
 ![Minervois](_i/0IMG_7969.webp)
+
 ![Minervois](_i/0IMG_7988.webp)
+
 ![Siran](_i/IMG_7978.webp)
+
 ![Siran](_i/IMG_8034.webp)
 
 ### Samedi 27, Balaruc
 
 ![Pic Saint-Lou](_i/IMG_8040.webp)
+
 ![Saint-Bauzille-de-Montmel](_i/IMG_8046.webp)
 
 ### Dimanche 28, Balaruc

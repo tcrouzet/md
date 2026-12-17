@@ -1,7 +1,5 @@
 # Avril 2018
 
-![Pont Khaju](_i/P1050504.webp)
-
 ### Lundi 3, Balaruc
 
 Par design, je pense forme, mais aussi possibilités offertes, ouvertures vers des choses qui n’étaient pas pensables avant.
@@ -16,15 +14,15 @@ Pour Bouvier, le voyage devait surprendre. Comme je n’ai rien prévu, rien pr�
 
 Pas le temps de mettre le nez dehors. J’ai relu dans l’avion l’arrivée de Bouvier à Tabriz.
 
-> Dans la nuit, la neige tombe, couvre les toits, étouffe les cris, coupe les routes… et on reste six mois à Tabriz, Azerbâyjân.
+>Dans la nuit, la neige tombe, couvre les toits, étouffe les cris, coupe les routes… et on reste six mois à Tabriz, Azerbâyjân.
 
 La ville lui apparaît cosmopolite, une ville au croisement d’un monde dont il cherche l’usage.
 
-> La ville n’est ni turque, ni russe, ni persane… elle est un peu tout cela, bien sûr, mais au fond d’elle-même elle est centre-asiatique.
+>La ville n’est ni turque, ni russe, ni persane… elle est un peu tout cela, bien sûr, mais au fond d’elle-même elle est centre-asiatique.
 
 Un habitant lui dit :
 
-> À présent… Le fanatisme, voyez-vous, c’est la dernière révolte du pauvre, la seule qu’on n’ose lui refuser.
+>À présent… Le fanatisme, voyez-vous, c’est la dernière révolte du pauvre, la seule qu’on n’ose lui refuser.
 
 Cet homme avait un don de prescience et Bouvier la lucidité de lui donner la parole…
 
@@ -85,6 +83,7 @@ Dans la voiture, nous discutons avec les deux caméramans qui nous accompagnent.
 Après la visite, un lunch a été servi, mon nouvel ami médecin a voulu que je goûte à tout, je me suis esquivé, disant que j’étais végan et que j’évitais le sucre, je me suis contenté d’un morceau de pain en forme de tôle ondulée.
 
 ![Un coin de ciel](_i/20180409_1.webp)
+
 ![Couleurs de Tabriz](_i/20180409_2.webp)
 
 Je me suis assoupi pendant que Didier visitait un second hôpital. J’ouvre les yeux, deux images s’imposent. Tout juste le temps de photographier qu’on nous entraîne dans un second déjeuner. Didier poliment mange, moi moins.
@@ -95,15 +94,20 @@ D’après les Tabrizi, tout s’est un peu assoupi dans le marché depuis la r�
 
 Bouvier écrit de Tabriz :
 
-> Large, terreuse, à l’abandon, elle se ressentait de ses infortunes passées. Excepté les avenues principales, c’était un réseau de venelles bordées de murs de terre fauve, qui débouchaient sur des ronds-points ombrés d’un platane sous lequel les vieux venaient, le soir, fumer et bavarder.
+>Large, terreuse, à l’abandon, elle se ressentait de ses infortunes passées. Excepté les avenues principales, c’était un réseau de venelles bordées de murs de terre fauve, qui débouchaient sur des ronds-points ombrés d’un platane sous lequel les vieux venaient, le soir, fumer et bavarder.
 
 Depuis 1953, la ville a décuplé de taille, mais rien n’a apparemment changé. Bien des coins paraissent à l’abandon, même impression qu’à Bucarest, avec une multitude d’immeubles inachevés, des grues paralysées au-dessus de squelettes de béton. La couleur terreuse, presque sableuse, ne s’est pas dissipée, comme si les montagnes alentour se dissolvaient peu à peu dans les murs poussiéreux.
 
 ![Une cour dans le bazar](_i/20180409_3.webp)
+
 ![Bazar](_i/20180409_4.webp)
+
 ![Marchands de tapis](_i/P1050213.webp)
+
 ![Bazar](_i/P1050238.webp)
+
 ![Bazar](_i/P1050256.webp)
+
 ![Mosquée bleue](_i/P1050279-1.webp)
 
 ### Mardi 10, Tabriz
@@ -130,18 +134,26 @@ Je photographie, je n’ai pas le temps d’écrire, parce que je ne suis jamais
 
 Je replonge dans Bouvier. Il évoque souvent le bazar de Tabriz sans le décrire, il est le lieu par où toutes les histoires se rencontrent. Bouvier parle du *kugté*, « grosse boule de hachis remplie de noix, d’herbettes, de jaunes d’œuf, et cuite dans le safran. » J’en ai mangé un petit bout ce midi, je crois qu’il me faudra deux jours pour le digérer. Bouvier ajoute :
 
-> Nous, nous mangions surtout du pain. Un pain merveilleux. Au point du jour, l’odeur des fours venait à travers la neige nous flatter les narines ; celle des miches arméniennes au sésame, chaudes comme des tisons ; celle du pain sandjak qui fait tourner la tête ; celle du pain lavash en fines feuilles semées de brûlures. Il n’y a vraiment qu’un pays très ancien pour placer ainsi son luxe dans les choses les plus quotidiennes ; on sentait bien trente générations et quelques dynasties alignées derrière ce pain-là.
+>Nous, nous mangions surtout du pain. Un pain merveilleux. Au point du jour, l’odeur des fours venait à travers la neige nous flatter les narines ; celle des miches arméniennes au sésame, chaudes comme des tisons ; celle du pain sandjak qui fait tourner la tête ; celle du pain lavash en fines feuilles semées de brûlures. Il n’y a vraiment qu’un pays très ancien pour placer ainsi son luxe dans les choses les plus quotidiennes ; on sentait bien trente générations et quelques dynasties alignées derrière ce pain-là.
 
 Je ne fais pas autrement, j’aime par-dessus tout le *lavash*, servi dans les restaurants en immenses feuilles faisant penser à des dos de morues salées.
 
 ![Kandovan](_i/P1050453.webp)
+
 ![Kandovan](_i/P1050330-1.webp)
+
 ![Kandovan](_i/P1050331.webp)
+
 ![Kandovan](_i/P1050336.webp)
+
 ![Kandovan](_i/P1050361.webp)
+
 ![Kandovan](_i/P1050367.webp)
+
 ![Kandovan](_i/P1050405-1.webp)
+
 ![Kandovan](_i/P1050418.webp)
+
 ![Kandovan](_i/P1050435-1.webp)
 
 ### Mercredi 11, Ispahan
@@ -153,6 +165,7 @@ Ville verte au milieu du désert. Avec des collines dentelées en surplomb, alig
 Dîné étrange, traversé de silences. Je parle peut-être un peu trop de politique, puis Didier surenchérit. Notre guide : « Quand il y a des lois, il faut les respecter. » Moi : « Mais quand les lois sont mauvaises ? » Notre guide : « Il faut partir. » Il est vrai que les Iraniens peuvent quitter leur pays, ce que font beaucoup de jeunes éduquées. Mais avec de tels raisonnements, le monde en serait encore à l’âge du feu.
 
 ![Palais Chehel Sotoun](_i/P1050468-1.webp)
+
 ![Pont Khaju](_i/P1050504.webp)
 
 ### Jeudi 12, Ispahan
@@ -168,7 +181,9 @@ Je repense à Ispahan, à notre promenade d’hier après-midi, dans les jardins
 Dans la voiture, Hassan nous parle de son engagement dans l’armée. Durant la guerre contre l’Irak, il a voulu être un martyre. Aujourd’hui, tout ça est oublié. Cet humaniste a peur d’une nouvelle révolution parce qu’il se souvient de la guerre, de ses proches qui ont été tués. Il pense qu’une évolution progressive est préférable, chemin que selon lui l’Iran est en train de suivre. Restent les jeunes. La lenteur est incompatible avec leur tempérament.
 
 ![Persépolis](_i/IMG_0154.webp)
+
 ![Persépolis](_i/IMG_0167.webp)
+
 ![Persépolis](_i/IMG_0171.webp)
 
 ### Vendredi 13, Chiraz
@@ -210,9 +225,13 @@ Nouvelle traversée, la nuit est maintenant tombée, nous arrivons au tombeau de
 Je dis que je suis contre les comptes-rendus, mais je viens d’écrire ces quelques lignes une fois de retour à l’hôtel, avec ce besoin de me décharger d’émotions que les mots n’ont ni eu le temps de canaliser ni d’amplifier.
 
 ![Eram Botanical Garden](_i/P1050580-1.webp)
+
 ![Eram Botanical Garden](_i/P1050618.webp)
+
 ![Chiraz](_i/P1050627.webp)
+
 ![Livre interdit](_i/P1050649.webp)
+
 ![Chiraz icecreams](_i/P1050661.webp)
 
 ### Samedi 14, Chiraz
@@ -221,13 +240,13 @@ Nous avons pris un dernier shoot de fleurs d’oranger. Visité au pas de course
 
 Je ne relis pas assez vite Bouvier. Sur ma route, je l’ai maintenant distancé, et bientôt je serai où il n’est pas allé. Il dit de Tabriz :
 
-> La ville est trop dure pour qu’on s’y fasse des cadeaux. Vieille comme le monde et attachante comme lui. C’est un pain qu’on a recuit cent fois. On y voit de tout et s’indigner ne sert de rien ; elle ne bougera pas d’un pouce.
+>La ville est trop dure pour qu’on s’y fasse des cadeaux. Vieille comme le monde et attachante comme lui. C’est un pain qu’on a recuit cent fois. On y voit de tout et s’indigner ne sert de rien ; elle ne bougera pas d’un pouce.
 
 J’avais oublié l’art poétique de Bouvier, sa façon de faire jaillir des images au détour d’une phrase par un agencement évocateur de quelques mots. Pas besoin pour lui d’être illisible, de tordre la structure syntaxique, il sculpte son art en plaine lumière. Sa poésie n’a pas besoin d’être déterrée, elle explose aussi soudainement que les fleurs de Chiraz.
 
 Bouvier parle de la difficulté du métier de Didier :
 
-> Il est plus aisé de soulever un village de mécontents que d’en modifier les habitudes ; et, sans doute, plus facile de trouver des Lawrence d’Arabie et des agitateurs, que des techniciens assez psychologues pour être efficaces.
+>Il est plus aisé de soulever un village de mécontents que d’en modifier les habitudes ; et, sans doute, plus facile de trouver des Lawrence d’Arabie et des agitateurs, que des techniciens assez psychologues pour être efficaces.
 
 Tout le monde rêve de changements, mais personne n’est prêt à changer. Pourtant, changer un petit coin du monde, où dans le monde une petite chose, peut conduire à des changements plus vastes. Je construirai mon prochain livre sur l’hygiène des mains autour de cette idée. Comment ne pas verser dans le manuel pratique ? Comment rester dans le récit sans avoir une seule vie à raconter ? Peut-être en croisant des centaines de destinées comme dans *[One Minute](../../page/une-minute)*. Comment connecter toutes ces vies ?
 
@@ -259,7 +278,7 @@ Je lève la tête de mon clavier, je me vois dans la glace devant moi. C’est q
 
 De circonstances, puisque le mausolée d’Omar Khayyam, se situe au nord de Mashhad, je lis [la magnifique préface de ses quatrains par A. G. E’tessam-Zadeh](http://louphole.com/textes/les-rubayat-omar-khayyam/). Il est dit que pour un soufi « il suffit de jouir en contemplant les merveilles du monde. » J’ai toujours su que j’étais un mystique. A. G. E’tessam-Zadeh ajoute :
 
-> Tous les Persans sont des mystiques. Nous sommes, nous autres Persans, contemplatifs par hérédité, pour ainsi dire mystiques de naissance.
+>Tous les Persans sont des mystiques. Nous sommes, nous autres Persans, contemplatifs par hérédité, pour ainsi dire mystiques de naissance.
 
 ---
 
@@ -297,7 +316,7 @@ Temps glacial. Il a neigé dans la nuit. Peu importe, je vais passer trois jours
 
 Hier, soir j’ai suivi Bouvier jusqu’à la frontière iranienne. À Téhéran, il évoque la poésie d’Hafez :
 
-> En Iran, l’emprise et la popularité d’une poésie assez hermétique et vieille de plus de cinq cents ans sont extraordinaires. Des boutiquiers accroupis devant leurs échoppes chaussent leurs lunettes pour s’en lire d’un trottoir Ã  l’autre. Dans ces gargotes du Bazar qui sont pleines de mauvaises têtes, on tombe parfois sur un consommateur en loques qui ferme les yeux de plaisir, tout illuminé par quelques rimes qu’un copain lui murmure dans l’oreille.
+>En Iran, l’emprise et la popularité d’une poésie assez hermétique et vieille de plus de cinq cents ans sont extraordinaires. Des boutiquiers accroupis devant leurs échoppes chaussent leurs lunettes pour s’en lire d’un trottoir Ã  l’autre. Dans ces gargotes du Bazar qui sont pleines de mauvaises têtes, on tombe parfois sur un consommateur en loques qui ferme les yeux de plaisir, tout illuminé par quelques rimes qu’un copain lui murmure dans l’oreille.
 
 À Ispahan, il évoque « les montagnes mauves du Zagros, d’une découpe très provençale. » Avant de le relire, j’avais parlé de Sainte Victoire, j’aurais pu aussi bien évoquer les Alpilles ou cette chaîne qui nous accompagne quand nous descendons vers Marseille par l’autoroute. Frappé de trouver la même analogie que Bouvier, à moins qu’inconsciemment le souvenir de son livre, lu pour la première fois vingt-cinq ans plus tôt, ne se soit imposé malgré moi.
 
@@ -368,6 +387,7 @@ L’époque n’est pas la même pour tous, et c’est sans doute une première 
 ### Jeudi 26, Maillardou
 
 ![Sortie VTT, Vergt de Biron](_i/IMG_0356.webp)
+
 ![Sortie VTT, Vergt de Biron](_i/IMG_0359.webp)
 
 ### Vendredi 27, Angers
@@ -376,11 +396,11 @@ Je viens de remonter la France cap au nord. Après avoir traversé la Dordogne, 
 
 Depuis hier, je lis avec plaisir [*La littérature sans Estomac*](https://www.amazon.fr/Litt%C3%A9rature-sans-estomac-Pierre-Jourde/dp/2266126202/), un réquisitoire drolatique contre mes contemporains les plus populaires, paru en 2002. Ça me fait du bien. L’introduction est lumineuse. [Pierre Jourde](https://fr.wikipedia.org/wiki/Pierre_Jourde) écrit notamment :
 
-> Écrire consiste à rêver avec une intensité telle que nous parvenons à arracher au monde un morceau. La littérature, ce sont des mots qui ne se satisfont pas de n’être que des mots. Ou, plus exactement, un usage des mots tel qu’il manifeste l’insatisfaction du langage. La littérature ne vit que lorsqu’elle se nie, lorsqu’elle sort d’elle-même. Tous les grands écrivains ont écrit non pas pour, ou en vue de, mais *contre* la littérature. Contre l’idée même de littérature. Alors ils commencent à en faire.
+>Écrire consiste à rêver avec une intensité telle que nous parvenons à arracher au monde un morceau. La littérature, ce sont des mots qui ne se satisfont pas de n’être que des mots. Ou, plus exactement, un usage des mots tel qu’il manifeste l’insatisfaction du langage. La littérature ne vit que lorsqu’elle se nie, lorsqu’elle sort d’elle-même. Tous les grands écrivains ont écrit non pas pour, ou en vue de, mais *contre* la littérature. Contre l’idée même de littérature. Alors ils commencent à en faire.
 
 Tous les auteurs qui publient en ligne, tous ceux qui s’autoprétendent haut et fort littéraires, méprisant ceux qui selon eux ne le seraient pas, devraient méditer ce passage et l’ensemble de ce pamphlet qui n’a pas pris une ride. Plus loin, Jourde ajoute :
 
-> Les œuvres véritables déterminent leurs lois, leur langage, et ce faisant, leur réalisme. Il consiste non pas à reproduire le réel, mais à le faire advenir.
+>Les œuvres véritables déterminent leurs lois, leur langage, et ce faisant, leur réalisme. Il consiste non pas à reproduire le réel, mais à le faire advenir.
 
 Je dis toujours que j’écris pour voir, pour étendre ma conscience, et de fait, je fais advenir pour moi ma vision du réel, une vision que je cherche à sans cesse étendre, parce cette extension me procure de la joie. Cette vision n’a pas à se superposer à celles des autres, tout au plus quelques lecteurs peuvent s’amuser à porter durant quelques lignes mes lunettes par-dessus, ou peut-être en dessous, des leurs. Lire, c’est changer de lunettes. Une œuvre qui ne colore pas le réel ne m’intéresse pas. Voilà pourquoi la plupart des textes m’ennuient, surtout ceux qui se réclament de la littérature.
 

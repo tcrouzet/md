@@ -1,7 +1,5 @@
 # Septembre 2017
 
-![Tube](_i/20170927_2.webp)
-
 ### Samedi 2, Balaruc
 
 Si j’avais encore la foi, j’écrirais un article sur les réseaux sociaux. Le titre en serait *Humain incompatible*. Je commencerais par parler de [Strava](https://www.strava.com/athletes/18278258), l’exemple d’un réseau humain compatible. Il me sert à me connecter avec mes amis sportifs. On partage nos parcours de vélo et de running, on compare nos performances et on s’encourage. Je me fiche d’avoir des followers que je ne connais pas, je ne recherche aucune visibilité, simplement le partage. Tant qu’un réseau social en reste là, je n’ai pas grand-chose à lui reprocher. C’est tout le contraire quand un réseau devient un lieu de visibilité, donc d’ego et de business, et me transforme à chair à saucisse pour le marketing.
@@ -45,7 +43,9 @@ Mentir dans un récit peut aider à paraître plus vrai, parce que plus intellig
 Nous retrouvons des amis. Simple plaisir de voir des expos, de s’installer en terrasse, de parler, de rire, d’être ensemble. Une amie avocate me raconte une anecdote : « Je suis dans un bar à vin, avec deux copines, dont l’une est oenologue. Elle nous commande une bonne bouteille, mais elle la trouve bouchonnée. Le patron refuse de l’admettre, il ne veut pas servir une autre bouteille. Au bout de dix minutes de discussion stérile, je finis par goûter ce vin. C’est évident qu’il est bouchonné. Mais je dis qu’il est liégeux. Le patron reprend son verre. Il avoue qu’il y a en effet quelque chose de liégeux dans ce vin. Résultat : il nous a offert deux bouteilles. » Mon amie est une excellente avocate.
 
 ![Photo d’une photo](_i/20170909_1.webp)
+
 ![Par la fenêtre](_i/20170909_2.webp)
+
 ![Travesti](_i/20170910_1.webp)
 
 ### Dimanche 10, Arles
@@ -53,6 +53,7 @@ Nous retrouvons des amis. Simple plaisir de voir des expos, de s’installer en 
 J’entraîne mes amis aux Alyscamps, puis dans le cloître de Sainte Trophime, deux hauts-lieux de l’esprit méridional. Le passé m’y saute toujours à la figure en même temps qu’une puissance intemporelle que porte la lumière éblouissante. Il suffit que je me pose dans un coin pour être heureux, peut-être parce que je me sens alors immortel. Ça ne dure pas…
 
 ![Alycamps](_i/20170910_2.webp)
+
 ![Sainte Trophime](_i/20170910_3.webp)
 
 ### Lundi 11, Montpellier
@@ -64,12 +65,15 @@ La frontière est mouvante. En six mois, des tags ont recouvert les tags que j�
 Je suis venu au bord de la ville pour reprendre la rédaction de ma géolecture. J’ai envie d’écrire tout sauf cette fable, mais je dois trouver quelque chose à dire, et ne pas juste écrire pour remplir mon contrat.
 
 ![Frontière](_i/20170911_1.webp)
+
 ![Frontière](_i/20170911_2.webp)
+
 ![Frontière](_i/20170911_3.webp)
 
 ### Mardi 12, Montpellier
 
 ![Ville nouvelle](_i/20170912_1.webp)
+
 ![Ville nouvelle](_i/20170912_2.webp)
 
 ### Mercredi 13, Balaruc
@@ -113,6 +117,7 @@ J’ai bien fait d’insister, je sais maintenant coder en React Native, l’en
 En vagabondage pour ma géolecture.
 
 ![](_i/20170927_1.webp)
+
 ![Tube](_i/20170927_2.webp)
 
 ### Samedi 30, Balaruc

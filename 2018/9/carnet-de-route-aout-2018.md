@@ -1,7 +1,5 @@
 # Août 2018
 
-![Naples](_i/P1060241.webp)
-
 ### Mercredi 1er, Balaruc
 
 Vendredi soir, alors que nous mangions chez [Michel Torres](https://www.publie.net/etiquette-produit/michel-torres/), la bille rouge martienne pointait au-dessus de l’horizon. J’ai remarqué qu’elle n’avait pas été aussi lumineuse depuis 2003, pour une autre canicule ([mars n’avait alors jamais été aussi proche depuis 60 000 ans](https://amp.space.com/41329-mars-closest-to-earth-2018.html)). Demain, mars sera au plus proche de nous pour les 279 ans qui viennent. Quel pourrait être le lien entre canicule et proximité de Mars ?
@@ -61,7 +59,9 @@ De fait, puisque tout le monde se veut magicien, ça ne sert plus à rien de pub
 ### Dimanche 12, Balaruc
 
 ![Les joutes, maison en arrière-plan](_i/P1060178.webp)
+
 ![Les joutes](_i/P1060188.webp)
+
 ![La lumière surtout](_i/P1060206.webp)
 
 ### Lundi 13, Balaruc
@@ -97,6 +97,7 @@ La philosophie m’intéresse quand elle parle du monde, des hommes, de l’art.
 ### Mercredi 15, Bessilles
 
 ![Dernière sortie VTT avant départ](_i/fc58361f-e19d-4990-8f39-6fd4c5fc7263.webp)
+
 ![Sète au loin](_i/IMG_0911.webp)
 
 ### Jeudi 16, TGV pour Charles de Gaulle
@@ -142,7 +143,9 @@ Entre les arbres poussent des maisons, les mêmes que dans les séries TV améri
 Il fait une chaleur épaisse, d’autant plus pétrifiante que nous vivons sous air climatisé. La nuit dernière, quand la ventilation démarrait, j’avais l’impression de passer sous les routes d’un train de marchandises.
 
 ![Le jour se lève](_i/IMG_0946.webp)
+
 ![Je ne suis qu’un point bleu](_i/IMG_0950.webp)
+
 ![C’est la rentrée](_i/IMG_0954.webp)
 
 ### Samedi 18, Weston
@@ -162,9 +165,13 @@ Nous atterrissons sur la longue plage tournée vers le golfe, une ligne de sable
 Nous continuons l’exploration. Découvrons une marina dédiée à la pêche à la ligne, avec restaurants de bric et de broc sur les quais. Nous aurions dû déjeuner là, trop tard. Oui, nous reviendrons. Au retour, peu avant Weston, nous nous arrêtons sur une aire d’autoroute qui donne sur Alligator Alley, un chenal d’eau qui coupe les Everglades. Nous apercevons notre première bête. Son œil jaune me regarde pendant qu’elle nage vers moi avec lenteur comme si elle voulait me surprendre. Quand nous repartons, nous croisons un avion de tourisme qui vient de se poser sur notre voie. Nous nous écartons pendant que le pilote en costume descend du cockpit et se dirige vers le museau de l’appareil pour inspecter le moteur. Pas de doute, nous sommes en Amérique.
 
 ![Naples](_i/P1060241.webp)
+
 ![Naples](_i/P1060255.webp)
+
 ![Naples](_i/P1060284.webp)
+
 ![Alligator Alley](_i/P1060290-1.webp)
+
 ![Alligator](_i/P1060319.webp)
 
 ### Dimanche 19, Weston
@@ -198,6 +205,7 @@ J’ai l’impression d’être en prison dans notre maison climatisée. Coupée
 Petit bonheur de récupérer Tim tout joyeux après une séance de piscine très sportive. Il commence à se faire des copains, déjà des mots d’anglais se glisse dans son français.
 
 ![Vue depuis la maison](_i/IMG_0474.webp)
+
 ![Ciel de Floride](_i/IMG_1013.webp)
 
 ### Mercredi 22, Weston
@@ -249,6 +257,7 @@ D’expérience, je suis toujours mal quand j’arrive quelque part. Il me faut 
 Voilà ce que je trouve dans un guide : « In August, Floridians do nothing but crank the air-con inside while foolish tourists swelter and burn on the beaches – and run from afternoon thundershowers. » Comme il pleut, il ne fait pas trop chaud aujoud’hui. Nous roulons jusqu’à Miami Beach et déjeunons dans un diner du quartier art déco. De magnifiques villas, une belle ambiance, de l’énergie à revendre. Voilà pour nous réconcilier avec la Floride. Je devrais être plus prolixe, mais je n’ai pas passé assez de temps là-bas pour être capable d’en décrire les saveurs (d’autant que les enfants ont été insupportables). Le négatif se grave en moi en un instant, alors que le beau infuse avec lenteur et souvent ne rejaillit en mots qu’après des heures, voire des jours ou des années. [J’en viens à penser que l’Islande est un Paradis](../../2017/7/20-raisons-de-ne-pas-voyager-en-islande.md), c’est dire.
 
 ![Un Diner à Miami Beach](_i/P1060377.webp)
+
 ![Miami Beach](_i/P1060397-1.webp)
 
 ### Dimanche 26, Weston
@@ -260,8 +269,11 @@ Pas simple de trouver sa place dans un pays étranger, plus que dans un pays, un
 À dix bornes autour de chez nous, même à vingt, pas le moindre café où aller se mettre au contact des autres humains, respirer le même air, vivre par osmose un moment de présent. Nous ne croisons les Américains qu’en faisant nos courses ou qu’en accompagnant les enfants à l’école. Ça n’a tout simplement pas de sens de vivre sans amis. Il est bien connu que l’absence de relation sociale implique une espérance de vie réduite. Peut-être que je devrais arrêter de tenir ce carnet. Il amplifie mon malaise et je me demande si ça fait sens de partager tout ça, même en comité restreint dans la pénombre de mon blog.
 
 ![Sanibel Island](_i/IMG_1080.webp)
+
 ![Naples](_i/P1060399-1.webp)
+
 ![Naples](_i/P1060414.webp)
+
 ![Naples](_i/P1060440.webp)
 
 ### Lundi 27, Weston

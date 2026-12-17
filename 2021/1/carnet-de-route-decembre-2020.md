@@ -1,7 +1,5 @@
 # Décembre 2020
 
-![Sète, 27 décembre](_i/IMG_6498.webp)
-
 ### Mardi 1er, Balaruc
 
 Enlisé dans *Le geste qui sauve 2* jusqu’à l’horreur. Envie de tout planter, de ne plus jamais écrire sur la santé, de revenir à mes amours littéraires, à un récit intime et discret, pour me faire du bien plutôt que d’essayer de faire passer des messages sanitaires qui ne touchent que les gens déjà convaincus.
@@ -23,10 +21,15 @@ Je devrais ne plus m’embêter avec les aiguilleurs dérailleurs. Parce que je 
 ### Samedi 5, Balaruc
 
 ![À vélo](_i/IMG_5611.webp)
+
 ![Marseillan](_i/IMG_5622.webp)
+
 ![À vélo](_i/IMG_5647-e1609523698106.webp)
+
 ![À vélo](_i/IMG_5652.webp)
+
 ![À vélo](_i/IMG_5659.webp)
+
 ![À vélo](_i/IMG_5668.webp)
 
 ### Lundi 7, Balaruc
@@ -64,7 +67,9 @@ J’ai été tiré de l’utérus de ma mère avec des forceps, une innovation r
 Où est ma mousse à raser ? Je cherche partout, introuvable. C’est la deuxième fois en dix jours. La première fois, je me suis dit qu’Annie l’avait jetée parce que la bombe était quasiment vide. Cette fois, je me demande où elle peut bien l’avoir rangée. Je l’appelle, elle me dit qu’elle n’y a pas touchée. Une idée même pas formalisée me traverse l’esprit. Je fonce jusqu’à la salle de bain des enfants. Je retrouve mes deux bombes. J’ai franchi aujourd’hui une nouvelle étape dans ma vie de père.
 
 ![La mer, Sète](_i/IMG_5689-1.webp)
+
 ![Sète](_i/IMG_5695-1.webp)
+
 ![Sète](_i/IMG_5709-1.webp)
 
 ### Mardi 15, Balaruc
@@ -86,6 +91,7 @@ Je rêve de [technosignatures](technosignature) et d’écrire de la SF. J’ai 
 ### Dimanche 20, Balaruc
 
 ![Soir](_i/IMG_6277-1.webp)
+
 ![Sète](_i/IMG_6280-1.webp)
 
 ### Lundi 21, Balaruc
@@ -101,6 +107,7 @@ Durant des mois, les complotistes ont tenté de nous démontrer que le confineme
 Je pédale avec des copains beaucoup plus compétiteurs que moi. Nous roulons au soleil à la surface de la brume le long de pistes magnifiques, que je découvre pour la plupart. Les perspectives m’illuminent, mais si je m’arrêtais pour photographier, je serais définitivement distancé. Petite frustration. Si je reviens rouler dans ce coin en prenant mon temps, je ne retrouverai jamais la même lumière. Avec les années, j’ai pris l’habitude des rendez-vous manqués. Avec la photographie, le regret est souvent immédiat.
 
 ![À vélo, Saint-Paul-et Valmalle](_i/IMG_6343.webp)
+
 ![À vélo, Saint-Paul-et Valmalle](_i/IMG_6354.webp)
 
 ### Jeudi 24, Balaruc
@@ -119,17 +126,22 @@ Sous prétexte que je me pose des questions au sujet du vélo, certains en concl
 
 ### Dimanche 27, Balaruc
 
+Il y a des matins extraordinaires et des hommes et des femmes qui les vivent sans ne rien en manquer. Walter travaille sur ses filets. Et moi qui ai toujours détesté la pêche, toujours refusé d’accompagner mon père, je comprends pourquoi sa vie a été merveilleuse.
+
 ![Walter](_i/IMG_6460.webp)
+
 ![Walter](_i/IMG_6473.webp)
+
 ![Walter](_i/IMG_6490.webp)
 
-Il y a des matins extraordinaires et des hommes et des femmes qui les vivent sans ne rien en manquer. Walter travaille sur ses filets. Et moi qui ai toujours détesté la pêche, toujours refusé d’accompagner mon père, je comprends pourquoi sa vie a été merveilleuse.
+![Sète, 27 décembre](_i/IMG_6498.webp)
 
 ### Lundi 28, Balaruc
 
 J’envoie le *Geste 2* à Didier. Je termine ce texte pour la seconde fois cette année. Le premier jet avait pour fil rouge le covid, puis j’ai écrit *Vaincre les épidémies* sur le covid, j’ai donc décidé d’universaliser le *Geste 2*, de ne pas l’attacher trop étroitement à l’histoire présente… mais ce livre manque d’histoires, il est décousu, ce n’est qu’une longue annexe au *Geste 1*.
 
 ![Le Canigou](_i/P1110249.webp)
+
 ![Mistral](_i/IMG_6520.webp)
 
 ### Mardi 29, Balaruc
@@ -159,12 +171,15 @@ Perché sur une bouée jaune, un cormoran accueille le soleil, les ailes écart�
 Sortie VTT avec les copains, lumière éblouissante, grand vent, et encore de belles découvertes, comme si le territoire ne cessait de se déplier sous nos roues.
 
 ![Matin](_i/IMG_6561.webp)
+
 ![Il cherche le soleil](_i/IMG_6580.webp)
+
 ![À vélo](_i/IMG_6591.webp)
 
 ### Jeudi 31, Balaruc
 
 ![Pyrénées](_i/P1110274.webp)
+
 ![Une année à vélo](_i/strava2020b.webp)
 
 #carnets #y2021 #2021-1-2-9h17

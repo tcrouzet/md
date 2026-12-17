@@ -1,7 +1,5 @@
 # Février 2017
 
-![](_i/fev1604.webp)
-
 ### Mercredi 1er, Balaruc
 
 Un mail me fait bondir. Au sujet de ma [géolecture](../../2016/11/des-livres-a-lire-sur-le-territoire.md). Soi-disant, dans mon projet, je n’en dis pas assez sur mon intention, un mail qui laisse entendre que la bourse ne m’est pas encore réellement accordée.
@@ -69,7 +67,9 @@ Nous enchaînons les noires pendant que le Mont-Blanc et les Grandes Jorasses no
 Bourse pour la géolecture confirmée.
 
 ![](_i/fev101.webp)
+
 ![](_i/fev102.webp)
+
 ![](_i/fev103.webp)
 
 ### Dimanche 12, Balaruc
@@ -77,7 +77,9 @@ Bourse pour la géolecture confirmée.
 Je raconte à Isa, restée à la maison pendant que nous étions à la montagne, m’a mésaventure avec l’éditeur contre les à-valoir. Je lui parle de la liste de diffusion où la conversation s’est déroulée. Isa résume la situation : « Celui qui a créé cette liste voulait sans doute inconsciemment réseauter et non discuter sur le fond. » Oui, voilà pourquoi tout à mal tourné. Je ne suis pas quelqu’un qui réseaute et cherche à préserver les susceptibilités des uns et des autres pour éventuellement en tirer avantage ultérieurement. Je ne fais jamais de calcul social.
 
 ![](_i/matinrose1.webp)
+
 ![](_i/matinrose2.webp)
+
 ![](_i/matinrose3.webp)
 
 ### Lundi 13, Balaruc
@@ -117,8 +119,11 @@ J’ai encore écrit [un billet politique](../2/ils-font-tous-ca-pourquoi-lui-en
 Quand j’ai commencé à écrire, je n’avais rien à dire, je voulais simplement divertir et me divertir (telle était mon intention). Puis j’ai voulu dire, et peut-être que j’ai cessé d’être écrivain.
 
 ![](_i/fev1601.webp)
+
 ![](_i/fev1602.webp)
+
 ![](_i/fev1603.webp)
+
 ![](_i/fev1604.webp)
 
 ### Vendredi 17, Balaruc
@@ -126,6 +131,7 @@ Quand j’ai commencé à écrire, je n’avais rien à dire, je voulais simplem
 Brume comme j’en ai rarement vue. Non seulement Sète est invisible, mais même le village au bout de mon nez, et puis le soleil explose, et c’est soudain le printemps.
 
 ![](_i/brume1.webp)
+
 ![](_i/brume2.webp)
 
 ### Samedi 18, Balaruc
@@ -137,6 +143,7 @@ Ballade en VTT de 40 bornes. Lors de chaque ascension, je suce la roue d’un re
 Je découvre qu’une Webcam installée par la municipalité [zoome sur ma maison](https://pv.viewsurf.com/744/Balaruclesbains). Je peux encore me promener nu chez moi, mais demain, quand ces images seront en très haute résolution, parce que techniquement ça ne posera plus de problème ? Collectivement, nous sommes en train de dérailler. Lisez [*Le Cercle*](https://www.amazon.fr/Cercle-Eggers-Dave/dp/2070147428/), et vous comprendrez.
 
 ![](_i/fev18.webp)
+
 ![](_i/fev182.webp)
 
 ### Lundi 20, Balaruc

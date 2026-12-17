@@ -1,7 +1,5 @@
 # Décembre 2018
 
-![Le bout de Miami Beach](_i/IMG_2523.webp)
-
 ### Samedi 1er, Weston
 
 Je relis et relis [mon journal de novembre](../../2018/12/carnet-de-route-novembre-2018.md), et le coupe et le recoupe, je pourrais le réduire jusqu’à ce qu’il n’en reste rien.
@@ -63,6 +61,7 @@ Puis des inconnus débarquent, ça part en vrille. Tout que je déteste. Des gen
 Sortie solo avec ne nouveaux pneus, plus larges, plus légers plus confortables. Je file sur les *levees*. Au retour, un bruit du côté de ma roue arrière où s’est plantée une vis placo. Mais qu’est-ce qui m’a pris ? J’ai enlevé cette vis et bien sûr j’ai immédiatement crevé, bousillant mon tout nouveau pneu.
 
 ![Ciel de Floride](_i/IMG_2192.webp)
+
 ![Ciel de Floride](_i/IMG_2206.webp)
 
 ---
@@ -172,7 +171,9 @@ Une énergie négative est en train de s’accumuler. Elle finira par faire expl
 Je peste durant les 25 premiers kilomètres de la sortie du jour. Ils roulent jusqu’à se détruire, puis s’arrêtent à la barrière de [Loxahatchee](https://en.wikipedia.org/wiki/Loxahatchee,_Florida). Je l’enjambe, seul un grand Argentin me suit, les autres font demi-tour. Quand je veux parler à l’Argentin, il ne m’entend pas parce qu’il pédale en musique. À chaque sortie avec les Floriens, je trouve une nouvelle raison d’écrire *[Born to Bike](../../page/borntobike)*. Aucun esprit de groupe. Alors qu’on roulait à 30 km/h et que certains serraient les dents, un imbécile prend la tête et accélère. Je ne sais pas ce que cherchent ces gars. Une fois débarrassé d’eux, je savoure une lumière aux teintes or dans la brume qui se dissipe peu à peu au-dessus des marais. La bête du jour : un sanglier (*a wild boar*).
 
 ![Everglades](_i/IMG_2267.webp)
+
 ![Everglades](_i/IMG_2272.webp)
+
 ![Parkland](_i/IMG_2286.webp)
 
 ### Lundi 18, Weston
@@ -188,9 +189,13 @@ En revanche, l’addiction aux jeux est avérée. Et les nouveaux jeux vidéo re
 ### Mardi 19, Weston
 
 ![Illusion de nature](_i/IMG_2340.webp)
+
 ![Illusion de nature](_i/IMG_2359.webp)
+
 ![Illusion de nature](_i/IMG_2376.webp)
+
 ![Illusion de nature](_i/IMG_2380.webp)
+
 ![Illusion de nature](_i/IMG_2399.webp)
 
 ### Jeudi 20, Weston
@@ -216,10 +221,15 @@ J’ai basculé de l’exaltation marine au dégoût de la banlieue, ne retrouva
 La zone urbaine de Miami est une langue blanche, large d’une trentaine de kilomètres, entre l’océan et les Everglades, où je ne cesse ne me noyer, d’où je ne peux m’échapper, sinon à lécher ses flancs du côté marin ou du côté des *levees*. J’ai roulé quasi droit durant plus de 100 km sans quitter la ville. Cette géographie est une abomination. Un temple dressé en l’honneur de la voiture.
 
 ![Miami on asphalt](_i/IMG_2454.webp)
+
 ![Cabane de plage](_i/IMG_2486.webp)
+
 ![Cabane de plage](_i/IMG_2493.webp)
+
 ![Cabane de plage](_i/IMG_2513.webp)
+
 ![Le bout de Miami Beach](_i/IMG_2517.webp)
+
 ![Le bout de Miami Beach](_i/IMG_2523.webp)
 
 ### Samedi 22, Cape Canaveral
@@ -237,8 +247,11 @@ Quand nous le voulons, nous construisons des choses grandioses. Et des horreurs,
 Nous restons sur le trait lumineux de la Falcon 9. Plutôt que de rentrer tout droit vers Weston, nous prenons la 441 en direction du [lac Okeechobee](https://fr.wikipedia.org/wiki/Lac_Okeechobee). Nous plongeons dans la campagne, entre les ranches et les forêts, entre les champs et les troupeaux. Longtemps caché par une digue haute d’une dizaine de mètres, que nous finissons par escalader, le lac est immense, une mer intérieure dont nous ne voyons pas la rive opposée. Pas question de se baigner : pollution au phosphore, l’eau rougeâtre.
 
 ![Space X](_i/P1080249.webp)
+
 ![Space X](_i/P1080256.webp)
+
 ![Lac Okeechobee](_i/P1080267.webp)
+
 ![Lac Okeechobee](_i/P1080282.webp)
 
 ### Lundi 24, Weston

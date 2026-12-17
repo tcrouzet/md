@@ -1,7 +1,5 @@
 # Septembre 2019
 
-![Balaruc, 27 septembre 2019](_i/P1100076.webp)
-
 ### Dimanche 1er, Balaruc
 
 ![De ma chambre](_i/IMG_6303.webp)
@@ -131,8 +129,11 @@ Trois jours et trois ravissements écrits. Ils me font un bien fou, autant de le
 Nouvel incendie au nord, très proche au vu de la fumée. Je demande aux garçons d’aller voir, ils ne bougent pas. On a changé d’époque : des bombes tomberaient autour d’eux qu’il resteraient rivés à leurs écrans. Je me souviens d’évènements semblables quand j’étais enfant. Nous étions en alerte, tous mobilisés, tous curieux. Désormais le feu n’est que l’affaire des pompiers.
 
 ![Incendie](_i/P1090966.webp)
+
 ![Incendie](_i/P1090977.webp)
+
 ![Incendie](_i/P1090996-1.webp)
+
 ![Le feu après le feu](_i/P1100025.webp)
 
 ### Mercredi 11, Balaruc
@@ -254,6 +255,8 @@ J’ai écrit vingt ravissements, 80 000 signes, un petit livre prend forme, sa
 Première visite de contrôle à la clinique. Je n’avais pas compris que je devais arriver avec une radio. Pas grave. Le chirurgien vérifie que ma jambe droite n’a pas raccourci, puis teste sa mobilité. Tout va, mais « pas de folie ». J’ai désormais droit de pédaler sur un home-trainer sans forcer. Dans dix jours, je commence la kiné et réapprends à poser le pied par terre.
 
 ![Dans les rues de Montpellier](_i/cf4b2ec3-6f59-4f0b-9c4d-dbdb78d249ab.webp)
+
+![Balaruc, 27 septembre 2019](_i/P1100076.webp)
 
 ### Samedi 28, Balaruc
 
