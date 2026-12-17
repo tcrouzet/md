@@ -1,8 +1,6 @@
 # Avril 2021
 
-![22 avril](_i/IMG_9158.webp)
-
-### Jeudi 1er, Balaruc
+### Jeudi 1<sup>er</sup>, Balaruc
 
 Je conduis enfin ma mère se faire vacciner. Elle aura attendu plus de deux mois un rendez-vous, le premier au 22 janvier annulé par manque de dose. Depuis, elle se sentait en danger, comme si on lui avait nié le droit de vivre.
 
@@ -77,6 +75,7 @@ Vieillir implique de diminuer alcool, tabac, corps gras explique Gracq, mais cel
 Émile se toque de faire une balade avec le vélo électrique d’Isa. Nous voilà partis pour un tour de l’étang. Quand il rentre avec le sourire et un peu mal aux fesses, il me dit « À refaire… ».
 
 ![Lévitation](_i/IMG_9132.webp)
+
 ![Lévitation](_i/IMG_9135.webp)
 
 ### Lundi 19, Balaruc
@@ -105,6 +104,8 @@ Gracq : « À tout moment, et en toute circonstance, dans la fiction la partie 
 
 La langue importe moins que le réseau qu’elle tresse entre des images, des sensations, des couleurs… La langue interconnecte des points et une autre langue qui les interconnecterait de même produirait peu ou prou le même effet. Je veux être traduisible. Je pratique une littérature topologique.
 
+![22 avril](_i/IMG_9158.webp)
+
 ### Vendredi 23, Balaruc
 
 ![Tim, paddle](_i/IMG_9181.webp)
@@ -112,6 +113,7 @@ La langue importe moins que le réseau qu’elle tresse entre des images, des se
 ### Samedi 24, Balaruc
 
 ![Saint paul de mauchien](_i/IMG_9185.webp)
+
 ![Lavandes](_i/IMG_9191.webp)
 
 ### Dimanche 25, Balaruc

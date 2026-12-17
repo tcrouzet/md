@@ -1,8 +1,6 @@
 # Avril 2023
 
-![Pont sur la Mosson](_i/IMG_1704.webp)
-
-### Samedi 1er, Balaruc
+### Samedi 1<sup>er</sup>, Balaruc
 
 Départ pour cinq jours de bikepacking dans des conditions qui s’annoncent titanesques.
 
@@ -181,6 +179,8 @@ Voici la lettre assez ironique que je leur avais envoyée…
 ![La Mosson](_i/IMG_1742.webp)
 
 ![La Mosson](_i/IMG_1743.webp)
+
+![Pont sur la Mosson](_i/IMG_1704.webp)
 
 ![Fabrègues](_i/IMG_1745.webp)
 

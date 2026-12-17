@@ -1,8 +1,8 @@
 # Mai 2023
 
-![Port la Nouvelle](_i/IMG_2183-1.webp)
 
-### Lundi 1er, Balaruc
+
+### Lundi 1<sup>er</sup>, Balaruc
 
 Des hauts, des bas, incertitude généralisée. Et puis, ce matin à vélo, un chemin inattendu, des points de vue remarquables, qui auraient pu me combler, mais non, j’attends toujours quelque chose des autres, ce qui est une faiblesse, mais si ce n’était pas le cas je serais un psychopathe.
 

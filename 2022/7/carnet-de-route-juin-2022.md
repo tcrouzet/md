@@ -1,8 +1,6 @@
 # Juin 2022
 
-![Lac de Vailhan](_i/IMG_7705.webp)
-
-### Mercredi 1er, Balaruc
+### Mercredi 1<sup>er</sup>, Balaruc
 
 *Comme si on ne pouvait dire notre temps que par fragments.* Ce pourrait être le titre d’un essai, ou le cahier des charges d’un projet artistique, ou une affirmation.
 
@@ -67,9 +65,13 @@ Se placer à un endroit, le décrire, puis reculer et le décrire de nouveau, pu
 Je m’étais juré de ne plus faire du VTT en solo, puis je suis parti explorer, par 38° au soleil. Grand plaisir, paysages sublimes, je rentre vends de dos, fonce dans une chemin à plus de quarante, un léger virage, une ornière énorme se creuse, je ne réussis pas à rester sur la crête et je plonge. Le choc est si violent qu’il me laisse pantois, hurlant, essoufflé, il me faut cinq minutes pour me calmer et réussir à attraper une gourde pour boire. Violente douleur au-dessus de la hanche gauche. Je réussis à me redresser, je m’assois, mange du glucose, au bout de quinze minutes je marche en poussant le vélo, puis je parviens à pédaler jusqu’à ma voiture. Quand j’arrive chez moi, j’ai un hématome aussi gros qu’un ballon de rugby. Mon copain Philippe arrive et me dit qu’il me faut faire un scanner, au cas où j’aurais endommagé mon rein gauche. Deux heures plus tard, je ressors des urgences, endolori de partout, mais rassuré. Philippe me prévient que je vais souffrir.
 
 ![Lac de Vailhan](_i/IMG_7705.webp)
+
 ![Barrage de Vailhan](_i/IMG_7706.webp)
+
 ![Vailhan](_i/IMG_7710.webp)
+
 ![Vailhan](_i/IMG_7725.webp)
+
 ![Pic Vissou](_i/IMG_7731.webp)
 
 ### Samedi 11, Balaruc
@@ -209,6 +211,7 @@ Timothée valide définitivement son inscription en prépa à Paris. Fin d’une
 Olivier Auber a merveilleusement, ou plutôt dégueulassement [joué avec une IA graphiste](https://olivierauber.medium.com/intelligence-artificielle-2144d44cdd69), jusqu’au moment où il a été banni de la plateforme, pour ses sous-entendus sexuels. J’ai tenté de convertir quelques textes en images, puis j’ai collé le début de *Quelques atomes de vérités*. Puis j’ai fait d’autres essais, notamment l’un avec des portails de téléportation sur un monde avec deux soleils. Fascinant. Dessiner avec les mots. L’art entame une révolution hallucinante : [la création assistée par la machine](https://discord.com/channels/662267976984297473/989739733993263114).
 
 ![IA dessin](_i/IA1.webp)
+
 ![IA dessin](_i/IA2.webp)
 
 #carnets #y2022 #2022-7-2-20h18

@@ -1,6 +1,6 @@
 # Février 2021
 
-### Lundi 1er, Balaruc
+### Lundi 1<sup>er</sup>, Balaruc
 
 Quand j’écrivais *[Ératosthène](../../comments/page/eratosthene.md)* et forgeais ma conception du généralisme, j’avais en mémoire un roman de Van Vogt lu dans ma jeunesse, où il était question de la même idée, sans réussir à en retrouver le titre. Après avoir lu [le chapitre 8 de mon autobiographie littéraire](../1/histoire-dun-nerdeux-en-litterature-8.md), Michel Torres me demande si le lien avec [le nexialisme](https://fr.wikipedia.org/wiki/La_Faune_de_l%27espace#Le_Nexialisme) est voulu, la science inventée par Van Vogt dans *La faune de l’espace*. J’aime ces imprévus provoqués par les mots.
 
@@ -185,6 +185,8 @@ Je n’écrirais pas si je pensais qu’il ne pouvait y avoir un art puissant au
 ### Dimanche 21, Balaruc
 
 ![L’étang](_i/IMG_7918.webp)
+
+![Frontignan, 21 février](_i/IMG_7817-1.webp)
 
 ### Mardi 23, Balaruc
 

@@ -1,7 +1,5 @@
 # Juillet 2021
 
-![Saint-Guilhem-le-Désert](_i/IMG_0637.webp)
-
 ### Dimanche 4, Balaruc
 
 [Retour de deux jours à vélo en Lozère.](../7/bikepacking-entre-causses-et-cevennes.md)
@@ -23,15 +21,21 @@ Je suis si concentré sur *One Minute* qu’aucune autre pensée ne me traverse.
 ### Jeudi 8, Sète
 
 ![Pointe Courte](_i/IMG_0595.webp)
+
 ![Pointe Courte](_i/IMG_0598.webp)
+
 ![Saint-Clair](_i/IMG_0612.webp)
+
 ![Saint-Clair](_i/IMG_0623.webp)
 
 ### Vendredi 9, Saint-Guilhem-le-Désert
 
 ![Saint-Guilhem-le-Désert](_i/IMG_0628.webp)
+
 ![Saint-Guilhem-le-Désert](_i/IMG_0633.webp)
+
 ![Saint-Guilhem-le-Désert](_i/IMG_0637.webp)
+
 ![Saint-Guilhem-le-Désert](_i/IMG_0648.webp)
 
 ### Samedi 10, Balaruc
@@ -39,7 +43,9 @@ Je suis si concentré sur *One Minute* qu’aucune autre pensée ne me traverse.
 Reprise du travail après trois jours à jouer les touristes autour de chez moi avec les amis. Tout lâcher, alléger la vie, rajeunir avec les jeunes, toucher du doigt la frivolité bienfaitrice.
 
 ![La maison par Patrick en hélico](_i/IMG_0660-1.webp)
+
 ![Premier test](_i/IMG_0666.webp)
+
 ![Premier test](_i/IMG_0673.webp)
 
 ### Dimanche 11, Balaruc

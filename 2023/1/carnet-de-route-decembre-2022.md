@@ -1,7 +1,5 @@
 # Décembre 2022
 
-![30 décembre 2022](_i/IMG_0597.webp)
-
 ### Vendredi 2, Paris
 
 Café Beaubourg. Rien n’a changé ici et rien ne doit changer. Un endroit parfaitement conçu n’a aucune raison de se démoder. Je ne connais pas de meilleure façon de différencier l’art de l’artisanat.
@@ -281,6 +279,8 @@ Changer la première phrase d’un livre et c’est tout le livre qui doit chang
 ### Samedi 31, Balaruc
 
 Le meilleur réveillon : faire ce que j’aime, passer l’après-midi à travailler sur un texte de Simone Weil avec Tim, puis lire, écrire, pendant que les enfants, eux aussi, adoptent la même stratégie : jeux vidéo à gogo. Je hais les obligations sociales avec tant de véhémence que personne n’ose nous inviter à réveillonner, même nos meilleurs amis.
+
+![30 décembre 2022](_i/IMG_0597.webp)
 
 ![Feu sur Sète](_i/IMG_0598.webp)
 

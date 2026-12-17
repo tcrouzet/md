@@ -1,8 +1,6 @@
 # Mars 2023
 
-![Arc-en-ciel](_i/IMG_1353.webp)
-
-### Mercredi 1er, Balaruc
+### Mercredi 1<sup>er</sup>, Balaruc
 
 Nous vivons une époque bruyante. Quelle époque ne l’a pas été ? Mais tout de même, le bar du commerce est devenu planétaire et tout le monde y hurle. Comment y exister ? Socialement, je veux dire. Le silence ne peut être une réponse. Il faudrait un océan de silence et les silencieux ne sont pas encore assez nombreux pour faire tache. Hurler plus fort que les autres est quasi impossible, ou exige une dépense d’énergie démoniaque qui passe par la réduction du discours à un cri. Ou envoyer de temps à autre de puissants éclairs lumineux. Mais l’orage sature déjà l’atmosphère. Ou clignoter avec une régularité de métronome, devenir une balise, un repère dans le tumulte. Peut-être que mon carnet est la meilleure réponse. Il tombe tous les mois, avec régularité, pour entretenir un dialogue imaginaire avec quelques lecteurs.
 
@@ -13,6 +11,8 @@ Quand on admire quelqu’un, on peut lui donner raison même quand il a tort. Qu
 ---
 
 Notre destin est d’être oublié, notre devoir de bien vivre.
+
+![Arc-en-ciel](_i/IMG_1353.webp)
 
 ### Jeudi 2, Balaruc
 

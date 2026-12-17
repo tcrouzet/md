@@ -1,8 +1,6 @@
 # Mai 2021
 
-![Cap d'Agde](_i/IMG_9260.webp)
-
-### Samedi 1er, Balaruc
+### Samedi 1<sup>er</sup>, Balaruc
 
 Je me demande si l’enseignement du français, cette façon d’interpréter les textes, n’est pas tout simplement héritière de l’interprétation des textes religieux, plutôt vagues, et desquels, génération après génération, on cherche à extraire ce qu’on veut bien entendre. Alors je comprends le dégoût de Tim, chez qui la préparation du Bac de français provoque des nausées, comme à moi-même jadis, et comme tout athée ne peut qu’en éprouver par cette approche religieuse de la littérature.
 
@@ -15,7 +13,10 @@ Chateaubriand : « Des auteurs modernes français de ma date, je suis quasi le
 ### Dimanche 2, Cap d’Agde
 
 ![Cap d’Agde](_i/IMG_9262.webp)
+
 ![Cap d’Agde](_i/IMG_9265.webp)
+
+![Cap d'Agde](_i/IMG_9260.webp)
 
 ### Lundi 3, Balaruc
 
@@ -52,6 +53,7 @@ Chateaubriand évoque l’accablement du souvenir, qui nous submerge au point de
 J’écris peu, victime de migraines ophtalmiques. J’ai besoin de reprendre des séances d’orthoptie. Mes yeux ne veulent plus des écrans et ne s’accoutument qu’aux grands espaces.
 
 ![Maguelone](_i/IMG_9338.webp)
+
 ![Maguelone](_i/IMG_9341.webp)
 
 ### Lundi 9, Balaruc
@@ -71,7 +73,9 @@ Je comprends pourquoi Chateaubriand est revenu à plusieurs reprises sur ses mé
 Nous pédalons par chez nous, plongeons par un côté inhabituel sur un village et il nous apparaît extraordinaire. Le territoire n’en finit pas de se déplier. Quand je crois le connaître, il me surprend encore. C’est une histoire d’amour.
 
 ![Counonterral](_i/IMG_9382.webp)
+
 ![Counonterral](_i/IMG_9389.webp)
+
 ![Counonterral](_i/IMG_9384.webp)
 
 ### Jeudi 13, Balaruc
@@ -107,7 +111,9 @@ Terrible phrase de Chateaubriand : « Je parierais que tel auteur qui lit cett
 ### Mardi 18, Balaruc
 
 ![De ma terrasse](_i/IMG_9422.webp)
+
 ![De ma terrasse](_i/IMG_9427.webp)
+
 ![De ma terrasse](_i/IMG_9435.webp)
 
 ### Mercredi 19, Balaruc

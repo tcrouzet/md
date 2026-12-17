@@ -1,8 +1,6 @@
 # Novembre 2021
 
-![Lune](_i/IMG_3938.webp)
-
-### Lundi 1er, Maillardou
+### Lundi 1<sup>er</sup>, Maillardou
 
 Nous prenons la route pour le Lot-et-Garonne. Nous nous arrêtons pour déjeuner dans un steak house. Quand je coupe mon gâteau, je coupe en même temps l’assiette. Émile en rassemble les morceaux pour faire croire qu’elle est intacte. Je préviens tout de même la serveuse. Elle me dit que je ne suis pas le premier client avec ce problème. Je n’ai donc pas une force hors du commun.
 
@@ -11,8 +9,11 @@ Nous prenons la route pour le Lot-et-Garonne. Nous nous arrêtons pour déjeuner
 Après la route, un petit tour de vélo, sur les chemins humides aux couleurs automnales. Jambes lourdes qui ne se détendent que quand je rentre à la maison.
 
 ![Lot-et-Garonne](_i/IMG_3698.webp)
+
 ![Lot-et-Garonne](_i/IMG_3704.webp)
+
 ![Lot-et-Garonne](_i/IMG_3710.webp)
+
 ![Lot-et-Garonne](_i/IMG_3711.webp)
 
 ### Mardi 2, Maillardou
@@ -30,9 +31,13 @@ Je vois mon livre, une couverture sans titre, de l’herbe verte, le livre vert.
 ### Vendredi 5, Maillardou
 
 ![Fumel](_i/IMG_3744.webp)
+
 ![Le Lot](_i/IMG_3746.webp)
+
 ![Le Lot](_i/IMG_3750.webp)
+
 ![Lot-et-Garonne](_i/IMG_3758.webp)
+
 ![Lot-et-Garonne](_i/IMG_3760.webp)
 
 ### Samedi 6, Balaruc
@@ -40,6 +45,7 @@ Je vois mon livre, une couverture sans titre, de l’herbe verte, le livre vert.
 Rilke compare les tableaux du trecento et du quattrocento, sur les premiers les visages se détachent sur le fond doré alors que sur les seconds les paysages les réunissent à la totalité. Il creuse cette idée, faisant de nous des habitants d’îles isolées. Dans mon roman, mon personnage quitte la ville pour la campagne où il sera réuni au monde et à ses semblables.
 
 ![L’étang](_i/ABD6497C-7DF5-454D-BFA8-9425FC6F53C7.webp)
+
 ![L’étang](_i/IMG_3771.webp)
 
 ### Dimanche 7, Balaruc
@@ -51,7 +57,9 @@ Nous partons faire du vélo en bord de mer, mistral tempétueux dans le dos. Nou
 Trop pris par l’écriture, mais je pense à de nouvelles œuvres à vendre en NFT, des accumulations, envie de compiler mes photos publiées sur le blog année après année, dans l’idée qu’une image ne vaut que dans la continuité des autres.
 
 ![Canal du Rhône à Sète](_i/IMG_3773.webp)
+
 ![Maguelone](_i/IMG_3777.webp)
+
 ![L’étang](_i/IMG_3785.webp)
 
 ### Mardi 9, Balaruc
@@ -63,6 +71,7 @@ Dans mes carnets, je dis, mais jamais trop. Je reste sur le fil de l’art. Voil
 ### Jeudi 11, Balaruc
 
 ![L’étang](_i/IMG_3791.webp)
+
 ![L’étang](_i/IMG_3797.webp)
 
 ### Vendredi 12, Balaruc
@@ -96,9 +105,13 @@ Le temps passé sur un texte ne présume en rien de sa qualité, puisque le temp
 ### Jeudi 18, Balaruc
 
 ![Cournon](_i/IMG_3948.webp)
+
 ![Cournon](_i/IMG_3960.webp)
+
 ![Vandémian](_i/IMG_3972.webp)
+
 ![Vandémian](_i/IMG_3987.webp)
+
 ![Villeveyrac](_i/IMG_3990.webp)
 
 ### Samedi 20, Balaruc
@@ -130,7 +143,9 @@ Par chez moi dans le Midi, les vignerons mettent le feu aux bordures pour les d�
 ### Jeudi 25, Balaruc
 
 ![Les Salins](_i/IMG_4151.webp)
+
 ![Lido](_i/IMG_4159.webp)
+
 ![Lido](_i/IMG_4160.webp)
 
 ### Samedi 27, Balaruc

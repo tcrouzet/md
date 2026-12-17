@@ -1,8 +1,6 @@
 # Août 2021
 
-![22 août](_i/IMG_1545.webp)
-
-### Dimanche 1er, Balaruc
+### Dimanche 1<sup>er</sup>, Balaruc
 
 Je m’ennuie en société. Je n’écris que pour tromper cet ennui, que pour rechercher des relations satisfaisantes, souvent avec des personnes mortes depuis longtemps.
 
@@ -49,6 +47,7 @@ Paris m’a toujours inspiré des pensées troubles. Je dois être sensible à u
 Où que je me trouve, j’aimerais ouvrir mon ordi et replonger dans la même narration. Aspirer la matière environnante pour l’injecter dans une cathédrale. Au contraire, je recommence à zéro. Je piétine toujours les mêmes pensées, non sans déplaisir, mais en sachant que je n’avance nulle part, sinon vers la mort.
 
 ![Bastille](_i/IMG_1293.webp)
+
 ![Quai des Célestins](_i/IMG_1299.webp)
 
 ### Mardi 3, Paris
@@ -56,11 +55,13 @@ Où que je me trouve, j’aimerais ouvrir mon ordi et replonger dans la même na
 Tous les antivax ou presque se méfient des gouvernements, mais presque tous passent leur vie à se publiciser sur Facebook, une dictature planétaire qui n’a pour ambition que de faire d’eux des consommateurs.
 
 ![Jardin des Plantes](_i/IMG_1316.webp)
+
 ![Seine](_i/IMG_1320.webp)
 
 ### Mercredi 4, Paris
 
 ![La Photographe](_i/IMG_1336.webp)
+
 ![Quai](_i/IMG_1339.webp)
 
 ### Jeudi 5, TGV Sète
@@ -202,6 +203,8 @@ Si j’écrivais un tel roman, je me demanderais ce qui bloque l’évolution te
 À la radio, un mec : « On a vécu un truc de dingue. On a compris que cette planète il fallait la protéger. Cette expérience nous a changés à tout jamais. » Il raconte un voyage dans l’extrême nord de la Sibérie, qui a dû coûter une blinde en empreinte carbone. On dirait Elon Musk qui découvre la magnificence de la Terre en volant en apesanteur. Les crétins malins. Dès votre arrière-cour la Terre est sublime pour peu que vous ouvriez les yeux.
 
 ![Brume](_i/IMG_1542.webp)
+
+![22 août](_i/IMG_1545.webp)
 
 ### Mercredi 25, Balaruc
 

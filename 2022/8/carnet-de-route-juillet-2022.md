@@ -1,8 +1,6 @@
 # Juillet 2022
 
-![Les salins](_i/IMG_8501.webp)
-
-### Vendredi 1er, Balaruc
+### Vendredi 1<sup>er</sup>, Balaruc
 
 Juin a passé si vite, sa chaleur, sa lumière, c’est toujours une souffrance pour moi de voir l’été filer. Alors je relis mon journal avant de le publier, et j’éprouve du plaisir, voilà pourquoi je l’écris, parce que je m’y retrouve dans mes hauts et bas, et que grâce à lui le temps prend une consistance que peut-être il n’aurait pas.
 
@@ -88,6 +86,8 @@ Je suis juste administrativement épuisé. Je ne sais pas si ce genre de maladie
 
 ![Les salins](_i/IMG_8500.webp)
 
+![Les salins](_i/IMG_8501.webp)
+
 ### Dimanche 24, Balaruc
 
 J’en suis arrivé à la phase de détestation de mon roman, à ce moment où il est préférable que je ne touche plus à rien plutôt que de tout détruire. Je sais qu’il me faut couper, réviser encore, sans doute ajouter des scènes et revoir des personnages, mais je n’en ai plus la force pour le moment, surtout sans un éclairage extérieur, alors j’envoie le texte à Pierre, en lui disant que je ne lui en voudrais pas s’il refusait ce texte.
@@ -123,8 +123,11 @@ Blanchot toujours : « Comme il ne sait plus qu’écrire, il écrit du moins 
 Nouveaux tests de l’IA Midjourney. Après des images de réchauffement climatique, je pose quelques mots clés sur le *Bikepacking*, jusqu’à épuiser mon quota gratuit.
 
 ![MidJourney](_i/MidJourney1.webp)
+
 ![MidJourney](_i/MidJourney2.webp)
+
 ![MidJourney](_i/coverBike1.webp)
+
 ![MidJourney](_i/coverBike3.webp)
 
 ---
@@ -132,7 +135,9 @@ Nouveaux tests de l’IA Midjourney. Après des images de réchauffement climati
 Appel de Pierre alors que je pédale avec des copains, de vrais copains cette fois, et qu’au loin les garrigues brûlent. Il aime *Quelques atomes de vérité*, sauf le titre. Il lui reste à définir quand le roman sortira. Heureux de retravailler avec La manufacture de livres, une belle famille éditoriale.
 
 ![Nuage de fumée](_i/IMG_8521.webp)
+
 ![Nuage de fumée](_i/IMG_8533.webp)
+
 ![Nuage de fumée](_i/IMG_8548.webp)
 
 ### Mercredi 27, Balaruc
@@ -164,6 +169,7 @@ J’en ai assez d’entendre des bêtises. Oui, Amazon est un monstre capitalist
 Je ne crois pas au boycott comme force réformatrice. Ce n’est qu’une façon de s’acheter une bonne conscience et de s’illusionner d’agir, alors que l’action doit se jouer en profondeur, dans le temps long de l’évolution des mentalités. Alors j’écris des textes, je les diffuse, je défends des idées et je les fais circuler par tous les moyens à ma disposition, via Amazon et dès que possible grâce aux libraires indépendants. J’agis sans doute bien plus efficacement contre Amazon en utilisant Amazon que si je fermais les yeux sur son existence.
 
 ![Listel](_i/IMG_8570.webp)
+
 ![Sète](_i/IMG_8575.webp)
 
 ### Vendredi 29, Balaruc

@@ -1,8 +1,6 @@
 # Septembre 2022
 
-![19 septembre](_i/IMG_9313.webp)
-
-### Jeudi 1, Paris
+### Jeudi 1<sup>er</sup>, Paris
 
 Matinée à optimiser la CSS de mon blog, à la rendre plus adaptable, plus indépendante des appareils, tout en minimisant le code, tout cela parce qu’hier j’ai découvert [une astuce qui simplifie la vie](https://www.smashingmagazine.com/2020/07/css-techniques-legibility/). Petit atelier de mécanique avant de marcher jusqu’au Quartier latin, de m’asseoir en terrasse de L’Écritoire, place de La Sorbonne où je reviens de temps autres en pèlerinage.
 
@@ -51,6 +49,7 @@ Nous sommes incapables de tous apprécier les mêmes chefs-d’œuvre. L’ensei
 Le champ des expérimentables est si vaste qu’il est même impossible de le traverser en ligne droite. Pourtant l’enseignement du français voudrait nous le faire arpenter mètre carré par mètre carré. Au lieu d’enseigner la curiosité, la recherche des perles qui nous parlent, et de s’interroger sur pourquoi elles nous parlent, on impose aux élèves d’aimer ce qu’ils n’aimeront jamais, et on les dégoûte de l’amour en général. Je suis une victime de ce processus. Je suis sorti de l’enseignement littéraire détruit, avec la certitude que ce monde n’était pas pour moi, et depuis je bataille sur ses marges.
 
 ![De ma fenêtre](_i/IMG_9138.webp)
+
 ![De l’île aux Cygnes](_i/IMG_9153.webp)
 
 ### Lundi 5, Paris
@@ -149,6 +148,8 @@ Je m’en vais cueillir de l’herbe pour la transplanter dans le jardin, de l�
 
 J’ai écrit deux des nouvelles de mon roman à facettes à la première personne. Comme je les trouvais en dissonance par rapport aux autres, je les réécris à la troisième personne, ce qui impose quelques contorsions, mais ce travail ne me pose guère de difficultés, à part la nécessité de quelques coupes et ajouts, notamment donner des prénoms aux « je ». J’en viens à postuler un théorème : un texte à la première personne qui se convertit sans mal à la troisième n’a aucune raison de rester à la première. C’est la preuve que dès le départ le « je » ne s’imposait pas.
 
+![19 septembre](_i/IMG_9313.webp)
+
 ### Mercredi 21, Balaruc
 
 Désespéré de voir la grossière stratégie russe en Ukraine. Improviser un référendum dans les territoires conquis pour que les occupés votent, pistolet sur la tempe, leur rattachement à la Russie. Détournement de la démocratie. Puis une fois ces territoires devenus russes, toute tentative de reconquête par les Ukrainiens sera une atteinte à l’intégrité du territoire russe, et donc légitimera le recours à des armes de destruction massive. Personne n’est dupe de cette rhétorique, sauf peut-être une bonne partie de la population russe. L’impression que nous marchons droit vers un conflit nucléaire, comme si l’humanité avait besoin de ça en plus du réchauffement climatique.
@@ -158,6 +159,7 @@ Désespéré de voir la grossière stratégie russe en Ukraine. Improviser un r�
 Nous sommes entrés dans la lumière éblouissante de septembre. Je la cueille avec un ravissement intact, et cette année plus que d’autres, car je vais devoir passer dix jours à Paris. Qui n’a pas vécu septembre dans le Midi ne connaît pas le Midi et sa flamboyance, dont les échos se prolongeront tout l’automne et rejailliront même sur l’hiver. Cette lumière bleue est incroyable, indescriptible, à nulle autre pareille. Je roule à travers elle et m’en gorge jusqu’à l’éblouissement.
 
 ![Maguelone](_i/IMG_9356.webp)
+
 ![Frontignan](_i/IMG_9357.webp)
 
 ### Jeudi 22, Balaruc
@@ -257,8 +259,11 @@ Reste que j’aime cette ambiance de café. Sensation d’entrer dans le cerveau
 La maison d’en face, de l’autre côté de la rue piétonne. Une famille de trois. La femme travaille au second, elle parle fort, souvent en italien. L’homme au premier, comme elle tout contre la fenêtre. Au rez-de-chaussée, la cuisine, la salle à manger, au sous-sol, le salon TV qui s’illumine le soir. Le matin, je vois le fils partir à l’école. Ses parents ne lèvent pas le cul de leur chaise. Il faut gagner de l’argent pour rembourser le prêt de cette maison à plus d’un million d’euros.
 
 ![Ciel parisien](_i/IMG_9390.webp)
+
 ![Jussieu](_i/IMG_9402.webp)
+
 ![Jardin des Plantes](_i/IMG_9413.webp)
+
 ![Gare de Lyon](_i/IMG_9420.webp)
 
 ### Jeudi 29, Paris
@@ -266,7 +271,9 @@ La maison d’en face, de l’autre côté de la rue piétonne. Une famille de t
 Hier soir, mon beau-père, comme ça, soudainement, mort. Huit ans après mon père, jour pour jour. Mais une vie moins extrême, sans extravagances, une vie de rigueur au service de la santé publique, avec quelques plaisirs mesurés. Et adieu, débrouillez-vous sans moi, sans mes grincements, sans mes « Santé bordel », sans mon obstination réactionnaire. Et une scène s’impose à moi, notre dernière rencontre, fin août, quand il a voulu donner un chèque à Tim pour le récompenser pour son bac et que j’ai dit que c’était un peu compliqué pour nous les chèques avec nos banques en ligne, et puis que les chèques étaient désuets. Il est parti dans une rage folle, et moi à lui répondre, et à me faire engueuler par ses filles, et à me persuader qu’il lui restait des années à vivre puisqu’une belle énergie l’animait encore, même s’il s’était beaucoup affaibli depuis son Covid. Et le couperet tombe, sans prévenir, sans lui laisser le temps de dire adieu et de prendre conscience de sa propre mort. Démerdez-vous sans moi. Mourir comme ça, c’est d’une élégance indécente. Une mort radicale qui convenait à son tempérament tranché. Quand il nous vaccinait, il plantait la seringue sans hésiter, sans diversion. Nous devions être forts. Il arrachait les sparadraps d’un coup. Il est mort de la même façon, comme il a vécu. À l’hôpital de Nancy où il a effectué sa carrière de pneumologue et de réanimateur, il a vu trop de gens agoniser sous ses respirateurs pour les imiter. Pas de ça pour lui. Il a reçu la mort qu’il souhaitait.
 
 ![Jardin Villemin](_i/IMG_9428.webp)
+
 ![Jardin Villemin](_i/IMG_9431.webp)
+
 ![Square des Recollets](_i/IMG_9434.webp)
 
 #carnets #y2022 #2022-10-1-18h36

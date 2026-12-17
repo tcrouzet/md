@@ -1,7 +1,5 @@
 # Avril 2022
 
-![Maguelone](_i/IMG_7116.webp)
-
 ### Mardi 5, Balaruc
 
 [Retour de cinq jours de bikepacking dans des conditions mémorables.](../4/bikepacking-tempetueux-dans-lherault.md) Nous avons connu la tempête de tramontane, la neige, le froid, puis la douceur lumineuse. Inoubliable.
@@ -226,7 +224,7 @@ Peut-être que le journal est vrai parce qu’il n’implique jamais de tirer à
 
 À partir du chapitre neuf, tout par de travers dans mon roman. Grosse séance de marteau piqueur et de tractopelle. Encore beaucoup de travail. J’ignore quand j’aurais un premier jet satisfaisant. C’est comme si j’avais bien avancé dans la résolution de l’équation, puis que soudain je ne voyais plus comment poursuivre.
 
-![Maguelone](_i/IMG_7112.webp)
+![Maguelone](_i/IMG_7116.webp)
 
 ![Maguelone](_i/IMG_7120.webp)
 

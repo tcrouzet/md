@@ -1,8 +1,6 @@
 # Mars 2022
 
-![Grau d'Agde](_i/IMG_6367.webp)
-
-### Mardi 1er, Balaruc
+### Mardi 1<sup>er</sup>, Balaruc
 
 Dans *L’Anomalie*, Hervé Le Tellier s’interroge ? « Trois personnages, sept, vingt ? Combien de récits simultanés un lecteur consentirait-il à suivre ? » Avec *One Minute*, j’ai voulu répondre trois cent quatre-vingts. Je vois quelques similitudes entre les deux romans, mais je n’ai pas eu le Goncourt ni des centaines de milliers de lecteurs. La version papier arrive bientôt, sept ans après la publication en feuilleton en 2015, et je n’attends rien d’elle, je sais par avance qu’il ne se passera rien. Je suis victime d’un fatalisme éditorial. J’ai trop attendu de la publication de mes livres et j’en ai trop vu sortir sans qu’il ne se passe rien. Un non-événement, même dans les cercles les plus discrets et infimes dans les replis d’internet.
 
@@ -19,6 +17,7 @@ Je consacre tant d’heures à lire sur la guerre en Ukraine que je me dis que j
 [J’écris en mémoire de Perec](../3/tentative-depuisement-dun-lieu-setois.md). Je lui dois beaucoup, peut-être trop.
 
 ![Sète](_i/IMG_6203.webp)
+
 ![Sète](_i/IMG_6209.webp)
 
 ### Vendredi 4, Balaruc
@@ -32,6 +31,7 @@ Depuis quelques jours, j’ai attaqué le classique *The Power of Myth* de Josep
 Je veux écrire un roman sur cette perte, sur le fait que les histoires n’ont pas été transmises de mon père à moi, encore moins de moi à mes enfants, parce que je n’en connais que des bribes inutiles. « We tell stories to try to come to terms with the world, to harmonize our lives with reality. » Nous autres écrivains avons pour mission de réinventer des histoires.
 
 ![Soir](_i/IMG_6236.webp)
+
 ![Soir](_i/IMG_6239.webp)
 
 ### Samedi 5, Balaruc
@@ -75,6 +75,7 @@ J’écris d’après mon père, contre lui et avec lui, et le sujet se généra
 Sur un coup de tête, malgré la grisaille, Gilbert et moi partons explorer l’ouest du département. Verdure éclaboussante sous une humidité galopante, plaques de calcaire transformées en patinoires, chemins noyés, mais du bonheur dans la solitude naturelle.
 
 ![À vélo](_i/IMG_6299-1.webp)
+
 ![À vélo](_i/IMG_6324-1.webp)
 
 ### Vendredi 18, Balaruc
@@ -98,9 +99,14 @@ Depuis une dizaine de jours, nous n’avons pas vu le soleil. Nous le sentons au
 Un souvenir me revient, quand nous jouions au *martelet*. Nous tapions à toutes les portes d’une rue et nous enfuyons en riant. Parfois nous entrions dans des immeubles, c’était plus effrayant, comme si nous affrontions des montres. Depuis quand les enfants ont-ils perdu cette habitude ? Peut-être depuis que les gens sont si tendus qu’ils sont capables de leur tirer dessus.
 
 ![Agde](_i/IMG_6333.webp)
+
 ![Agde](_i/IMG_6335.webp)
+
 ![Grau d’Agde](_i/IMG_6343.webp)
+
 ![Grau d’Agde](_i/IMG_6356.webp)
+
+![Grau d'Agde](_i/IMG_6367.webp)
 
 ### Dimanche 20, Balaruc
 

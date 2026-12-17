@@ -1,7 +1,5 @@
 # Juin 2021
 
-![Castelneau de Guers](_i/IMG_9932.webp)
-
 ### Mercredi 2, Balaruc
 
 Un temps pas de saison, gris, humide… Une journée de tournage à la maison, où il faut quitter les lieux. Une journée où je récupère de nouvelles lunettes qui me donnent la nausée. Je boucle le premier jet du tome 1 de l’édition définitive de *One Minute*, sortie début novembre. Il y a des jours de flottement dans l’incertitude, tant émotionnelle que climatique.
@@ -27,6 +25,8 @@ Chateaubriand écrit « Si, continuant mon voyage, j’eusse allumé ma pipe av
 ### Dimanche 6, Balaruc
 
 ![Le chemin parfait](_i/IMG_9930-1.webp)
+
+![Castelneau de Guers](_i/IMG_9932.webp)
 
 ### Mardi 8, Balaruc
 
@@ -79,6 +79,7 @@ Je dépose Tim au lycée. Bac de français pour lui. J’ai peu de souvenirs du 
 ### Vendredi 18, Balaruc
 
 ![Tour de l’étang avec Isa](_i/IMG_9950.webp)
+
 ![Flamands](_i/IMG_9957.webp)
 
 ### Samedi 19, Balaruc

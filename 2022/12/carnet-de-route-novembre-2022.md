@@ -1,8 +1,6 @@
 # Novembre 2022
 
-![13 novembre](_i/IMG_9907.webp)
-
-### Mardi 1er, Nantes
+### Mardi 1<sup>er</sup>, Nantes
 
 Tenir un journal serait si bénéfique pour la santé mentale qu’il faudrait se forcer. Titre d’un article éloquent : [yoga journal](https://www.yogajournal.com/lifestyle/audio-journaling/). J’adore ce penchant anglo-saxon pour les méthodes qui rendraient la vie meilleure. Mais ma pratique du journal n’entre pas dans la bonne catégorie, puisque, le plus souvent, je ne l’écris pas le soir pour y raconter les malheurs de ma journée, mais plutôt le matin quand je m’éveille et que des idées me traversent.
 
@@ -23,7 +21,9 @@ Brise rafraîchissante. Air atlantique, une texture atmosphérique sans rapport 
 Les centres-ville ont quelque chose de trop propre désormais, une attention hygiéniste, pour se donner bonne conscience. Rien de travers, pas le moindre laisser-aller, une exemplarité maladive, surtout quand les chiens chient dans l’herbe et que les propriétaires ramassent leurs merdes. Mais que tout cela manque de terre, de verdure, de débauche végétale et d’un peu de hasard.
 
 ![Nantes](_i/IMG_9744.webp)
+
 ![Nantes](_i/IMG_9754-1.webp)
+
 ![Nantes](_i/IMG_9769.webp)
 
 ### Mercredi 2, Balaruc
@@ -45,8 +45,11 @@ J’ai été confronté à de grands écrans, à une scène où trois ou quatre 
 ### Dimanche 6, Balaruc
 
 ![Bellevue](_i/IMG_9801-2.webp)
+
 ![Bellevue](_i/IMG_9805.webp)
+
 ![L’étang](_i/IMG_9807.webp)
+
 ![Le port](_i/IMG_9812.webp)
 
 ### Lundi 7, Paris
@@ -76,7 +79,9 @@ Déjeuner avec des copains, puis marche le long de la Seine et arrêt devant cet
 Vers la gare de Lyon, les nuages courent au-dessus du pont d’Austerlitz pour se compresser en une masse noire au-dessus de bastille, et le soleil, toujours présent sur la rive opposée, s’y glisse par un interstice invisible. Il pourrait pleuvoir d’un instant à l’autre et alors des arcs-en-ciel couronneraient Paris.
 
 ![Paris](_i/IMG_9841.webp)
+
 ![Paris](_i/IMG_9846.webp)
+
 ![Paris](_i/IMG_9858.webp)
 
 ### Mercredi 9, Paris
@@ -156,7 +161,9 @@ J’ai presque toujours tenu un carnet dans l’idée d’une publication. Cette
 Blanchot : « la littérature va vers elle-même, vers son essence qui est la disparition. » Voilà pourquoi j’ai du mal avec lui : il est essentialiste alors que je suis matérialiste. La littérature n’a pas plus d’essence qu’autre chose, elle est tout au contraire la diversité, elle va dans des directions contradictoires, on ne sait même pas si elle existe. La littérature ne peut avoir une essence que si elle est une construction humaine, un truc sans réalité propre. Et puis dire qu’elle va vers sa disparition, c’est d’une platitude consternante dans un univers où rien ne subsiste inchangé, sans doute pas même les lois qui régissent le changement.
 
 ![Soir](_i/IMG_9905.webp)
+
 ![Soir](_i/IMG_9911.webp)
+
 ![Soir](_i/IMG_9914.webp)
 
 ### Lundi 14, Balaruc
@@ -188,7 +195,9 @@ Blanchot : « Seule importe l’œuvre, mais finalement l’œuvre n’est là
 L’œuvre comme échafaudage à l’œuvre suivante, l’œuvre qui n’est toujours que le barreau d’une échelle qui s’enroule sur elle-même. L’artiste est un hamster dans sa roue. Il cherche quelque chose qui lui échappe toujours et abandonne des détritus derrière lui. L’œuvre ne compte que dans l’énergie qu’elle a libérée et la jouissance qu’elle a provoquée à ce moment. L’œuvre témoigne d’un phénomène, d’un happening. Avec son urinoir, Duchant n’a fait que mettre en évidence cette vérité.
 
 ![Capestang](_i/IMG_9944.webp)
+
 ![Bize](_i/IMG_9948.webp)
+
 ![Olonzac](_i/IMG_9971.webp)
 
 ### Vendredi 18, Balaruc
@@ -214,9 +223,13 @@ Trois jours à écrire des articles où j’utilise le microcosme du vélo d’a
 ### Jeudi 24, Balaruc
 
 ![Monts-d’Orb](_i/IMG_0105.webp)
+
 ![Monts-d’Orb](_i/IMG_0109.webp)
+
 ![Monts-d’Orb](_i/IMG_0117.webp)
+
 ![Lodévois](_i/IMG_0139.webp)
+
 ![Fôret d’Estandorgues](_i/IMG_0154.webp)
 
 ### Vendredi 25, Balaruc
@@ -226,6 +239,7 @@ Je relis le roman initiatique écrit l’automne dernier et m’apprête à l’
 ### Samedi 26, Balaruc
 
 ![Soir](_i/IMG_0177.webp)
+
 ![Lune](_i/IMG_0192.webp)
 
 ### Lundi 28, Balaruc
@@ -233,7 +247,9 @@ Je relis le roman initiatique écrit l’automne dernier et m’apprête à l’
 Un professeur de philosophie n’est pas nécessairement philosophe puisque, d’après Deleuze et Guattari, le philosophe est d’abord créateur de concepts. Un professeur qui n’aurait pas créé de concepts enseignerait une matière qu’il ne ferait que contempler de loin sans entrer dans sa matière. Voilà qui rendrait l’enseignement de cette discipline plus que difficile et expliquerait les déboires de la plupart des élèves, et de moi en particulier quand j’étais lycéen. Mais cette définition m’apparaît à son tour comme un concept fautif, comme d’ailleurs toutes définitions.
 
 ![Sète](_i/IMG_0211.webp)
+
 ![Soir](_i/IMG_0206.webp)
+
 ![Soir](_i/IMG_0217.webp)
 
 ### Mardi 29, Balaruc
@@ -245,10 +261,15 @@ Anna Lowenhaupt Tsing, *Le champignon de la fin du monde* : « Que faire quand
 Lowenhaupt Tsing parle de la crise systémique et milite pour la coopération à toutes les échelles, comme je l’ai fait dans *Le Peuple des connecteurs* et je n’apprends rien dans son bouquin, et je bondis quand elle raconte avoir parcouru le monde pour en récolter la matière. Un livre sur l’écologie issue de pratiques non écologiques. J’adore.
 
 ![Ganges](_i/IMG_0252.webp)
+
 ![Ganges](_i/IMG_0258.webp)
+
 ![Brissac](_i/IMG_0325.webp)
+
 ![Brissac](_i/IMG_0340.webp)
+
 ![Brissac](_i/IMG_0342.webp)
+
 ![Brissac](_i/IMG_0356.webp)
 
 #carnets #y2022 #2022-12-2-11h12

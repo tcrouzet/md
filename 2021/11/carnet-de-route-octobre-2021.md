@@ -1,8 +1,6 @@
 # Octobre 2021
 
-![12 octobre 2021](_i/IMG_2986.webp)
-
-### Vendredi 1er, Balaruc
+### Vendredi 1<sup>er</sup>, Balaruc
 
 Je travaille, me déroute de ma tâche en cours, bientôt avec la sensation de transporter quelque chose de lourd, et je repense que j’ai interrompu un copier-coller. La mémoire de mon ordinateur devient un peu la mienne.
 
@@ -49,6 +47,8 @@ Sortie vélo, préoccupée par un grincement. Je bois un coup, lâche la gourde,
 ![Cette lumière…](_i/IMG_2978.webp)
 
 ![Cette lumière…](_i/IMG_2983.webp)
+
+![12 octobre 2021](_i/IMG_2986.webp)
 
 ### Mercredi 13, Balaruc
 

@@ -1,12 +1,13 @@
 # Mars 2021
 
-![31 mars, Roquerols](_i/IMG_8516.webp)
-
-### Lundi 1er, Balaruc
+### Lundi 1<sup>er</sup>, Balaruc
 
 [Lecture matinale d’un article stimulant.](https://bigthink.com/surprising-science/physicist-creates-ai-algorithm-prove-reality-simulation) Un physicien a développé un algorithme à base de réseaux neureaux qui, à partir des seules données observationnelles, prédit l’avenir du système solaire, sans connaître les lois de Newton, encore moins celles d’Einstein. Il y a passage des données aux données. Pas besoin de construire une théorie comme nous le faisons depuis le XVIIe siècle. C’est en soi une révolution, un changement de paradigme radical, une possibilité neuve de prévoir l’avenir des systèmes sans recourir à la modélisation, mais seulement à du code. Bien sûr, je pense aux théories de Wolfram. La computation est désormais notre meilleur outil de compréhension du monde. Son règne survient après celui des équations différentielles. J’arrête là, je pars faire du vélo sur le Larzac.
+
 ![Larzac](_i/IMG_8097.webp)
+
 ![Larzac](_i/IMG_8101.webp)
+
 ![Navacelles](_i/IMG_8159.webp)
 
 ### Mardi 2, Balaruc
@@ -58,7 +59,9 @@ D’un bout de phrase, « le grand vent de novembre qui chassait les feuilles p
 J’aime ma lecture du matin, avant de réveiller les enfants, de les conduire à l’école, de me mettre au travail. Je m’applique à cette gymnastique quand je m’éveille trop tôt, plutôt que de plonger tête baissée dans mes bricolages, les mettant en suspend, pour qu’ils s’impatientent et jaillissent plus vite quand je les mets en branle.
 
 ![Depuis Agde](_i/IMG_8202.webp)
+
 ![Marseillan](_i/IMG_8208.webp)
+
 ![Estampe](_i/IMG_8214.webp)
 
 ### Jeudi 11, Balaruc
@@ -100,8 +103,11 @@ Gracq évoque avec nostalgie les courses à vélo sur piste de demi-fonds très 
 Quand je n’ai pas décrit un paysage depuis quelques jours, ou un périple à travers des chemins, quand je n’ai pas versé vers un peu de poésie, je me sens comme le peintre qui ne peindrait plus. Alors, je lève les yeux, ne vois rien à dire, malgré l’eau exceptionnellement basse ce matin, des rochers verdâtres pointant hors de la vase, épines dorsales de quelques sauriens engloutis et vermoulus. Je me dis que cet après-midi j’irais en déterrer quelques-uns pour renforcer le rempart qui sépare le jardin de l’étang, répétant des gestes anciens, ceux qui ont façonné nos garrigues d’alignements titanesques et dont nous découvrons les vestiges sous les chênes verts.
 
 ![L’entrée secrète](_i/IMG_8234.webp)
+
 ![Maison](_i/IMG_8238.webp)
+
 ![Maison](_i/IMG_8244.webp)
+
 ![Maison](_i/IMG_8250.webp)
 
 ### Lundi 15, Balaruc
@@ -125,6 +131,7 @@ Les eaux déjà basses avant le mistral se sont retirées, relevant devant la ma
 Je me suis assis sur le banc de fer adossé au garage, endroit choisi par mon père pour boire une bière sans alcool les matins d’été. Le vent me passait sous le nez, n’abandonnant derrière lui qu’un chaud soleil. J’ai passé un long moment à nettoyer un pneu du liquide anticrevaison qui obstruait son intérieur, décollant une à une des peaux de latex avec une patience paysanne. Le temps s’était arrêté, j’aurais pu tout aussi bien écosser des pois cassés.
 
 ![Sète](_i/IMG_8264.webp)
+
 ![Sète](_i/IMG_8286.webp)
 
 ### Jeudi 18, Balaruc
@@ -194,5 +201,7 @@ Depuis que j’ai bouclé le premier jet de mon autobiographie, je dors misérab
 Nouveau confinement national décidé ce soir, brutalement, de but en blanc, alors qu’il aurait suffi de fixer un seuil d’occupation des lits en réanimation pour déclencher cette mesure, ce qui nous aurait permis de l’anticiper et de mieux organiser nos vies. Notre gouvernement paternaliste ne prend pas cette peine, il nous impose sa volonté avec autorité, nous démontrant son incapacité à prévoir même le prévisible. Jusqu’au bout il a cru à une espèce de miracle français, comme si le virus aurait pu nous épargner pour les beaux yeux de notre Président. Nous sommes toujours gouvernés par des idéalistes et l’idéaliste a toujours un côté dangereusement mystique. Au nom de l’idéal de Nation, il envoie les gamins se faire tuer à la guerre.
 
 ![Sète](_i/IMG_8511.webp)
+
+![31 mars, Roquerols](_i/IMG_8516.webp)
 
 #carnets #y2021 #2021-4-13-16h30

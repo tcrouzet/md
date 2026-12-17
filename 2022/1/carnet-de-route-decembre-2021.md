@@ -1,7 +1,5 @@
 # Décembre 2021
 
-![29 décembre 2021](_i/IMG_4978.webp)
-
 ### Vendredi 3, Balaruc
 
 Cauchemar cette nuit. J’étais un cadre dans une organisation qui virait au fascisme et je me suis retrouvé exclu du groupe des collabos. Je me suis réveillé à ce moment. Je n’avais pas suivi le mouvement, mais je n’avais pas encore rejoint la résistance.

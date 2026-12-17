@@ -1,8 +1,6 @@
 # Octobre 2022
 
-![14 octobre](_i/IMG_9614.webp)
-
-### Samedi 1, Paris
+### Samedi 1<sup>er</sup>, Paris
 
 Je marche le long des quais, par une belle douceur. Cette voie désormais piétonne a transformé la colonne vertébrale de la ville, et son âme, mais elle est encore trop bétonnée, trop asphaltée, trop dure, elle pourrait être végétalisée, renaturalisée, rendue à la débauche verte. Et plus je marche, plus je me dis que la ville m’est nocive, qu’elle me veut du mal. J’y suis confronté aux autres et à leurs volontés. Ils m’écrasent de leur présence. J’ai envie de les fuir. Et je marche jusqu’aux Arènes de Lutèce. Des jeunes jouent au foot. Je m’installe au soleil sur un banc, ce pourrait être supportable, mais non, trop de pierres.
 
@@ -121,12 +119,17 @@ J’écoute [François parler des manuscrits](https://www.youtube.com/watch?v=EN
 J’ai parlé de tout cela dans *Le Peuple des connecteurs*, puis j’ai sauté dans l’autre monde pour constater avec stupeur que les transitionneurs étaient peu nombreux. Maintenant, nous n’avons pas le choix, et malgré tout ça freine. Même dans le vélo, même là les gens restent crispés sur des modalités dépassées. Le vélo peut devenir bien plus que du vélo. On me reproche de tout compliquer, mais ce n’est pas moi qui ai fait passer le monde du modèle cartésien au modèle holistique. Nous sommes entrés dans l’ère de la complexité. Latour en parle merveilleusement bien.
 
 ![Sète](_i/IMG_9577.webp)
+
 ![Soir](_i/IMG_9601.webp)
 
 ### Vendredi 14, Balaruc
 
 ![Matin](_i/IMG_9603.webp)
+
 ![Vic-la-Gardiole](_i/IMG_9609.webp)
+
+![14 octobre](_i/IMG_9614.webp)
+
 ![Soir](_i/IMG_9619.webp)
 
 ### Mardi 18, Balaruc
@@ -162,6 +165,7 @@ Reste que quand on tient un journal sur plusieurs décennies, quatre déjà pour
 Bleuffé par [un service de colorisation automatique d’anciennes photos](https://palette.fm/). Je revois mon père au bord de l’étang quand j’avais huit ans, comme dans mon souvenir. Et moi même je reprends des couleurs.
 
 ![Colorisation](_i/dadc.webp)
+
 ![8 ans en couleurs](_i/moi.webp)
 
 ### Lundi 24, Balaruc
@@ -255,7 +259,9 @@ Je remonte à contresens le flot des joggers du jardin du Luxembourg, à me dire
 Ce n’est qu’une fois attaché à un sol qu’on peut commencer à l’aimer. On ne devient écologiste qu’une fois connecté à la terre. Alors on peut envisager d’embrasser le monde, parce que ce qui est compris chez soi peut être généralisé. L’écologie hors sol, théorique, est une chimère politique. Latour reste un écologiste de la ville, jamais il ne laisse entrevoir une familiarité avec la terre.
 
 ![Luxembourg](_i/IMG_9726.webp)
+
 ![Luxembourg](_i/IMG_9730.webp)
+
 ![Luxembourg](_i/IMG_9732.webp)
 
 ### Lundi 31, Nantes

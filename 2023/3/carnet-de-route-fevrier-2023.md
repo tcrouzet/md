@@ -1,7 +1,5 @@
 # Février 2023
 
-![Pyramide, Mèze](_i/IMG_1025.webp)
-
 ### Jeudi 2, Balaruc
 
 Une application GPS pourrait indiquer la nature du terrain géologique sur lequel nous nous trouvons. Elle nous replacerait dans l’histoire de la Terre et nous fournirait des informations sur les roches, aussi bien que sur la végétation propre à ce type de terrain sous la latitude donnée.
@@ -55,6 +53,8 @@ Je m’éveille avec un film dans la tête, un film d’animation. Une route ave
 [Philippe cite Bold Dylan](https://castelneau.substack.com/p/rien-que-du-bruit-60?utm_source=substack&utm_medium=email) : « La créativité est un drôle de truc. Quand on invente quelque chose, c’est là qu’on est le plus vulnérable. Pour être créatif, il faut être insociable et coincé. Pas nécessairement violent et laid, juste inamical et distrait. Autosuffisant et concentré. » C’est un peu moi. Je n’ai pas à me forcer.
 
 ![Pyramide, Mèze](_i/IMG_1027.webp)
+
+![Pyramide, Mèze](_i/IMG_1025.webp)
 
 ### Dimanche 12, Balaruc
 

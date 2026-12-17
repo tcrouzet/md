@@ -1,8 +1,6 @@
 # Septembre 2021
 
-![Pic Saint-Loup](_i/IMG_2396.webp)
-
-### Mercredi 1er, Balaruc
+### Mercredi 1<sup>er</sup>, Balaruc
 
 ![À vélo](_i/IMG_1965.webp)
 
@@ -21,6 +19,7 @@ Mes fils lisent des mangas qui parlent de jeux vidéo. Ils regardent des vidéos
 Sur les chemins, je me sens vivre dans la plénitude. Dans le code, je ne me sens plus vivre, je ne suis plus qu’électrisation, que flot d’idées empilées, me forçant à élargir la taille de ma mémoire à court terme pour n’oublier aucun paramètre, ce qui me plonge dans un présent intense, mais dépourvu de second plan. Alors le temps s’efface, les journées s’envolent. Le contraire de ce que je ressens en randonnée, où mon expérience s’épaissit, se répand dans le temps jusqu’à frôler l’éternité.
 
 ![Sète, le matin](_i/IMG_1973.webp)
+
 ![Rouge, vert, bleu](_i/IMG_1982.webp)
 
 ### Dimanche 5, Balaruc
@@ -40,11 +39,17 @@ En 1981, dans *Le livre dit*, Duras déclare : « Moi, je plains toute cette j
 ### Vendredi 10, La Caunette
 
 ![Exploration à vélo](_i/IMG_2034.webp)
+
 ![Exploration à vélo](_i/IMG_2037.webp)
+
 ![Exploration à vélo](_i/IMG_2040.webp)
+
 ![Exploration à vélo](_i/IMG_2042.webp)
+
 ![Exploration à vélo](_i/IMG_2043.webp)
+
 ![Exploration à vélo](_i/IMG_2070.webp)
+
 ![Exploration à vélo](_i/IMG_2075.webp)
 
 ### Samedi 11, Balaruc
@@ -54,7 +59,9 @@ En 1981, dans *Le livre dit*, Duras déclare : « Moi, je plains toute cette j
 ### Dimanche 12, Balaruc
 
 ![Rameurs](_i/IMG_2092.webp)
+
 ![Lagune](_i/IMG_2093.webp)
+
 ![Lagune](_i/IMG_2094.webp)
 
 ### Mardi 14, TGV pour Genève
@@ -84,7 +91,9 @@ J’en suis arrivé à attendre une possibilité extérieure, une rencontre, une
 Je passe un moment chez mon amie Geneviève. Une immense grange chez elle, sorte d’église baroque, avec en mezzanine l’atelier de [Christobal del Puey](https://www.cristobal.li/author/cristobal/), et partout ses immenses toiles prennent une puissance fulgurante, de plus en plus épaisses, de plus en plus complexes, vertigineuses, les personnages se détachent pour se tendre vers nous. Expérience stupéfiante d’être dans un temple de l’art qui demain sera musée, alors ce sera moins impressionnant que quand on y est seul, et qu’avec Geneviève je décroche une toile, en accroche une autre, lourde de plâtre, de matière, de microscopiques reliefs gravés de chair et de veinures organiques et d’un chaos nucléaire primordial. Il y a du Francis Bacon et du Facteur Cheval réunis, de l’expressionnisme et de l’abstraction, de la folie morbide et de la joie lugubre. Toute notre époque se carambole.
 
 ![Genève](_i/IMG_2135.webp)
+
 ![La grange](_i/IMG_2142.webp)
+
 ![Genève](_i/IMG_2150.webp)
 
 ### Jeudi 16, Genève
@@ -134,9 +143,13 @@ Duras : « C’est l’inconnu qu’on porte en soi : écrire, c’est ça qu
 Ainsi j’aime prendre le temps du carnet le matin, ou l’après-midi, mais pas le soir, quand je suis proche du sommeil. J’aime voir les surprises qu’il me réserve. Il me faut de la disposition, de la tranquillité pour qu’elles arrivent, se glissent, puis se retirent. Souvent elles rechignent. L’écriture se refuse, alors un texte, comme cet *Écrire* de Duras, peut la réveiller.
 
 ![La passerelle](_i/IMG_2188.webp)
+
 ![La passerelle](_i/IMG_2189.webp)
+
 ![Les Aresquiers](_i/IMG_2190.webp)
+
 ![Les Aresquiers](_i/IMG_2204.webp)
+
 ![La Gardiole](_i/IMG_2195.webp)
 
 ### Dimanche 19, Poussan
@@ -152,10 +165,15 @@ Je me gare au village de Faugères, m’enfonce dans des sentiers sublimes qui m
 Je croise une femme, lui demande si elle connaît un point d’eau, elle me désigne une chapelle mystérieuse avec un cimetière. Je cueille des pommes, puis plonge dans la vallée, traverse des villages, avant de rejoindre mon point de départ, les yeux écarquillés, le cœur exalté, quelque peu dépassé par l’immensité de la beauté que je serais incapable de capturer. Il me faudra revenir.
 
 ![Cabrerolles](_i/IMG_2238-1.webp)
+
 ![Cabrerolles](_i/IMG_2239.webp)
+
 ![Cabrerolles](_i/IMG_2240.webp)
+
 ![Cabrerolles](_i/IMG_2253.webp)
+
 ![Cabrerolles](_i/IMG_2269.webp)
+
 ![Cabrerolles](_i/IMG_2281.webp)
 
 ### Jeudi 23, Balaruc
@@ -167,6 +185,7 @@ Chateaubriand se mal-jugeait. Quand il se cite, se célèbre, je le trouve ampou
 Je retourne explorer, cette fois avec Jacques et la promenade devient géologique, à travers les centaines de millions d’années. Nous parcourons les vignobles de Saint-Chinian, les chemins sinueux entre les parcelles en terrasse, les bois de pins, les singles entre les chênes verts. Notre boucle terminée tôt, nous sautons en voiture vers Roquebrun, le village éclate ses façades colorées face à nous, une pure merveille avec l’église tout en haut. Nous franchissons l’Orb, nous glissons dans une vallée secrète, au fond de laquelle se niche un autre village en terrasses, introuvable, inexistant et merveilleux. En haut, le maquis nous piège, nous bataillons dans des sentiers pas faits pour le vélo, où les sangliers ont labouré le sol, comme pour nous dissuader d’ouvrir une piste qui les dérangerait, alors nous nous replions à regret.
 
 ![Cessenon-sur-Orb](_i/IMG_2311.webp)
+
 ![Cessenon-sur-Orb](_i/IMG_2326.webp)
 
 ### Vendredi 24, Balaruc
@@ -192,7 +211,9 @@ Je travaille encore à la pérennisation du blog, j’y suis presque, aussi aux 
 Journée d’exploration des sentiers entre pic Saint Lou et Hortus. Perspective saisissante par delà les vignes des deux géants disloqués.
 
 ![Pic Saint-Loup](_i/IMG_2389.webp)
+
 ![Hortus](_i/IMG_2392.webp)
+
 ![Pic Saint-Loup](_i/IMG_2396.webp)
 
 ### Jeudi 30, Balaruc
@@ -200,7 +221,9 @@ Journée d’exploration des sentiers entre pic Saint Lou et Hortus. Perspective
 Journée de bouclage. Je termine enfin de créer [une version statique de mon blog pour son archivage et ma postérité](comment-perenniser-la-litterature-numerique.md). J’envoie à Pierre la version 2 de mon autobiographie, désormais intitulée *L’atelier d’écriture*, je ne pouvais pas trouver plus explicite. Puis des copains arrivent déjeuner et nous repartons à vélo, dans l’extraordinaire limpidité du début de l’automne méditerranéen.
 
 ![Mireval](_i/IMG_2413.webp)
+
 ![Le petit mur jaune](_i/IMG_2428.webp)
+
 ![Soir](_i/IMG_2437.webp)
 
 #carnets #y2021 #2021-10-4-9h20

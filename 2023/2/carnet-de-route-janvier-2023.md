@@ -1,8 +1,6 @@
 # Janvier 2023
 
-![Grande-Motte](_i/IMG_0864.webp)
-
-### Dimanche 1er, Balaruc
+### Dimanche 1<sup>er</sup>, Balaruc
 
 Je ne suis pas un adepte des bonnes résolutions. Je continue ma vie comme si elle était sur la bonne voie, même quand elle déraille. Je ne change pas d’habitude sous l’effet d’une date, mais d’évènements intimes, comme quand j’ai déconnecté d’Internet. En 2023, je ne compte rien changer, sauf que je changerai sans que ma volonté ait un quelconque rôle à jouer.
 
@@ -151,6 +149,8 @@ J’ai explosé. Ma déconnexion participait d’un mouvement vers une forme de 
 ![Matin](_i/IMG_0780.webp)
 
 ![Grande-Motte](_i/IMG_0787.webp)
+
+![Grande-Motte](_i/IMG_0864.webp)
 
 ![Les Pyramides](_i/IMG_0830.webp)
 

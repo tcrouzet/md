@@ -1,8 +1,6 @@
 # Août 2022
 
-![Windows XP](_i/IMG_8731.webp)
-
-### Lundi 1, Balaruc
+### Lundi 1<sup>er</sup>, Balaruc
 
 ![Soir](_i/IMG_8599.webp)
 
@@ -19,6 +17,7 @@ J’ai repris *Quelques atomes de vérité*, je tente des variations sur le prem
 Depuis hier, j’écris une seconde nouvelle dans l’univers posé par la première, et j’ai l’idée de trois autres. Il ne s’agit plus de nouvelles, mais des facettes d’un kaléidoscope. Je doute de pouvoir retrouver la pureté de la première, mais je reste sur une vague porteuse et une écriture joyeuse.
 
 ![Castelnau-de-Guers](_i/IMG_8604.webp)
+
 ![La terrasse](_i/IMG_8610.webp)
 
 ### Vendredi 5, Balaruc
@@ -32,9 +31,13 @@ Jean-Hugues m’avait demandé 25 000 signes, et j’écris 25 000 signes, ni 
 ### Samedi 6, Balaruc
 
 ![Après le feu](_i/IMG_8616.webp)
+
 ![Après le feu](_i/IMG_8618.webp)
+
 ![Après le feu](_i/IMG_8625.webp)
+
 ![Après le feu](_i/IMG_8635.webp)
+
 ![Après le feu](_i/IMG_8641.webp)
 
 ### Lundi 8, Balaruc
@@ -144,6 +147,7 @@ Durant tout l’après-midi, j’entends la musique des joutes, je vois la barqu
 Hier, je suis passé au moment des finales, parce que le grand tournoi du village dure plusieurs jours, avec des tentes pour protéger les spectateurs du soleil, des gradins montés le long du port, l’avenue interdite à la circulation. À la buvette, j’ai croisé un vieil ami. Il y avait les prémices d’aujourd’hui, mais je n’y suis pas retourné, comme si je voulais garder les 15 août de mon enfance dans mon souvenir. Depuis plus de vingt ans, je passe les mois d’août ailleurs, mais pas cette année, je ne pars qu’après-demain.
 
 ![Frontignan](_i/IMG_8662.webp)
+
 ![Pérols](_i/IMG_8671.webp)
 
 ### Mardi 16, Balaruc
@@ -187,8 +191,12 @@ L’écrivain peut croire qu’il œuvre même quand il n’a rien à dire.
 Mon beau-père n’arrive pas à imprimer depuis son iPhone. Je lui explique la procédure, puis je lui demande de tester avec un document au hasard. Il imprime un PDF en provenance de chez Adobe. Ça marche. Je lui ramène l’impression tout en lisant le document. C’est une facture. Moi : « Pourquoi vous êtes abonné à ce service ? » Lui n’en sait rien. Je me connecte à son compte Adobe et découvre qu’il a souscrit sans conscience pour près de 300 euros d’abonnement annuel dont il n’a aucun usage. J’ai le plus grand mal à supprimer tout ça. À tout hasard, je regarde les abonnements sur son iPhone et découvre un Microsoft 365 dont il n’a pas d’avantage l’usage. Bilan 350 € par an économisés. Combien d’autres abonnements inutiles a-t-il souscrits à cause de messages publicitaires trompeurs ? On n’est pas loin du racket, voire de l’escroquerie.
 
 ![Tabac](_i/IMG_8691.webp)
+
 ![Windows XP](_i/IMG_8729.webp)
+
 ![Windows XP](_i/IMG_8732.webp)
+
+![Windows XP](_i/IMG_8731.webp)
 
 ### Vendredi 19, Maillardou
 
@@ -243,6 +251,7 @@ Matisse disait que la peinture ne devait plus être historique parce que les liv
 J’ai arrêté de théoriser, du moins de vouloir appliquer des théories. Je prends ce qui vient, même si je sais que la réflexion théorique influence ce qui vient.
 
 ![Saturac avec Tim](_i/IMG_8776.webp)
+
 ![Saturac avec Tim](_i/IMG_8778.webp)
 
 ### Mercredi 24, Maillardou

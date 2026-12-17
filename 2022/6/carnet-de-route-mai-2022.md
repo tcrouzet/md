@@ -1,8 +1,6 @@
 # Mai 2022
 
-![Montels](_i/IMG_7273.webp)
-
-### Dimanche 1er, Balaruc
+### Dimanche 1<sup>er</sup>, Balaruc
 
 Virginia dit des choses comme « les idées abondent » ou « le puits est plein ». Elle déborde de scènes entre ses personnages, qu’elle médite, mémorise, jusqu’au moment d’écrire. Pour ma part, je n’ai jamais d’idée. L’écriture vient avec l’écriture, à partir d’un flot ténu, vite asséché.
 
@@ -18,7 +16,7 @@ Je ne sais pas si mes textes intéresseront des lecteurs plus tard, notamment ce
 
 ### Lundi 2, Balaruc
 
-Virginia cite Maupassant : « En lui [l’écrivain], aucun sentiment simple n’existe plus. Tout ce qu’il voit : ses joies, ses plaisirs, ses souffrances, ses désespoirs deviennent instantanément des sujets d’observation. Il analyse malgré tout, malgré lui, sans fin, les cœurs, les visages, les gestes, les intonations. »
+Virginia cite Maupassant : « En lui, l’écrivain, aucun sentiment simple n’existe plus. Tout ce qu’il voit : ses joies, ses plaisirs, ses souffrances, ses désespoirs deviennent instantanément des sujets d’observation. Il analyse malgré tout, malgré lui, sans fin, les cœurs, les visages, les gestes, les intonations. »
 
 Nous sommes des musiciens qui entendons les notes et voyons la partition défiler sous nos yeux, sauf qu’elle n’a pas été écrite, que chacun de nous voit la sienne, souvent fautive, n’empêche nous scrutons. Parfois, certaines de mes remarques sont incompréhensibles pour mes amis, surtout cyclistes, quand dans leur vie moins analytique que la mienne je fais surgir des considérations philosophiques ou scientifiques ou politiques. Je dénonce un comportement et ils me répondent et « Et alors ? » et je suis désarmé parce qu’il me faudrait expliquer tant de choses et d’enchaînements causaux pour justifier ma remarque. D’où la nécessité de l’art, pour essayer de trouver des raccourcis. Mais encore moins sûr de toucher le public visé.
 
@@ -49,9 +47,13 @@ Je suis tendu comme si je passais le concours, plutôt que Tim, une tension que 
 Je vois la ville comme une immense agression, une machine à créer de la sélection, et je suis incapable de me tendre vers elle alors que le printemps la fait exploser de jeunesse heureuse, débordante, que j’admire sans réussir à me sentir partie prenante. La ville m’est donnée désormais, et je n’en veux plus.
 
 ![Jardin des plantes](_i/IMG_7144.webp)
+
 ![Jardin des plantes](_i/IMG_7148.webp)
+
 ![Jardin des plantes](_i/IMG_7156.webp)
+
 ![Jardin des plantes](_i/IMG_7165.webp)
+
 ![Jardin des plantes](_i/IMG_7174.webp)
 
 ### Jeudi 5, Balaruc
@@ -81,6 +83,7 @@ Ce n’est pas que je n’attache pas d’importance à la musique, au contraire
 ### Lundi 9, Balaruc
 
 ![Gardiole](_i/IMG_7244.webp)
+
 ![Gardiole](_i/IMG_7246.webp)
 
 ### Mardi 10, Balaruc
@@ -102,8 +105,12 @@ Difficile de faire sentir le « brusquement » sans dire « brusquement » o
 ### Vendredi 13, tour de l’Hérault
 
 ![Agde](_i/IMG_7264.webp)
+
 ![Vendres](_i/IMG_7271.webp)
+
 ![Montels](_i/IMG_7307.webp)
+
+![Montels](_i/IMG_7273.webp)
 
 ### Samedi 14, tour de l’Hérault
 
@@ -112,7 +119,9 @@ Difficile de faire sentir le « brusquement » sans dire « brusquement » o
 ### Dimanche 15, tour de l’Hérault
 
 ![Espinouse](_i/IMG_7433.webp)
+
 ![Espinouse](_i/IMG_7454.webp)
+
 ![Avènes](_i/IMG_7474.webp)
 
 ### Lundi 16, tour de l’Hérault
@@ -124,6 +133,7 @@ Difficile de faire sentir le « brusquement » sans dire « brusquement » o
 Je reviens d’un nouveau tour de l’Hérault bikepacking. Avant le départ, ma mère m’a dit : « Encore un tour de l’Hérault ! », comme si j’étais dingue, mais j’ai encore fait des découvertes, et même à chaque kilomètre, parce que la lumière différait des autres fois, parce que mes yeux se portaient ailleurs, parce que mes compagnons n’étaient pas les mêmes, parce que j’ai introduit des variations dans le parcours. Je crois que je pourrais ainsi me répéter sans jamais m’ennuyer.
 
 ![Pompignan](_i/IMG_7577.webp)
+
 ![Pompignan](_i/IMG_7581.webp)
 
 ### Jeudi 19, Balaruc

@@ -1,7 +1,5 @@
 # Janvier 2022
 
-![Mistral](_i/IMG_5579.webp)
-
 ### Samedi 1er, Balaruc
 
 L’année commence par un épais brouillard. Je n’ai aucune visibilité sur les mois qui arrivent, aucune publication prévue sinon celle de *[One Minute](../../comments/page/une-minute.md)* retardée parce que les papiers luxueux choisis pour les couvertures sont en rupture, aucune invitation passionnante, aucune idée obsessionnelle, sinon de continuer à découvrir la France à vélo.

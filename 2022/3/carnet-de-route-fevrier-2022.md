@@ -1,8 +1,6 @@
 # Février 2022
 
-![17 février](_i/IMG_6130.webp)
-
-### Mardi 1er, Balaruc
+### Mardi 1<sup>er</sup>, Balaruc
 
 J’ai lu des journaux d’artiste pour apprendre à créer avec eux. Désormais, je les lis pour me sentir moins seul et partager les mêmes joies et doutes. Virginia Woolf, au sujet d’un ami : « Il se débat en ce moment avec un roman de lui dont il manipule les touches, mais dont il ne tire pour l’instant que des dissonances. »
 
@@ -45,11 +43,13 @@ Sortie vélo printanière, quelques amandiers déjà couverts de fleurs.
 Je termine de renforcer le mur de l’étang et nous plantons des figuiers de barbarie. Dos cassé, mais heureux.
 
 ![Le mur](_i/IMG_5630.webp)
+
 ![Soir](_i/IMG_5638.webp)
 
 ### Dimanche 6, Balaruc
 
 ![Soir](_i/IMG_5661.webp)
+
 ![Soir](_i/IMG_5677.webp)
 
 ### Mardi 8, Balaruc
@@ -99,10 +99,14 @@ Jules Renard : « Est-ce que ça va se prolonger longtemps, cette vie-là ? 
 ### Jeudi 17, Balaruc
 
 ![Nuages](_i/IMG_6097.webp)
+
 ![Nuages](_i/IMG_6099.webp)
+
 ![Nuages](_i/IMG_6102.webp)
+
 ![Nuages](_i/IMG_6106.webp)
-![Soir](_i/IMG_6133.webp)
+
+![17 février](_i/IMG_6130.webp)
 
 ### Vendredi 18, Balaruc
 
@@ -173,6 +177,7 @@ L’art paraît dérisoire, mais que reste-t-il d’autres pour défendre la lib
 ### Dimanche 27, Balaruc
 
 ![Bouzigues](_i/IMG_6181.webp)
+
 ![Villeveyrac](_i/IMG_6184.webp)
 
 ### Lundi 28, Balaruc
