@@ -1,7 +1,5 @@
 # Août 2016
 
-![Douceur](_i/douceur2.webp)
-
 ### Lundi 1er, Balaruc
 
 À peine plus d’une semaine que nous sommes rentrés de vacances et le temps déboule, victime de sa ritualisation, aussi des tâches imposées par la gestion du quotidien. Il n’existe pas de vie pleine hors du mouvement. Je ne peux être pleinement heureux que dans le nomadisme, ou du moins quand je suis loin de chez moi avec pour seul impératif de sentir le monde.

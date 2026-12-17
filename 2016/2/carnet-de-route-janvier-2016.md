@@ -1,7 +1,5 @@
 # Janvier 2016
 
-![Doliprane](_i/IMG_4254.webp)
-
 ### Vendredi 1<sup>er</sup>, Monts-sur-Guesnes
 
 Je diffuse sur mon blog le *Journal d’Anne Frank* alors que certains rapaces voudraient l’empêcher d’entrer dans le domaine public, dans une démarche prédatrice opposée à l’économie de paix.

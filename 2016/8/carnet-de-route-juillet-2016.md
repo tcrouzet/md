@@ -1,7 +1,5 @@
 # Juillet 2016
 
-![Plongeon](_i/plongeon.webp)
-
 ### Vendredi 1er, Agios Nikolaos, Messinia
 
 Un journaliste de la chose Internet, par principe observateur, se permet de critiquer les sentiments éprouvés par les acteurs d’Internet. Ça m’amuse cette incapacité à prendre conscience des limites de sa propre position (je ne suis pas immunisé à ce trouble).
@@ -62,7 +60,7 @@ Je ne m’interdis surtout pas d’écrire que pour moi, pour saisir le temps da
 
 ![Stoupa](_i/stoupa1.webp)
 
-![Stoupa](_i/stoupa2.webp)
+![Stoupa thumb](_i/stoupa2.webp)
 
 ### Mardi 5, Agios Nikolaos, Messinia
 
@@ -212,7 +210,7 @@ Je dois accepter de me lever, de descendre les marches, de rejoindre Isa et les 
 
 Nous attendons le bateau pour Folegandros, notre première île. Dans*Sapiens*, je lis :
 
-> Le commandement suprême du riche est : « Investis ! » Celui du commun des mortels : « Achète ! »
+>Le commandement suprême du riche est : « Investis ! » Celui du commun des mortels : « Achète ! »
 
 Je suis décidément dans le camp des riches, un riche excessivement prudent puisque je n’ai jamais souscrit le moindre crédit.
 
@@ -324,11 +322,11 @@ Derrière les murs blanchis se cachent des monceaux d’ordures. Je ne suis mêm
 
 Hier soir, je suis tombé sur une phrase puissamment évocatrice de Gracq et qui résonne avec mes siestes d’Agios Nicolaios.
 
-> Le cri d’un coq traîne par les rues vides, dans cette chaude après-midi de juin où il n’y a personne.
+>Le cri d’un coq traîne par les rues vides, dans cette chaude après-midi de juin où il n’y a personne.
 
 À y regarder de près, cette phrase est pourtant redondante puisqu’il y a nécessairement personne dans les rues vides. Gracq aurait pu écrire :
 
-> Le cri d’un coq traîne par les rues vides de cette chaude après-midi de juin.
+>Le cri d’un coq traîne par les rues vides de cette chaude après-midi de juin.
 
 Je ne suis pas sûr que son impact sur moi aurait été aussi saisissant. Encore une démonstration que le bien écrire n’est pas nécessairement compatible avec l’expressionnisme. Ainsi je préfère ne pas trop relire mes notes de journal, pour ne pas les dépouiller de leur spontanéité, quitte à ce que des répétions et des maladresses les ponctuent. La beauté jaillit peut-être dans leurs replis.
 
@@ -366,7 +364,7 @@ Je ne sais pas dans quel registre placer mes notes quotidiennes. Il ne s’agit 
 
 Céline critique son monde littéraire avec des arguments encore valables aujourd’hui. Dès que la rage nous prend, nous devrions relire ses attaques, plutôt que les plagier involontairement. Les mêmes critiques perdurent parce qu’elles ne font que décrire la nature humaine.
 
-> Le miracle de la multiplication des livres, et par conséquent de la gratuité du travail d’écrivain est un fait bien acquis.
+>Le miracle de la multiplication des livres, et par conséquent de la gratuité du travail d’écrivain est un fait bien acquis.
 
 ---
 
@@ -420,17 +418,17 @@ Mon père aurait eu 80 ans aujourd’hui. Je pense à ma mère qui doit vivre ce
 
 Céline écrit :
 
-> Les Français sont si vaniteux, que le "je" des autres les fout en boule !
+>Les Français sont si vaniteux, que le "je" des autres les fout en boule !
 
 On m’a ainsi souvent reproché d’écrire à la première personne, de parler de moi, comme si j’avais la possibilité de faire autrement, de me placer dans le corps d’un autre pour voir le monde. Je dis "je" par impossibilité de faire autrement, et ceux qui refuse le "je" ne font que nous mentir ou prétendre à l’existence d’une réalité supérieure à laquelle je ne crois pas et dont ils seraient les porte-parole.
 
 Isa me fait remarquer que j’ai un jour déclaré :
 
-> "Je" ne m’intéresse pas.
+>"Je" ne m’intéresse pas.
 
 J’aurais dû dire :
 
-> "Moi" ne m’intéresse pas.
+>"Moi" ne m’intéresse pas.
 
 Je n’ai aucune envie de faire de ma vie le sujet d’un livre, mais je fais de mon corps, de mon esprit, de mon regard, l’instrument par lequel je perçois le monde. Je dois sans cesse le rappeler, me le rappeler. Rien de ce que je dis n’a de vérité au-delà de la seconde où je le pense.
 
@@ -484,7 +482,7 @@ La beauté est en creux dans mes notes. Quand je frôle l’extase, je ne suis p
 
 Comme par hasard, au profit d’une brève reconnexion, pour synchroniser mes archives, je découvre une belle citation de [Geoff Dyer](https://www.brainpickings.org/2016/07/18/geoff-dyer-white-sands-disappointment/) :
 
-> When I am no longer capable of disappointement the romance will be gone: I may as well be dead.
+>When I am no longer capable of disappointement the romance will be gone: I may as well be dead.
 
 Me voilà désappointé d’avoir perdu mon texte, désappointé du bruit, désappointé par mes semblables, mais je reste capable de m’émerveiller, parce que ma vie suit des vagues avec des hauts et des bas, et mes déceptions me démontrent que je suis toujours en quête.
 
@@ -544,7 +542,7 @@ Nous nous sommes arrêtés à Trikala parce que la ville a un charme tranquille.
 
 Quand je lis la poésie de Gracq, je chasse des moments éblouissants. Des phrases coulent en mâchicoulis trop travaillés, d’une préciosité alambiquée, jusqu’à ce que soudain un tintement me fige :
 
-> Ces toits où ruisselle l’huile du soleil.
+>Ces toits où ruisselle l’huile du soleil.
 
 J’ai souvent tenté de décrire ce moment si particulier de l’été quand je contemple une ville depuis une proéminence. La plupart des auteurs diraient que les tuiles brillent, luisent ou miroitent. Gracq évoque des toits de beurres que j’imagine coulant de toutes les senteurs d’une friture espagnole.
 
@@ -568,7 +566,7 @@ Savoir tout cela et où réside mon plaisir d’écrire ne suffit pas à me soul
 
 Dans [son journal](https://www.brainpickings.org/2016/07/20/alfred-kazin-journals-perception-contradiction/), Alfred Kazin écrit :
 
-> Trust to the contradictions and see them all. Never annul one force to give supremacy to another. The contradiction itself is the reality in all its manifoldness.
+>Trust to the contradictions and see them all. Never annul one force to give supremacy to another. The contradiction itself is the reality in all its manifoldness.
 
 Je ne suis que contradictions, indépendant jusqu’au bout des ongles et dépendant jusqu’au fond du cœur. Les bouddhistes s’illusionnent quand ils pensent atteindre l’unité, déjà parce que le méditant a besoin de tiers pour se sustenter. Toute philosophie du parfait équilibre n’est qu’un mensonge destiné à des déséquilibrés congénitaux. L’harmonie est dans l’acceptation des dissonances.
 

@@ -1,7 +1,5 @@
 # Octobre 2016
 
-![Automne](_i/automnec.webp)
-
 ### Mardi 4, Balaruc
 
 Bloguer, c’est écrire et publier tout de suite, c’est exposer sa vulnérabilité, c’est tendre la main aux autres et c’est agréable pour cette raison (je devrais dire, c’était, parce que je n’y arrive plus trop, peut-être parce que je cache ma vulnérabilité, ou peut-être parce que je travaille encore à *[Résistants](../../page/resistants)*, comme un chien).
@@ -45,6 +43,7 @@ En ce moment d’intenses corrections sur *[Résistants](../../page/resistants)*
 Depuis que j’ai un iPad pro avec un stylet, je me remets à prendre des notes de travail manuscrites, surtout le soir ou la nuit quand je suis dans mon lit. Nicolas Ancion me suggère de tester [Nebo](http://myscript.com/nebo/), une appli de reconnaissance d’écriture. Lui, il écrit comme ça désormais. Je teste mais j’écris vraiment trop mal. L’application ne produit que du charabia (si je ne suis pas compris par un logiciel, je ne dois pas m’étonner de ne pas être compris par de nombreux humains).
 
 ![Texte saisi sur Nebo](_i/nebo1.webp)
+
 ![Texte converti apr nebo](_i/nebo2.webp)
 
 ### Lundi 10, Balaruc
@@ -100,6 +99,7 @@ Je compte tout de même trois bateaux échoués, dont celui qui nous nargue tous
 Comme les écoles sont fermées, nous allons body-surfer. C’est une bonne idée cette mesure sécuritaire par temps de grand vent.
 
 ![Eaux vertes](_i/10_14.webp)
+
 ![Sète fume](_i/10_14_2.webp)
 
 ### Dimanche 16, Balaruc
@@ -121,10 +121,15 @@ Vision choquante en arrivant. Une maman pointe un pistolet en plastique d’un r
 Avant mon intervention prévue pour le soir à la médiathèque municipale, je me traîne sous un doux soleil. Le bouclage de la V3 de *[Résistants](../../page/resistants)* me laisse exsangue.
 
 ![La Ciotat](_i/laciotat1.webp)
+
 ![La Ciotat](_i/laciotat2.webp)
+
 ![La Ciotat 3](_i/laciotat3.webp)
+
 ![La Ciotat](_i/laciotat4.webp)
+
 ![La Ciotat](_i/laciotat5.webp)
+
 ![La ciotat](_i/laciotat6.webp)
 
 ### Jeudi 27, Maillardou
@@ -176,6 +181,7 @@ Ces idées me traversent par vagues nauséeuses en même temps que je complète 
 Qui a entendu parler d’une œuvre de littérature numérique importante crée à l’aide d’une telle bourse ? Rien que dans ma région, je vois des gens invités à animer des ateliers numériques, des gens que je n’ai jamais croisés en ligne, des gens qui hantent les couloirs des administrations et non ceux du Web. C’est juste écœurant. Ça a toujours été ainsi. Je devrais me réjouir, car désormais on peut court-circuiter toutes ces mondanités, mais quand je les vois réinventées en ligne, ça me fait flipper.
 
 ![En foret](_i/foret.webp)
+
 ![Villeneuve-sur-Lot, l’hôpital](_i/villeneuve.webp)
 
 ### Samedi 29, Montaut

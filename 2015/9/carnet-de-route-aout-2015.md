@@ -1,7 +1,5 @@
 # Août 2015
 
-![](_i/IMG_3544.webp)
-
 ### Vendredi 21, Maillardou
 
 D’après Rilke, [Richard Dehmel](https://en.wikipedia.org/wiki/Richard_Dehmel) écrit comme en rut. « Parce qu’il n’éprouve l’amour qu’en mâle, et non en homme, il y a en lui quelque chose d’étroit, de sauvage, dirai-je, de haineux, de passager : il y a du « non éternel » qui rabaisse son art et le rend équivoque et douteux. Cet art n’est pas sans taches : il porte la marque du moment et de la passion. Peu en restera. »

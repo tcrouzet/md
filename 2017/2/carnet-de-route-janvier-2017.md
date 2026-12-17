@@ -5,7 +5,9 @@
 ### Lundi 1er, Monts sur Guesnes
 
 ![](_i/20170101_1.webp)
+
 ![](_i/20170101_2.webp)
+
 ![](_i/20170101_3.webp)
 
 ### Lundi 2, Balaruc
@@ -23,6 +25,7 @@ Quand je vois un pêcheur sur sa barque, je crois toujours que c’est mon père
 J’attache beaucoup d’importance à dater mes notes de journal. Quand j’écris un texte long, cet ancrage dans le temps n’a aucune importance, mais dans le journal il marque l’écoulement de la pensée, il est le métronome de ma vie.
 
 ![](_i/20170104.webp)
+
 ![](_i/20170104_1.webp)
 
 ---
@@ -103,7 +106,7 @@ Je ne me suis jamais essayé au théâtre, parce que souvent les pièces m’enn
 
 ### Mercredi 11, Montpellier
 
-Je suis contracté, tendu, et loin de la sérénité qui me serait nécessaire pour me projeter dans ma géolecture. La traduction de *One Minute* s’est mal passée. Ça me prenait trop de temps, le texte anglais divergeait trop du mien, le contredisait souvent, ce qui me forçait à m’expliquer sans cesse, souvent sans effet. J’ai très vite senti que je ne teindrai pas le choc tout au long de l’année. Heureusement que la traduction de *Résistants* se déroule pour le mieux, d’où l’intérêt de travailler avec des professionnels plutôt qu’avec des amis. Et c’est justement à cause de l’amitié que je ne suis pas bien, parce que je n’ai pas su gérer, pas su expliquer... mais je n’ai jamais été pédagogue, même avec mes enfants ça coince souvent. Je ne vais pas me changer, je connais mes seuils d’incompétence… et maintenant j’anticipe très tôt les catastrophes, sans réussir à les éviter tout à fait.
+Je suis contracté, tendu, et loin de la sérénité qui me serait nécessaire pour me projeter dans ma géolecture. La traduction de *One Minute* s’est mal passée. Ça me prenait trop de temps, le texte anglais divergeait trop du mien, le contredisait souvent, ce qui me forçait à m’expliquer sans cesse, souvent sans effet. J’ai très vite senti que je ne teindrai pas le choc tout au long de l’année. Heureusement que la traduction de *Résistants* se déroule pour le mieux, d’où l’intérêt de travailler avec des professionnels plutôt qu’avec des amis. Et c’est justement à cause de l’amitié que je ne suis pas bien, parce que je n’ai pas su gérer, pas su expliquer… mais je n’ai jamais été pédagogue, même avec mes enfants ça coince souvent. Je ne vais pas me changer, je connais mes seuils d’incompétence… et maintenant j’anticipe très tôt les catastrophes, sans réussir à les éviter tout à fait.
 
 ### Jeudi 12, Balaruc
 
@@ -116,7 +119,9 @@ Je suis dans un état lamentable, je n’ai même pas attaqué les bricolages qu
 Il y a des jours où c’est compliqué, des jours de fatigue. Je m’en vais rejoindre des amis au resto. Quand je dévale dans le parking souterrain, j’oublie que je suis avec la Kangou, la galerie fait valdinguer le panneau hauteur limitée, mais trop tard, je m’engage dans le tunnel. L’antenne racle contre le plafond et bing, bing, elle cogne contre chacun des néons. Je vais jusqu’au bout du parking, pas de place, et je reviens vers l’entrée, et bing, bing, à la sortie, la machine me dit que je dois payer, ça m’énerve, et ma CB est refusée en prime, faut cinq bonnes minutes pour que quelqu’un réponde à l’interphone et me libère.
 
 ![](_i/20170112_2.webp)
+
 ![](_i/20170112_3.webp)
+
 ![](_i/20170112_4.webp)
 
 ### Vendredi 13, Balaruc
@@ -166,11 +171,17 @@ Je me suis assis à même le béton, le dos sur le plan incliné froid, le solei
 Un black dévale le plan incliné, il me regarde surpris, continue son chemin au-dessus du barrage et rejoint l’autre rive où, de temps à autre, passe un jogger ou un cycliste. Plus loin, tout droit, c’est la mer, alors envie de pousser jusque là-bas, pourquoi ne pas y envoyer le lecteur, jusqu’à la plage, jusqu’à l’horizon ?
 
 ![](_i/20170116_1.webp)
+
 ![](_i/20170116_2.webp)
+
 ![](_i/20170116_3.webp)
+
 ![](_i/20170116_4.webp)
+
 ![](_i/20170116_5.webp)
+
 ![](_i/20170116_6.webp)
+
 ![](_i/20170116_8.webp)
 
 ### Mardi 17, Balaruc
@@ -196,6 +207,7 @@ Coup dur. Martin Blaser refuse d’être dans *Résistants*, sans bonne raison, 
 Après mes douze bornes sur la plage, je me remets à l’organisation du voyage en Islande pour cet été. Tous les hôtels sont pris !
 
 ![](_i/20170121.webp)
+
 ![](_i/20170121_1.webp)
 
 ### Dimanche 22, Balaruc
@@ -227,6 +239,7 @@ Hier soir, François Bon publie [un beau billet sur l’exploration du monde à 
 La VF de *Résistants* envoyée en corrections finales. Je ne suis pas encore tout à fait débarrassé de ce roman. Je me demande quand je serai capable de passer à autre chose. Quel sens de travailler autant pour en toute probabilité ne pas avoir de lecteurs ?
 
 ![](_i/20170129.webp)
+
 ![](_i/20170129_1.webp)
 
 ### Lundi 30, Balaruc

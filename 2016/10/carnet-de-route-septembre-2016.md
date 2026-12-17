@@ -1,7 +1,5 @@
 # Septembre 2016
 
-![Sète](_i/setec.webp)
-
 ### Jeudi 1er, Sète
 
 Vue de loin, la vie des gens est magnifique. Je les vois marcher de l’autre côté du canal sous le soleil déjà torride, ou en vélo, en moto, sur le quai de la criée où ne passe pratiquement aucun véhicule. Les chalutiers sont en mer, les enfants à l’école, les travailleurs au travail, et il ne reste que les désormais rares touristes pour se photographier devant les façades colorées.
@@ -55,6 +53,7 @@ Quelques heures plus tard, je suis réveillé par l’orage du 15 août, qui a c
 Nous passons une heure à essorer. Dans un cahier d’enfant de Tim, nous découvrons une nature morte dessinée par mon oncle Patrice. Elle nous explose à la figure au milieu des gribouillages enfantins et nous repensons à lui.
 
 ![Un dessin de Patrice avant qu’il nous quitte.](_i/patrice14.webp)
+
 ![Journée de pluie.](_i/pluie14.webp)
 
 ### Jeudi 15, Balaruc
@@ -124,6 +123,7 @@ J’aurais gagné mon combat quand je serai capable de ne vagabonder que pour vo
 Mais le carnet n’est-il pas le dernier endroit où questionner la littérarité quand on s’y refuse dans ses autres textes ? Alors je peux encore le conserver comme un exutoire. Un chemin de méditation qui en même temps se traduit par des translations plus ou moins importantes dans l’espace.
 
 ![Bouzigues](_i/dessin1.webp)
+
 ![Agaves à Bouzigues.](_i/dessin2.webp)
 
 #carnets #y2016 #2016-10-10-13h49

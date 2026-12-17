@@ -1,7 +1,5 @@
 # Avril 2000
 
-![Avril 2000](_i/carnet-avril-2000.png)
-
 ### Samedi 1<sup>er</sup>, Jerash, Jordanie
 
 Hier, ne trouvant pas d’hôtel, nous retournons vers Amman. Alors que nous sommes coincés dans un bouchon sur une route étroite, un conducteur pris de folie lance son véhicule entre les deux voies et tente une percée invraisemblable, jouant au stock-car avant de se planter dans notre portière gauche. J’ai suivi la scène impuissant. Nous étions pare-chocs contre pare-chocs, sur notre file, mais aussi sur la file opposée. Comme je m’étais légèrement décalé sur la gauche pour voir ce qui se passait plus loin, j’ai aussi vu le kamikaze me foncer dessus, j’ai surtout vu ses yeux exorbités, sa femme et ses enfants criant de terreur. Je me suis dit « Il va s’arrêter » et il ne s’est pas arrêté. Il a fini entre notre portière et celle de la voiture qui stationnait dans l’autre sens.

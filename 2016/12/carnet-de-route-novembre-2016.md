@@ -1,7 +1,5 @@
 # Novembre 2016
 
-![Couchant](_i/etang-soir.webp)
-
 ### Mardi 1er, Balaruc
 
 Je découvre que pour obtenir une bourse d’écriture numérique il faut disposer d’un contrat d’édition chez un éditeur traditionnel. Donc, cette bourse est interdite à tous les véritables auteurs numériques, ceux qui nativement ce sont détournés de l’industrie du livre qu’il soit papier ou numérique. [Daniel Bourrion](http://www.face-ecran.fr/vrac/2012/08/16/500) avait déjà soulevé le problème en 2012.
@@ -69,8 +67,11 @@ J’ai commencé à écrire pour moi, dans un carnet, puis pour les autres duran
 ### Dimanche 13, Balaruc
 
 ![Maguelone](_i/maguelone1.webp)
+
 ![Maguelone](_i/maguelone2.webp)
+
 ![Balaruc](_i/soleil13.webp)
+
 ![Balaruc](_i/soleil13-2.webp)
 
 ### Lundi 14, Balaruc

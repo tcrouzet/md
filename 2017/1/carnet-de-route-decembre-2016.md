@@ -1,7 +1,5 @@
 # Décembre 2016
 
-![Andalousie](_i/andalousie.webp)
-
 ### Vendredi 2, Balaruc
 
 Apprendre à accepter ce qui devrait être inacceptable, c’est peut-être devenir adulte, ou vieux.
@@ -11,7 +9,9 @@ Apprendre à accepter ce qui devrait être inacceptable, c’est peut-être deve
 Journée sublime, soleil et calme plat. Émile n’a pas école et on joue au tennis. Il me décoche des revers foudroyants.
 
 ![](_i/12-2-1.webp)
+
 ![](_i/12-2-2.webp)
+
 ![](_i/12-2-3.webp)
 
 ### Dimanche 4, Balaruc
@@ -27,6 +27,7 @@ Après-midi passée à retourner la terre, et quand la nuit tombe, alors que j�
 Je me promène au bord de la plage pendant que Tim joue au tennis. Je photographie le soleil dans la même position qu’hier la lune. Image de saison.
 
 ![](_i/12-7-1.webp)
+
 ![](_i/12-7-2.webp)
 
 ### Jeudi 8, Balaruc
@@ -38,6 +39,7 @@ Je me promène au bord de la plage pendant que Tim joue au tennis. Je photograph
 Je n’avais pas pensé qu’acheter un appareil photo un peu performant serait aussi compliqué.
 
 ![](_i/12-9-1.webp)
+
 ![](_i/12-9-2.webp)
 
 ### Samedi 10, Balaruc
@@ -53,6 +55,7 @@ J’ai choisi un Panasonic Lumic Gx80. Je pourrai filmer en 4K, et savoir que je
 ### Lundi 12, Balaruc
 
 ![](_i/12-12-1.webp)
+
 ![](_i/12-12-2.webp)
 
 ### Mercredi 14, Balaruc
@@ -100,6 +103,7 @@ Je dois m’appliquer avec de plus en plus de rigueur à résister aux sucreries
 J’ai ignoré cette addiction durant des années, m’y abandonnant avec la même nonchalance qu’un ivrogne, jusqu’à ce que mon estomac ne supporte plus le sucre, jusqu’à ce qu’il me punisse jusqu’au supplice, mais le désir reste malgré tout, prêt à tous les sacrifices en échange d’un peu de plaisir.
 
 ![](_i/12-19-2.webp)
+
 ![](_i/12-19-3.webp)
 
 ### Mardi 20, Arcos de la Frontera
@@ -125,6 +129,7 @@ Il est très simple de ritualiser les vacances, comme nous le faisons très souv
 J’écris sur le clavier de mon iPad et me rends compte qu’il est aussi détestable que celui des nouveaux MacBook Pro, touches trop petites alors qu’elles auraient pu être plus grandes, course ridicule qui irrite le bout des doits, tout cela se traduisant par une accumulation invraisemblable de fautes de frappe. Désagréable sensation que la technologie fait marche arrière, un peu comme la politique, trop souvent.
 
 ![](_i/12-20-2.webp)
+
 ![](_i/12-20-3.webp)
 
 ### Mercredi 21, Cordoue
@@ -162,6 +167,7 @@ Au sommet de l’Alhambra, Émile, neuf ans, qui traite son frère de mythomane,
 ---
 
 ![](_i/12-22-1.webp)
+
 ![](_i/12-22-2.webp)
 
 ---
@@ -187,8 +193,11 @@ J’ai commencé hier le cycle *Culture* de Iain Banks : entrant dans un monde,
 Mon nouvel appareil photo rapproche les Pyrénées.
 
 ![](_i/12-24-1.webp)
+
 ![](_i/12-24-2.webp)
+
 ![](_i/12-24-3.webp)
+
 ![](_i/12-24-4.webp)
 
 ### Lundi 26, Nancy

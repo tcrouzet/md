@@ -1,7 +1,5 @@
 # Novembre 2015
 
-![Soir](_i/IMG_3948.webp)
-
 ### Dimanche 1<sup>er</sup>, Balaruc
 
 Je vais sur Facebook, je vois des likes de Yal qui datent de quelques jours avant sa mort. C’est un peu comme s’il était encore là. Notre présence Web floute notre existence.

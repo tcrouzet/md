@@ -1,7 +1,5 @@
 # Octobre 2015
 
-![Soir](_i/couches.webp)
-
 ### Vendredi 2, Balaruc
 
 [Goofy me suggère](../10/carnet-de-route-septembre-2015/#comment-183847.md) de verser dans l’autodérision. J’ai usé de cette veine dans *J’ai débranché*. Une astuce : introduire un regard extérieur qui contredit mon « je », en fait un truc tout petiot. Par exemple : « Ce n’est pas sa faute s’il est anormal », dit Isa devant ma mère qui s’inquiète tout de suite, surtout quand elle voit nos enfants péter les plombs aussi souvent que je le faisais à leur âge. Je ne pratique l’humour qu’involontairement.

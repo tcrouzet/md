@@ -1,7 +1,5 @@
 # Septembre 2015
 
-![Soir](_i/cielsep.webp)
-
 ### Mardi 1<sup>er</sup>, Balaruc
 
 Encore une fois, je refuse de répondre à une journaliste au sujet de la déconnexion. Isa : « Bientôt tu regretteras de ne plus être appellé. » Elle a raison, mais les journalistes qui n’essaient même pas de lire deux pages de *[J’ai débranché](../../page/jai-debranche)* m’insupportent.
@@ -165,6 +163,8 @@ Nous pensons trop haut, avec la prétention d’avoir des choses à dire. Le Web
 Coucher de soleil orange intense, une coloration plus commune en hiver. Étang immobile avec Pyrénées en clôture. Je photographie tout en sachant que ce spectacle se vit et ne se partage pas, comme tant d’autres choses, peut-être pour cette raison que je ne vais plus sur les réseaux sociaux que quand on m’y interpelle. Alors je jette un œil à ma timeline, et aux centaines de « Et moi, et moi ! » Je pêche toujours quelques idées, quelques infos intéressantes sur le travail de mes amis, tout cela noyé dans une médiocrité généralisée, à laquelle mes amis n’échappent pas. Filtrage impossible.
 
 ![Les Pyrénées](_i/pyres.webp) 
+
+![Soir](_i/cielsep.webp)
 
 ### Lundi 22, Balaruc
 

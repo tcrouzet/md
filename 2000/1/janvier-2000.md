@@ -1,7 +1,5 @@
 # Janvier 2000
 
-![](_i/cover-2000-janv.png)
-
 ### Samedi 1<sup>er</sup>, Keremma
 
 Nous avons atteint cette fameuse année 2000 à laquelle tout le monde pensait depuis l’enfance. « En l’an 2000, j’aurais 37 ans », je me disais. Comment écrirons-nous les années dorénavant : 00, 01… ou 0, 1… ou 2000, 2001… Je m’étais habitué au 19 du XX<sup>e</sup> siècle. Certains disent que nous sommes encore dans ce siècle. C’est assez absurde. Quand un enfant naît, il a zéro année, mais il a tout de même commencé sa vie. Ainsi nous sommes entrés dans le XXI<sup>e</sup> siècle, celui des consciences artificielles. Internet remplace la voiture et le télégraphe de la fin du XIX<sup>e</sup>. Pour le reste, rien ne change, du moins dans nos idées.

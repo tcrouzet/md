@@ -1,7 +1,5 @@
 # Février 2016
 
-![Soir](_i/mard2_2_749.webp)
-
 ### Lundi 1<sup>er</sup>, Balaruc
 
 Vouloir convaincre est aussi vain que vouloir séduire. On a le don ou on ne l’a pas. Alors, les choses avancent à leur rythme. Impossible d’accélérer le temps.

@@ -1,7 +1,5 @@
 # Juin 2016
 
-![Agios, Grèce](_i/agios2-1.webp)
-
 ### Dimanche 6, Balaruc
 
 Mise à l’eau du ponton, début de la saison estivale avec pas mal de retard cette année.

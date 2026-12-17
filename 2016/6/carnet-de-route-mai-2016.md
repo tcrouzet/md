@@ -1,7 +1,5 @@
 # Mai 2016
 
-![Tarassac, 28 mai](_i/tarassac.webp)
-
 ### Dimanche 1<sup>er</sup>, Balaruc
 
 J’ai quitté Blois où il faisait froid pour rentrer dans le Midi où nous avons plus froid qu’au plus dur de l’hiver.
@@ -117,5 +115,7 @@ De mieux en mieux. Des auteurs se chroniquent les uns les autres et prétendent 
 ### Samedi 28, Balaruc
 
 Aux commentateurs sur Wattpad, j’ai envie de dire lisez au lieu de poster des commentaires dans le seul but d’attirer de nouveaux followers.
+
+![Tarassac, 28 mai](_i/tarassac.webp)
 
 #carnets #y2016 #2016-6-23-17h34
