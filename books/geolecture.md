@@ -27,4 +27,4 @@ Textes, photos et dessins de Thierry Crouzet.
 
 ![Géolecture](_i/geolectapp2.webp)
 
-#book #y2017 #2017-11-10-20h6
+#books #y2017 #2017-11-10-20h6

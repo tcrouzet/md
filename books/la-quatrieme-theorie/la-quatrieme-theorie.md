@@ -137,4 +137,4 @@ Thriller, Oulipo, SF, Polar, [Twittérature](la-quatrieme-theorie-liens.md), Lib
 * 18/01/2009, Le Monde, [Le SMS crée un nouveau genre littéraire](http://www.lemonde.fr/technologies/article/2009/01/20/le-sms-cree-un-nouveau-genre-litteraire_1142423_651865.html) ([PDF](http://twiller.tcrouzet.com/tc_files/LeMondeTwiller.pdf)), Olivier Zilbertin
 * 09/01/2009, La feuille, [Le Twiller de Thierry Crouzet](http://lafeuille.blog.lemonde.fr/2009/01/09/le-twiller-de-thierry-crouzet/)
 
-#book #y2013 #2013-3-27-9h5
+#books #y2013 #2013-3-27-9h5

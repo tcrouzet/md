@@ -118,4 +118,4 @@ Thierry : J’ai longtemps gagné ma vie en publiant des livres d’informatiqu
 * [Retrouvez le financement participatif qui s'est déroulé du 28/5/2018 au 16/6/2018, récoltant près de 44 000 €](https://www.gameontabletop.com/crowdfunding-118.html)
 * [Tentacules (au sujet de la VO)](https://www.tentacules.net/index.php?id=1165)
 
-#book #y2018 #2018-5-27-8h1
+#books #y2018 #2018-5-27-8h1

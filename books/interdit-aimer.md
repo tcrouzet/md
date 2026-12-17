@@ -21,4 +21,4 @@ eshops:
 
 Je tourne autour des cheminées, l’hiver, l’été, sous la pluie ou la canicule. Pour un coup d’œil, pour une ra-pide esquisse sur un carnet de croquis, je vais où on ne va pas.
 
-#book #y2003 #2003-12-1-14h56
+#books #y2003 #2003-12-1-14h56

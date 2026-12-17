@@ -46,4 +46,4 @@ Freiner. Ralentir sa vie. Écarter l’inutile. Nous avons peut-être tous besoi
 
 [Revue de presse](jai-debranche-presse.md)
 
-#book #y2011 #2012-1-11-13h30
+#books #y2011 #2012-1-11-13h30

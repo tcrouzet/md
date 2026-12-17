@@ -24,4 +24,4 @@ eshops:
 
 incipit: Ces aphorismes, loin d’être contre la démocratie, nous incitent au contraire à la questionner pour mieux la réinventer. Ne pas voter peut être hautement politique, et même la seule attitude raisonnable quand le populisme prend le dessus sur la raison.
 
-#book #y2014 #2014-3-16-9h0
+#books #y2014 #2014-3-16-9h0

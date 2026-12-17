@@ -43,4 +43,4 @@ Comment j’ai découvert le bikepacking. Comment j’ai choisi mon vélo, mon �
 
 ![Sommaire du epub](_i/initiationSom.webp)
 
-#book #y2019 #2019-12-21-12h49
+#books #y2019 #2019-12-21-12h49

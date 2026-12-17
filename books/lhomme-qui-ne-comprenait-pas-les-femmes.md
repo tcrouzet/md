@@ -48,4 +48,4 @@ Bien sûr, c’est faux puisque [je publie tous les mois mon journal sur mon blo
 
 J’y parle de la cinquantaine, de la mort, de l’écriture et bien sûr des femmes. J’ai beaucoup bossé avec Jim. L’écriture a été un jeu. Son regard de scénariste m’a poussé sur des voies inattendues. Sans lui, ce livre aurait été moins drôle, moins cinématographique. Contrairement à la plupart des éditeurs avec qui j’ai travaillé avant, Jim n’a jamais été castrateur. Le texte me revenait avec des idées, des pistes à creuser. Souvent j’éclatais de rire en lisant ses annotations. Je recommence à bosser avec lui quand il veut.
 
-#book #y2019 #2019-3-15-16h33
+#books #y2019 #2019-3-15-16h33

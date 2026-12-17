@@ -57,4 +57,4 @@ Thierry Crouzet est écrivain et auteur de la biographie de Didier Pittet, [*Le 
 
 ![Communiqué de presse Vaincre les épidémies](_i/CPVaincre.webp)
 
-#book #y2020 #2020-9-24-17h30
+#books #y2020 #2020-9-24-17h30

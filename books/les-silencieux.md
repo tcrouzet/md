@@ -29,4 +29,4 @@ Mots clés : #MeeToo #1970s #Thriller #Noir #France #Italie #Suisse #BetaMax
 
 * **Adaptations** L’acheteur ne détient pas les droits d’adaptation (cinématographiques, radiophoniques, BD…).
 
-#page #book #y2021 #2021-12-12-8h36
+#books #y2021 #2021-12-12-8h36

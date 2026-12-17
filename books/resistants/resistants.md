@@ -145,4 +145,4 @@ Didier Pittet des [Hôpitaux Universitaires de Genève](http://www.hug-ge.ch/) m
 
 ![](_i/resistants-planche.webp)
 
-#book #y2016 #2017-4-19-13h36
+#books #y2016 #2017-4-19-13h36

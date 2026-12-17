@@ -58,4 +58,4 @@ Sommaire en forme de chanson…
 
 [Stéphane Gallay en parle mieux que moi](https://alias.erdorin.org/ya-basta-de-thierry-crouzet/)
 
-#book #y2011 #2011-10-9-15h21
+#books #y2011 #2011-10-9-15h21

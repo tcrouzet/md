@@ -24,4 +24,4 @@ Pendant trois jours, en octobre 1974, Georges Perec s’installa place Saint-Sul
 
 ![La vigne](_i/va1_3.webp)
 
-#book #y1992 #1992-6-1-9h18
+#books #y1992 #1992-6-1-9h18

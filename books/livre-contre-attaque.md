@@ -30,4 +30,4 @@ Liens :
 - [DOCX](https://github.com/tcrouzet/TheBookStrikeBack/blob/main/builds/LivreContreAttaque.docx)
 - [TEX](https://github.com/tcrouzet/TheBookStrikeBack/blob/main/builds/LivreContreAttaque.tex)
 
-#book #y2025 #2025-4-23-19h00
+#books #y2025 #2025-4-23-19h00

@@ -61,4 +61,4 @@ Ont collaboré, par ordre d’apparition, Hubert Guillaud, Jeanne Argall, Sam Di
 
 * [goodreads.com](http://www.goodreads.com/book/show/8687595-la-strat-gie-du-cyborg) (français)
 
-#book #y2010 #2010-7-20-8h51
+#books #y2010 #2010-7-20-8h51

@@ -38,4 +38,4 @@ Une parodie des thermes de Balaruc transposées au XVI<sup>e</sup>.
 
 ![Clitoria, planche de couverture](_i/dortoman4em.webp)
 
-#book #y2014 #2014-10-24-11h27
+#books #y2014 #2014-10-24-11h27

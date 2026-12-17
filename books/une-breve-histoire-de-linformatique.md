@@ -23,4 +23,4 @@ L’informatique rythme directement ou indirectement nos vies, c’est notre tem
 
 J'avais le projets d'écrire une centaines de petites histoires qui ensemble auraient raconté l'histoire de notre époque. Je n'en ai écrit que 16.
 
-#book #y2011 #2011-3-31-11h7
+#books #y2011 #2011-3-31-11h7
