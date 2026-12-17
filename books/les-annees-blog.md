@@ -3,21 +3,20 @@ date: 2017-12-12
 genre: journal
 editor: autopublication
 baseline: Fac-similé du blog
-
-prix: 13.0
+prix: 13
 shops:
- - https://www.amazon.fr/dp/1981598855/
- - https://www.amazon.fr/dp/1981626751/
- - https://www.amazon.fr/dp/1981611398/
- - https://www.amazon.fr/dp/1981600078/
- - https://www.amazon.fr/dp/1981663002/
- - https://www.amazon.fr/dp/198166422X/
- - https://www.amazon.fr/dp/1981667695/
- - https://www.amazon.fr/dp/1981666583/
- - https://www.amazon.fr/dp/1981667822/
- - https://www.amazon.fr/dp/1981664793/
- - https://www.amazon.fr/dp/1981667563/
- - https://www.amazon.fr/dp/1983480592/
+  - https://www.amazon.fr/dp/1981598855/
+  - https://www.amazon.fr/dp/1981626751/
+  - https://www.amazon.fr/dp/1981611398/
+  - https://www.amazon.fr/dp/1981600078/
+  - https://www.amazon.fr/dp/1981663002/
+  - https://www.amazon.fr/dp/198166422X/
+  - https://www.amazon.fr/dp/1981667695/
+  - https://www.amazon.fr/dp/1981666583/
+  - https://www.amazon.fr/dp/1981667822/
+  - https://www.amazon.fr/dp/1981664793/
+  - https://www.amazon.fr/dp/1981667563/
+  - https://www.amazon.fr/dp/1983480592/
 ---
 
 # Les années blog
@@ -30,4 +29,4 @@ shops:
 
 ![Version papier](_i/versionpapier.webp)
 
-#book #y2011 #2011-3-27-10h46
+#page #y2011 #2011-3-27-10h46
