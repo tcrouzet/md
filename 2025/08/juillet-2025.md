@@ -1,7 +1,5 @@
 # Juillet 2025
 
-![Mont Saint-Michel](_i/2025-07-14-080857.webp)
-
 ### Mardi 1<sup>er</sup>, Balaruc
 
 David Camus se fait bousculer par les rétrogrades qui hantent Mastodon, au prétexte que [je le passe au crible de ma machine à interviewer](https://tcrouzet.com/2025/07/10/davis-camus/). Je lui réponds : « La plupart des gens ferment les yeux sur ce qui nous arrive. Le contraire de ce que faisait ton grand-père. Ce n’est pas en fermant les yeux qu’on sauvera notre peau. C’est comme face à la maladie, si tu la nies, elle te bouffe (tu es bien placé pour le savoir, moi aussi avec Isa et son cancer). »

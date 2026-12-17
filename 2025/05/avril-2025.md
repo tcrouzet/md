@@ -1,7 +1,5 @@
 # Avril 2025
 
-![Voiliers](_i/2025-04-11-101927-lamaison.webp)
-
 ### Mardi 1<sup>er</sup>, Balaruc
 
 La société définit les règles du succès, mais nous ne sommes jamais heureux quand nous nous conformons à ces règles, parce qu’elles ne sont pas les nôtres. J’ai vite compris que je ne réussirais dans la vie selon mes propres critères qu’en disposant de temps pour moi. J’ai tout fait pour avoir du temps, dès mes premières années de salarié, qui furent aussi les dernières. Parce que je voulais écrire, j’avais besoin de temps. Avoir du temps était devenu mon Graal.
