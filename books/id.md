@@ -45,4 +45,4 @@ Je prends conscience que j’ai écrit une sorte de roman, surtout après avoir 
 
 * 19/7/2010 [Christophe Grossi](http://blog.epagine.fr/index.php/2010/07/2-auteurs-publie-net-pierre-menard-et-thierry-crouzet-portraitextraits/)
 
-#books #y2010 #2010-4-22-9h28
+#book #y2010 #2010-4-22-9h28

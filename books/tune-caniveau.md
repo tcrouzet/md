@@ -117,4 +117,4 @@ Suivi de nouvelles et esquisses…
 
 - [Stéphane Laborde](http://www.creationmonetaire.info/2010/12/la-tune-dans-le-caniveau.html) (15/12/2010)
 
-#books #y2010 #2010-10-12-11h31
+#book #y2010 #2010-10-12-11h31

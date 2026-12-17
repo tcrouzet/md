@@ -88,4 +88,4 @@ C'est un « roman de science-fiction dans le passé », tant Ératosthène m�
 12. 14/8/2014, AcuaLitté, [Eratosthène : Du texte sur rouleau unique aux droits numériques](https://www.actualitte.com/societe/eratosthene-du-texte-sur-rouleau-unique-aux-droits-numeriques-51974.htm), Nicolas Gary.
 13. 8/8/2014, Feedbook, [Ératosthène de Thierry Crouzet](http://blog.feedbooks.com/fr/2014/08/08/eratosthene-de-thierry-crouzet/), Bernard Strainchamps.
 
-#books #y2007 #2014-8-28-8h50
+#book #y2007 #2014-8-28-8h50

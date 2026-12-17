@@ -25,4 +25,4 @@ En quelques années, le revenu de base est passé de l’utopie farfelue au poli
 
 ![Mon revenu de base Papier: 11,99€\neBook: 4,99€](_i/mrdb-planche.webp)
 
-#books #y2016 #2016-8-28-10h36
+#book #y2016 #2016-8-28-10h36

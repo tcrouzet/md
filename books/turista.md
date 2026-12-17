@@ -25,4 +25,4 @@ Un homme accompagne une inconnue dans un pays inconnu dans le seul but d’écri
 
 Roman auto-fictif écrit en 1999 à partir des notes prises durant un séjour de trois semaines au Mexique. Tout est vrai, ou presque.
 
-#books #y1999 #1999-12-1-7h43
+#book #y1999 #1999-12-1-7h43

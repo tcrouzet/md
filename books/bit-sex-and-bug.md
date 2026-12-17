@@ -15,4 +15,4 @@ baseline: Un thriller scientifique dans le monde du virus HIV
 
 Avez-vous déjà eu peur du Sida ? Avez-vous songé que le virus HIV pouvait vous assassiner ? Pour Michel, il est trop tard. Julien entend le venger. Il poursuivra le tueur jusqu’au bout du monde.
 
-#books #y2004 #2004-3-1-19h18
+#book #y2004 #2004-3-1-19h18

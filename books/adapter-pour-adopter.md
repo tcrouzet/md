@@ -28,4 +28,4 @@ Mais il subsiste des réticences, des incompréhensions, des idées fausses. À 
 
 Quand nous adaptons, nous nous sentons investis, concernés, impliqués. Rien de plus important avec l’hygiène des mains, qui nous protège et protège les autres.
 
-#books #y2021 #2021-9-10-8h36
+#book #y2021 #2021-9-10-8h36

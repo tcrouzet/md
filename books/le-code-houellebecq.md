@@ -37,4 +37,4 @@ Dans sa quête du prix Goncourt, un éditeur ambitieux fait appel à une IA pour
 
 ![Zola, portrait officiel](_i/20231110-2.png)
 
-#books #y2024 #2024-2-14-14h24
+#book #y2024 #2024-2-14-14h24

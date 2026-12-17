@@ -19,4 +19,4 @@ eshops:
 
 Une île méditerranéenne durant la morte saison. Sept personnages se succèdent comme les notes dans une partition de musique sérielle.
 
-#books #y1993 #1993-11-01-8h54
+#book #y1993 #1993-11-01-8h54

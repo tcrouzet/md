@@ -122,4 +122,4 @@ La lutte contre les infections liées aux soins, particulièrement l’hygiè
 
 ![](_i/sponsors3.png)
 
-#books #y2013 #2014-5-2-23h3
+#book #y2013 #2014-5-2-23h3

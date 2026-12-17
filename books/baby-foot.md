@@ -38,4 +38,4 @@ Un carnet de voyage à la découverte de la province de Matera : par un regard 
 
 ![Baby foot](_i/baby-planche.webp)
 
-#books #y2012 #2012-2-28-9h52
+#book #y2012 #2012-2-28-9h52

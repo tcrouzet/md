@@ -25,4 +25,4 @@ Le cinquième pouvoir va à l’encontre de ces idées reçues : grâce à Inte
 
 Pour la première fois, des hommes politiques ont accepté de donner leur avis sur le sujet. Le premier essai sur un phénomène nouveau et important.
 
-#books #y2006 #2006-12-21-15h38
+#book #y2006 #2006-12-21-15h38

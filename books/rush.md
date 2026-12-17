@@ -44,4 +44,4 @@ Entre journal intime d’un écrivain et quête onirique d’un mode de vie rév
 
 ![Rush encart](_i/rush-promo.webp)
 
-#books #y2025 #2025-10-2-19h00
+#book #y2025 #2025-10-2-19h00

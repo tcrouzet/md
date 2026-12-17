@@ -43,4 +43,4 @@ Troisième tome de *La trilogie des connecteurs* après *Le peuple des connecteu
 
 ![Planche](_i/alternative-planche.webp)
 
-#books #y2010 #2010-1-11-20h33
+#book #y2010 #2010-1-11-20h33
