@@ -1,6 +1,6 @@
 # Décembre 2020
 
-### Mardi 1er, Balaruc
+### Mardi 1<sup>er</sup>, Balaruc
 
 Enlisé dans *Le geste qui sauve 2* jusqu’à l’horreur. Envie de tout planter, de ne plus jamais écrire sur la santé, de revenir à mes amours littéraires, à un récit intime et discret, pour me faire du bien plutôt que d’essayer de faire passer des messages sanitaires qui ne touchent que les gens déjà convaincus.
 

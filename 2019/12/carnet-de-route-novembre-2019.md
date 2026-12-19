@@ -1,6 +1,6 @@
 # Novembre 2019
 
-### Vendredi 1er, Sète
+### Vendredi 1<sup>er</sup>, Sète
 
 ![Sète](_i/IMG_6792.webp)
 

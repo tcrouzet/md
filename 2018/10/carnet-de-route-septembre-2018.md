@@ -1,6 +1,6 @@
 # Septembre 2018
 
-### Samedi 1er, Weston
+### Samedi 1<sup>er</sup>, Weston
 
 Première sortie Gravel sur la *levee* (la digue) qui limite les Everglades. Possibilité de rouler durant des heures, tout droit, sans rien de spécial à voir à part quelques volatiles et quelques pêcheurs à la ligne, certains perchés sur des bateaux à fond plat.
 

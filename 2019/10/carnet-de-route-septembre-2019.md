@@ -1,6 +1,6 @@
 # Septembre 2019
 
-### Dimanche 1er, Balaruc
+### Dimanche 1<sup>er</sup>, Balaruc
 
 ![De ma chambre](_i/IMG_6303.webp)
 

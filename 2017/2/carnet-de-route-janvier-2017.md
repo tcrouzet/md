@@ -1,6 +1,6 @@
 # Janvier 2017
 
-### Lundi 1er, Monts sur Guesnes
+### Lundi 1<sup>er</sup>, Monts sur Guesnes
 
 ![](_i/20170101_1.webp)
 

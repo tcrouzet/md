@@ -1,6 +1,6 @@
 # Juillet 2016
 
-### Vendredi 1er, Agios Nikolaos, Messinia
+### Vendredi 1<sup>er</sup>, Agios Nikolaos, Messinia
 
 Un journaliste de la chose Internet, par principe observateur, se permet de critiquer les sentiments éprouvés par les acteurs d’Internet. Ça m’amuse cette incapacité à prendre conscience des limites de sa propre position (je ne suis pas immunisé à ce trouble).
 

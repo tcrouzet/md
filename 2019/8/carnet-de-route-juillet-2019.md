@@ -1,6 +1,6 @@
 # Juillet 2019
 
-### Lundi 1er, Balaruc
+### Lundi 1<sup>er</sup>, Balaruc
 
 Un copain libraire m’écrit au sujet de *[Mon père, ce tueur](../../page/mon-pere-ce-tueur)* : « C’est très fort, parfois très dur, et c’est aussi touchant. C’est sincère, bien mené et bien écrit, ce qui ne gâche rien ! »
 

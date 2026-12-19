@@ -1,6 +1,6 @@
 # Juin 2020
 
-### Lundi 1er, Balaruc
+### Lundi 1<sup>er</sup>, Balaruc
 
 ![À vélo](_i/IMG_1117.webp)
 

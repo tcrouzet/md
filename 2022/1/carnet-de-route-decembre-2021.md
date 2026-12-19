@@ -280,8 +280,4 @@ J’aurais voulu inventer un truc aussi décisif que l’arc, un truc comme les 
 
 ![Matin](_i/IMG_5018.webp)
 
-### Vendredi 31, Balaruc
-
-![Mon année à vélo](_i/IMG_5183.webp)
-
 #carnets #y2022 #2022-1-3-12h12

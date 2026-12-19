@@ -1,6 +1,6 @@
 # Décembre 2018
 
-### Samedi 1er, Weston
+### Samedi 1<sup>er</sup>, Weston
 
 Je relis et relis [mon journal de novembre](../../2018/12/carnet-de-route-novembre-2018.md), et le coupe et le recoupe, je pourrais le réduire jusqu’à ce qu’il n’en reste rien.
 

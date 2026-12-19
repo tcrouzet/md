@@ -1,6 +1,6 @@
 # Février 2019
 
-### Vendredi 1er, Weston
+### Vendredi 1<sup>er</sup>, Weston
 
 Demain, je serai en train de pédaler dans la forêt d’Ocala et j’apprends que l’[US Navy y lâchera quelques bombes pour s’entraîner](https://www.wesh.com/article/bombs-on-ocala-national-forest-this-weekend/26110575).
 

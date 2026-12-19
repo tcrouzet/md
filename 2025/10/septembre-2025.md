@@ -2,7 +2,7 @@
 
 ### Lundi 1<sup>er</sup>, Balaruc
 
-Claude Ecken m’envoie l’extrait d’une lettre de Raymond Chandler à Charles Morton, du 12 décembre 1945 : « La seule fiction qui compte, n’importe quand, à n’importe quelle époque, est celle qui produit de la magie avec des mots. [\…] L’art de la fiction, parti de rien il y a 300 ans à peine, est devenu une synthèse artificielle [\…] qui a atteint une perfection mécanique. [\…] Aujourd’hui, tout ce foutu business pourrait aussi bien être produit par une machine, ce qui ne saurait tarder. »
+Claude Ecken m’envoie l’extrait d’une lettre de Raymond Chandler à Charles Morton, du 12 décembre 1945 : « La seule fiction qui compte, n’importe quand, à n’importe quelle époque, est celle qui produit de la magie avec des mots. \[…] L’art de la fiction, parti de rien il y a 300 ans à peine, est devenu une synthèse artificielle \[…] qui a atteint une perfection mécanique. \[…] Aujourd’hui, tout ce foutu business pourrait aussi bien être produit par une machine, ce qui ne saurait tarder. »
 
 ![Soir](_i/2025-09-01-202029-lamaison.webp)
 

@@ -1,12 +1,13 @@
 # Janvier 2021
 
-![31, la maison](_i/IMG_7380.webp)
-
-### Vendredi 1er, Balaruc
+### Vendredi 1<sup>er</sup>, Balaruc
 
 Mon exigence m’épuise et épuise les autres, au point de les détourner de moi. Je ne suis pas un mec plaisant, mais un mec exigeant. Je ne vais pas prendre la résolution d’être plus plaisant, car moins exigeant, je renoncerais à vivre. Alors mon exigence entraîne une forme de solitude, au fur et à mesure que les amis exigeants renoncent à leurs exigences de jeunesse. Je ne suis peut-être qu’un masochiste. Car à quoi bon être exigeant que pour soi-même ? J’ai toujours l’espoir que mon exigence en rencontre d’autres. J’ai de l’exigence en réserve pour l’humanité entière. Je crois trop en elle pour être un dilettante. Je lui voue un culte qu’elle ne me rend pas. Un peu comme les croyants qui s’épuisent en prières auxquelles leur dieu ne répond pas. Mais l’humanité existe, nuance non négligeable. Il suffit de deux ou trois sourires pour qu’elle se manifeste à moi.
+
 ![Frontigan](_i/IMG_6625.webp)
+
 ![Frontigan](_i/IMG_6636.webp)
+
 ![La mer](_i/IMG_6639.webp)
 
 ### Samedi 2, Balaruc
@@ -22,6 +23,7 @@ Plus je vieillis, mieux j’accepte la mort, parce que je vois de plus en plus d
 Un lecteur d’*Ératosthène* [republie une critique vieille de presque sept ans](https://post-tenebras-lire.net/eratosthene-de-thierry-crouzet/), une des rares critiques du texte qui m’a demandé le plus de travail, que j’ai voulu comme mon grand œuvre et qui a été aussi vite oublié qu’Ératosthène lui-même.
 
 ![Thau](_i/IMG_6696.webp)
+
 ![À vélo](_i/IMG_6702.webp)
 
 ### Mardi 5, Balaruc
@@ -75,7 +77,9 @@ Laffont renonce à sortir le *Geste qui sauve 2*, parce que *Vaincre les épidé
 Des nuages bas courent poussés par un mistral d’altitude vidé de force à la surface de l’étang, sous les ventres cuivrés de Zeppelins, eux-mêmes figés sous une immensité déjà plombée de nuit, alors qu’à l’horizon trônent l’escalier violet des Pyrénées, qui éclabousse l’eau de flaques noires et roses. Aucune photo ne peut fixer cette merveille qui joue avec nos sens et notre regard.
 
 ![Soir](_i/IMG_6800.webp)
+
 ![Soir](_i/IMG_6824.webp)
+
 ![Soir](_i/IMG_6847.webp)
 
 ### Vendredi 15, Balaruc
@@ -87,6 +91,7 @@ Le plus pathétique mon amie use d’outils de soumis pour exprimer sa volonté 
 Mon amie après avoir juré que personne ne se ferait vacciner, constate avec effroi que tout le monde veut se faire vacciner, et elle-même le fera, et elle aura raison d’avoir eu tort.
 
 ![À vélo](_i/IMG_6853.webp)
+
 ![À vélo](_i/IMG_6857.webp)
 
 ### Samedi 16, Balaruc
@@ -112,7 +117,9 @@ Je continue d’écrire [mon autobiographie littéraire](#en-vie) et prends cons
 ### Jeudi 21, Balaruc
 
 ![Sète](_i/IMG_6909.webp)
+
 ![Sète](_i/IMG_6925.webp)
+
 ![À vélo](_i/IMG_6965.webp)
 
 ### Vendredi 22, Balaruc
@@ -160,9 +167,13 @@ Les médias sont les premiers à pâtir de cette croissance de la complexité pa
 Il n’y a jamais eu de repère dans le monde que pour les croyants, les athées s’inventent des repères qui ne valent que pour eux. C’est difficile, un combat de tous les jours, avec parfois de grands découragements, mais aussi de grandes joies. Les croyants pensent que la réalité transcendante leur préexiste, les athées la construisent, donc dans tous les cas la transcendance existe, sans avoir la même ontologie pour les uns et les autres. Je vais dans la nature pour y rencontrer le génie humain qui a dessiné nos paysages. J’y vais pour me sentir libre, pour éprouver la matérialité du monde et de ma chair. J’y vais pour fuir la complexité qui parfois est insupportable. J’y vais pour me recueillir dans la simplicité, me recharger et mieux affronter la complexité.
 
 ![Pyrénées](_i/IMG_7151.webp)
+
 ![Salines](_i/IMG_7160.webp)
+
 ![Japonisant](_i/IMG_7201.webp)
+
 ![Abstraction](_i/IMG_7212.webp)
+
 ![Abstraction](_i/IMG_7215.webp)
 
 ### Mercredi 27, Balaruc
@@ -178,8 +189,11 @@ Nous mangeons un Sandwich à Bize, au bord de la Cesse, avant de sauter plus au 
 Je ressens avec force ce signal du changement de saison, toujours précocement annoncé dans le Midi. Il induit en moi un renouveau sylvestre, provoque un élan vers la nature, me donnant l’envie de cabrioler dans l’herbe pour m’en absorber la sève humide… et me mettre à éternuer et à moucher tous les matins durant deux plombes.
 
 ![À vélo](_i/IMG_7270-3.webp)
+
 ![À vélo](_i/IMG_7288-1.webp)
+
 ![Canal du Midi](_i/IMG_7305-2.webp)
+
 ![Capestang](_i/IMG_7320-1.webp)
 
 ### Samedi 30, Balaruc
@@ -211,5 +225,7 @@ Si j’avais eu le choix entre écrire une seule œuvre inoubliable ou mener ma 
 Si je dois laisser quelque chose, c’est ma vie, ce que j’ai appris au fil des années.
 
 ![Matin](_i/IMG_7365.webp)
+
+![31, la maison](_i/IMG_7380.webp)
 
 #carnets #y2021 #2021-2-6-13h33

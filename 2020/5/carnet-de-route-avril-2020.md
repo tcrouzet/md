@@ -1,6 +1,6 @@
 # Avril 2020
 
-### Mercredi 1er, Balaruc
+### Mercredi 1<sup>er</sup>, Balaruc
 
 Temps gris, froid, humide. Pas le courage de faire mes 20 km à vélo dans ce maudit cercle de 1 km autorisé. Je marche avec Isa. Mal au dos à rester trop assis, de vieilles pathologies se réveillent d’habitude chassées par le sport intensif.
 
