@@ -1,6 +1,6 @@
 # Juin 2017
 
-### Jeudi 1er, Paris
+### Jeudi 1<sup>er</sup>, Paris
 
 J’ai commencé la journée par *[Europe 1](../../page/resistants)*, puis j’ai enchaîné avec les amis… et, peu à peu, ils éveillent des envies, parce que la ville avec son agitation impose d’exister ou de succomber. Y venir, y charger des désirs et s’enfuir.
 

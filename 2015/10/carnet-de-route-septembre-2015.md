@@ -86,7 +86,7 @@ Je rentre le soir de Montpellier après avoir dîné avec des amis auteurs. J’
 
 ### Vendredi 11, Balaruc
 
-Le hasard détermine notre position par rapport à la modernité littéraire. Avec *[1 minute](../../page/une-minute)*, je me suis lancé dans un projet expérimental sur le Web, avec toutes les possibilités formelles inhérentes (je ne pense pas au multimédia d’une banalité affligeante, mais à l’interaction lecteur, au Send, à l’open source…). Si demain un éditeur me propose un contrat à la condition que je cesse l’expérimentation, qu’est-ce que je ferai ? Je pense tenir bon, sans certitudes. Si une telle proposition avait surgi tôt dans le projet, j’aurais craqué plus facilement. Tout ça pour dire qu’on peut être le défenseur de la modernité et la trahir facilement.
+Le hasard détermine notre position par rapport à la modernité littéraire. Avec *[One minute](https://tcrouzet.com/books/une-minute/)*, je me suis lancé dans un projet expérimental sur le Web, avec toutes les possibilités formelles inhérentes (je ne pense pas au multimédia, mais à l’interaction lecteur, au Send, à l’open source…). Si un éditeur me propose un contrat à la condition que je cesse l’expérimentation, qu’est-ce que je ferai ? Je pense tenir bon, sans certitudes. Si une proposition avait surgi tôt dans le projet, j’aurais peut-être craqué. Tout ça pour dire qu’on peut défendre la modernité et la trahir à la moindre occasion.
 
 ---
 

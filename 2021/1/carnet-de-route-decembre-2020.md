@@ -180,6 +180,4 @@ Sortie VTT avec les copains, lumière éblouissante, grand vent, et encore de be
 
 ![Pyrénées](_i/P1110274.webp)
 
-![Une année à vélo](_i/strava2020b.webp)
-
 #carnets #y2021 #2021-1-2-9h17

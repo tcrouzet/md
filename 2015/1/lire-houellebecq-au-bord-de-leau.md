@@ -10,7 +10,7 @@ J’ai commencé *Soumission*, non à cause de l’actualité mais parce que je 
 
 À ce sujet, ses premières pages sonnent comme un manifeste littéraire :
 
-> Seule la littérature peut vous permettre d’entrer en contact avec l’esprit d’un mort, de manière plus directe, plus complète et plus profonde que ne le ferait même la conversation avec un ami – aussi profonde, aussi durable que soit une amitié, jamais on ne se livre, dans une conversation, aussi complètement qu’on ne le fait devant une feuille vide, s’adressant à un destinataire inconnu.
+>Seule la littérature peut vous permettre d’entrer en contact avec l’esprit d’un mort, de manière plus directe, plus complète et plus profonde que ne le ferait même la conversation avec un ami – aussi profonde, aussi durable que soit une amitié, jamais on ne se livre, dans une conversation, aussi complètement qu’on ne le fait devant une feuille vide, s’adressant à un destinataire inconnu.
 
 Où es-tu Michel ? Tu me fatigues avec tes histoires de cul déjà écrites cent fois par toi. Tu sais faire, ça amuse autant que ça lasse très vite. Et je n’en suis même pas encore arrivé au moment de ton roman où tu pourrais être scabreux. Mais, j’avoue, j’aime ton annonce de vouloir provoquer jusqu’à la nausée dont Sartre a parlé sans la provoquer (tous les moyens sont-ils bons, non, certains sont vils et médiocres).
 
@@ -39,7 +39,5 @@ Mon drame est plus ordinaire. J’ai besoin des autres. Si quelqu’un me rejoig
 Houellebecq, c’est un auteur du XXe. Il ne sort pas du cynisme. C’est un conservateur. Il gratte les vieux thèmes : sexe, racisme et Rock ’n’ roll. Tous les rêves de conscience collective, de transversalité, de coopération l’indiffèrent. C’est une sorte de rétroviseur. Quels auteurs tournés vers l’avenir attirent l’attention ? On se souviendra peut-être d’eux plus tard, parce qu’ils auront parlé à leurs successeurs. En attendant, ils doivent se contenter de jouir de leur improbable lucidité.
 
 [caption id="attachment\_38768" align="aligncenter" width="600"]![Un bel endroit pour écrire en hiver.](_i/phare.webp) Un bel endroit pour écrire en hiver.[/caption]
-
-
 
 #vagabondage #y2015 #2015-1-8-18h22
