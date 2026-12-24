@@ -21,6 +21,6 @@ slider: "1"
 
 J’ai écrit [*Mon père, ce tueur*](/books/mon-pere-ce-tueur/) pour me donner le courage d’ouvrir la lettre posthume de mon père, mais je ne l’ai pas ouverte. Je me croyais guéri de sa violence, je ne l’étais pas. J’ai rangé la lettre avec ses autres documents. Parfois, je la regardais de loin, sans la décacheter, du moins jusqu’au dernier samedi de septembre 2019, cinq ans après la mort de mon père, un mois après la sortie du livre en librairie.
 
-*Le roman de mon père* est vendu [50 € sur Amazon](https://www.amazon.fr/dp/B0HVKVD4CH) pour en limiter la diffusion aux abonnés payant de [mon Substack](https://tcrouzet.substack.com/). Si vous souscrivez un abonnement d’un an, vous pourrez choisir de recevoir le livre, tout en bénéficiant de contenus à diffusion restraintes. Je préfère que vous choisissiez cette seconde méthode, plutôt que de passer par Amazon.
+*Le roman de mon père* est vendu [50 € sur Amazon](https://www.amazon.fr/dp/B0HVKVD4CH) pour en limiter la diffusion aux abonnés payants de [mon Substack](https://tcrouzet.substack.com/). Si vous souscrivez un abonnement d’un an, vous pourrez choisir de recevoir le livre, tout en bénéficiant de contenus à diffusion restrainte. Je préfère que vous choisissiez cette seconde méthode, plutôt que de passer par Amazon.
 
 #book #y2026 #2026-12-24-20h00
