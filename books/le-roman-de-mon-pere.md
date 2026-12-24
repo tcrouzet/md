@@ -1,11 +1,11 @@
 ---
-baseline: Ni femme ni homme, ni toi ni moi, ils bousculent le monde binaire
+baseline: Quand la réalité contamine la fiction
 date: 2026-12-10
 genre: roman
-isbn: 9782959039263
+isbn: 9798150859524
 isbne:
 editor: Autoédition
-exergue: Quand la réalité contamine la fiction
+exergue: J'ouvre enfin la lettre de mon père
 lire:
 prix: 50
 eprix:
