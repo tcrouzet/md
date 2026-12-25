@@ -1,5 +1,5 @@
 ---
-baseline: Quand la réalité contamine la fiction
+baseline: Quand la fiction contamine la réalité (ou le contraire)
 date: 2026-12-10
 genre: roman
 isbn: 9798150859524
