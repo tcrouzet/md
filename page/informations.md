@@ -274,6 +274,8 @@ Avril, je reprends *La Zone* pour en faire *L’expérience humaine*.
 
 Juillet, premier jet de *L’expérience humaine*, [version interactive de *One Minute*](https://tcrouzet.github.io/OneMinute/), republication web de mes [géolectures](https://tcrouzet.github.io/geolecture/).
 
+Décembre, je finalise et autopublie [*Le roman de mon père*](/books/le-roman-de-mon-pere/).
+
 ### Interviews
 
 2026 - [Atlantico](https://atlantico.fr/article/decryptage/panique-morale-saint-germain-des-pres-affaire-thelyson-orelien-mettre-lumiere-verite-cruelle-avenir-imposture-litteraire-alexandre-gefen-thierry-crouzet-jean-sebastien-ferjou)
