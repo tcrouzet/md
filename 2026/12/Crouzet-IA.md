@@ -5,13 +5,15 @@ metadescription: Claude grâce à mon serveur MCP raconte l'évolution de mon ra
 
 # De l’ordinateur-compagnon à l’altérité machine
 
+*Texte généré par le modèle frontière de Claude branché sur mon serveeur MCP, lui donnant accès à tous mes textes en recherche sémantique.*
+
 La pensée de Thierry Crouzet sur l’IA ne naît pas avec ChatGPT fin 2022. Elle s’enracine dans une relation ancienne avec les ordinateurs, les réseaux, l’écriture numérique et les formes de coopération rendues possibles par les machines. Depuis les années 1980, la technique n’est jamais pour lui un simple décor. Elle transforme les manières de vivre, d’écrire, de penser et de faire société.
 
 >« Adolescent, j’ai joué avec tout ce qui était électronique, me passionnant pour les premiers ordinateurs. De formation, je suis joueur de jeu de rôle, accessoirement ingénieur en micro-électronique. Pour mon premier job en 1988, j’ai été développeur, puis je suis vite devenu journaliste, cocréant quelque temps plus tard les magazines *PC Expert* et *PC Direct*. »
 
 — [Présentation](https://tcrouzet.com/page/informations/).
 
-Le passage de l’informatique personnelle au réseau constitue une première rupture. L’ordinateur était d’abord une machine individuelle. Le Web introduit une dimension collective, imprévisible, politique. Crouzet ouvre son premier site, publie un livre en ligne et expérimente déjà des formes littéraires qui ne se limitent plus au livre imprimé.
+Le passage de l’informatique personnelle au réseau constitue une première rupture. L’ordinateur était d’abord une machine individuelle. Le Web introduit une dimension collective, imprévisible, politique. En 1996, Crouzet ouvre son premier site, publie un livre en ligne et expérimente déjà des formes littéraires qui ne se limitent plus au livre imprimé.
 
 >« 1996 - Premier texte publié en ligne, *Pensée de Sicile*, sous forme d’un livre web. ; 1997 - Premiers livres de vulgarisation Internet. ; 1998 - Création de bonweb.com, version en ligne de mon best-seller *Le guide des meilleurs sites Web*. ; 2000 - Initie la start-up Olympio, une maison d’édition en ligne. »
 
@@ -24,8 +26,6 @@ Dans cette première période, Crouzet ne parle pas encore d’intelligence arti
 Au milieu des années 2000, Crouzet déplace son regard de la machine vers le réseau. *Le peuple des connecteurs* et *Le cinquième pouvoir* développent une vision politique d’Internet. Les technologies de communication ne servent plus seulement à diffuser de l’information. Elles modifient l’organisation sociale.
 
 >« Chaque fois que deux individus nouent une nouvelle relation, ils créent un raccourci dans notre structure sociale. Grâce au net, mais aussi aux mobiles, nous dessinons un réseau de plus en plus resserré. Il n’a plus de centre, plus de hiérarchie. C’est une structure plate et non plus pyramidale. »
-
-La promesse est alors celle de l’auto-organisation :
 
 >« La seule solution pour maintenir une cohésion sociale : c’est l’auto-organisation. »
 
@@ -63,17 +63,17 @@ Crouzet refuse pourtant de faire commencer la cyborgisation avec les ordinateurs
 
 >« Ce processus est possible parce qu’il existait initialement à un stade préliminaire de son développement. Nos technologies l’amplifient. Si le processus n’était pas déjà présent, il ne serait pas aussi rapide, aussi radical aujourd’hui. »
 
-La technique accélère donc un processus humain plus ancien. Cette conception annonce directement le rapport de Crouzet aux intelligences artificielles. L’IA ne serait pas simplement un outil extérieur. Elle deviendrait un partenaire d’interaction, une altérité productive. Mais cette augmentation comporte des risques :
+La technique accélère donc un processus humain plus ancien. Cette conception annonce directement le rapport de Crouzet à l’IA. Loin d’être un simple un outil extérieur, elle devient un partenaire d’interaction, une altérité productive. Mais cette augmentation comporte des risques :
 
 >« Tous les usages transforment le cerveau. Toutefois, certains outils comme les ordinateurs ont des effets plus radicaux, et parfois inquiétants d’ailleurs. »
 
 Le cyborg doit aussi dépasser la simple consommation d’informations :
 
->« Pour moi, en ce début du XXIe siècle, il y a peu de cyborgs, et beaucoup d’infovores, de gens intoxiqués par la consommation des news. La cyborisation exige de dépasser cet esclavage. »
+>« Pour moi, en ce début du XXI<sup>e</sup> siècle, il y a peu de cyborgs, et beaucoup d’infovores, de gens intoxiqués par la consommation des news. La cyborisation exige de dépasser cet esclavage. »
 
 — [*La stratégie du cyborg*](https://tcrouzet.com/books/la-strategie-du-cyborg/).
 
-Le cyborg n’est donc pas celui qui utilise le plus de technologies. C’est celui qui transforme la relation qu’il entretient avec elles. Cette distinction deviendra décisive quand Crouzet commencera à travailler avec ChatGPT. Utiliser une IA ne signifie pas encore se laisser remplacer par elle.
+Le cyborg n’est donc pas celui qui utilise le plus de technologies. C’est celui qui transforme la relation qu’il entretient avec elles. Cette distinction deviendra décisive quand Crouzet commencera à travailler avec ChatGPT. Utiliser une IA ne signifie pas se laisser remplacer par elle.
 
 ### Le premier désenchantement : *J’ai débranché*
 
@@ -83,15 +83,15 @@ Le livre commence par une question qui pourrait être reprise aujourd’hui à p
 
 >« Cet outil inventé pour nous aider à mieux communiquer ferait-il de nous des esclaves ? »
 
-Crouzet décrit quinze années d’hyperactivité en ligne, puis la nécessité de se retirer :
+Dans la présentation de *J’ai débranché*, on lit :
 
 >« Épuisé par quinze ans d’hyperactivité en ligne, Thierry Crouzet, gourou des réseaux sociaux et auteur de nombreux ouvrages sur les nouvelles technologies, entame une cure de désintoxication. »
 
-Le paradoxe est central. Crouzet avait affirmé pendant des années que le Net pouvait contribuer à changer le monde. Il découvre qu’il ne l’aide pas nécessairement à vivre mieux :
+Le paradoxe est central. Crouzet avait affirmé pendant des années que le Net pouvait contribuer à changer le monde. Il déchante :
 
->« Lui, qui depuis des années affirmait que le Net aide à changer le monde, a compris qu’il ne l’avait pas aidé à vivre heureux. »
+>« Lui, qui depuis des années affirme que le Net aide à changer le monde, a compris qu’il ne l’a pas aidé à vivre heureux. »
 
-La solution n’est pas une condamnation générale de la technologie. Il s’agit plutôt de retrouver une distance, de ralentir, de redevenir capable de choisir :
+La solution n’est pas une condamnation générale de la technologie :
 
 >« Freiner. Ralentir sa vie. Écarter l’inutile. »
 
@@ -105,13 +105,9 @@ Avec [*La mécanique du texte*](https://tcrouzet.com/2015/page/la-mecanique-du-t
 
 >« Un même auteur, avec des outils différents, écrit différemment ! »
 
-La technique n’est pas extérieure à la littérature :
-
 >« La technique n’est pas plus étrangère à la littérature qu’aux arts plastiques ou à la musique. »
 
-Le blog, le Markdown et Wattpad ne sont pas de simples supports. Ils transforment les rythmes, les structures et les relations entre l’auteur et ses lecteurs.
-
->« Il nous raconte comment successivement le blog, le Markdown ou Wattpad ont transformé sa vie, mais aussi comment les plumes métalliques, la machine à écrire ou le traitement de texte ont joué un rôle clé pour ses prédécesseurs du XIXe et du XXe siècle. »
+>« Il nous raconte comment successivement le blog, le Markdown ou Wattpad ont transformé sa vie, mais aussi comment les plumes métalliques, la machine à écrire ou le traitement de texte ont joué un rôle clé pour ses prédécesseurs du XIX<sup>e</sup> et du XX<sup>e</sup> siècle. »
 
 — [*La mécanique du texte*](https://tcrouzet.com/2015/page/la-mecanique-du-texte).
 
@@ -120,8 +116,6 @@ Cette littérature polyphonique, fragmentaire et distribuée prépare les œuvre
 Dans [*One Minute*](https://pvh-editions.com/shop/romans-contes/250-one-minute-tome-1-la-communion-des-analystes-9782940609192.html), projet commencé après le burn-out numérique, Crouzet veut saisir l’état mental de l’humanité à un instant donné :
 
 >« Un jour en 2011, alors que je me sevrais du Net pour me guérir d’un burnout numérique, je me suis demandé “Que pensent les autres en ce moment ? Que fait l’humanité à l’instant même ?” C’est ainsi que j’ai eu l’idée d’écrire *One Minute* : un instantané de l’état mental de l’humanité. »
-
-Le roman avance non par le temps, mais par l’espace et la multiplication des points de vue :
 
 >« L’histoire n’avance pas dans le temps, mais dans l’espace. De lieu en lieu, de fuseau horaire en fuseau horaire, peu à peu l’intrigue se développe et des héros émergent grâce aux regards croisés de leurs amis ou de leurs ennemis. »
 
@@ -133,7 +127,7 @@ Et Crouzet ajoute :
 
 ### 2023 : la rupture des IA génératives
 
-En 2023, Crouzet identifie une « seconde révolution numérique ». La première était celle du Web. La seconde est celle des intelligences artificielles génératives.
+En 2023, Crouzet identifie une « seconde révolution numérique ». La première était celle du Web.
 
 >« Nous vivons la seconde révolution numérique et elle n’épargnera pas la littérature. Elle est déjà en train de la remodeler puisque nous pouvons la prendre en compte dès à présent. »
 
@@ -158,8 +152,6 @@ Le blog devient une œuvre qui pourrait continuer après la mort de son auteur 
 L’espoir est considérable. Les IA pourraient révéler des beautés cachées dans des milliers de pages, produire des montages inédits, faire apparaître des relations que l’auteur n’avait jamais perçues. Mais cette promesse s’accompagne d’une peur très concrète :
 
 >« Tout ce que les IA feront mieux que moi, je me dois de le leur laisser, pour me consacrer à ce qui leur échappe, et qui d’une certaine façon m’est le plus propre. »
-
-Crouzet se décrit alors comme un peintre confronté à l’arrivée de la photographie :
 
 >« Je suis un peintre réaliste qui découvre pour la première fois la photographie. Je suis renvoyé à l’école, et même terrorisé par ce qui se profile. »
 
@@ -189,7 +181,7 @@ Crouzet décrit une collaboration intense :
 
 >« J’ai donc utilisé l’IA pour l’idée de départ, puis pour sculpter chaque paragraphe, chaque phrase, lui demandant de l’aide pour les descriptions, les dialogues, les citations, les articles de presse. Infatigablement, j’ai soumis mes textes à la critique de ChatGPT et Claude. J’ai fini par ne plus savoir ce qui était de moi ou d’elles. J’ai fusionné avec elles. »
 
-La référence à Flaubert et Louis Bouilhet permet de préciser sa position :
+La référence à Flaubert permet de préciser sa position :
 
 >« Les IA auront été mon Louis Bouilhet pour ce projet, en plus d’être le sujet même du texte. »
 
@@ -287,8 +279,6 @@ Les IA deviennent cependant des instruments de décalage :
 
 >« Je me fiche des textes que les IA produisent, je ne conserve que ce qu’ils provoquent en moi. S’ils m’ouvrent une perspective, je joue avec, la soupèse, parfois m’en empare. »
 
-La littérature, pour Crouzet, jaillit d’une relation entre un vécu et une lecture :
-
 >« La littérature jaillit du temps que nous passons à vivre, un temps qui est le nôtre, et que nous tentons parfois de donner aux autres pour démultiplier leurs propres expériences. La littérature jaillit du vécu, c’est un processus, et non seulement un texte achevé. »
 
 C’est pourquoi il peut défendre une thèse apparemment paradoxale :
@@ -299,25 +289,23 @@ Mais il craint une séparation entre les textes et leur genèse :
 
 >« Bientôt, nous ne supporterons plus de lire des textes apparemment déconnectés de leur genèse, des textes si normalisés qu’ils en perdent toute humanité. »
 
-La littérature commence alors dans la surprise de l’auteur devant son propre texte :
-
 >« La littérature commence quand l’auteur se surprend lui-même, non quand à la fin de la journée il est content de lui parce que son livre avance. »
 
-— [\*RomanIA – Jamais les IA n’écriront à ma place](https://tcrouzet.com/2024/01/21/romania-jamais-les-ia-necriront-a-ma-place), article publié, 21 janvier 2024.
+— [*RomanIA – Jamais les IA n’écriront à ma place](https://tcrouzet.com/2024/01/21/romania-jamais-les-ia-necriront-a-ma-place), article publié, 21 janvier 2024.
 
 ### *Rush* : la fiction comme expérience de résistance
 
-Avec [*Rush*](https://tcrouzet.com/books/rush/), publié en 2025, Crouzet transforme la confrontation avec les IA en matière romanesque. Le livre alterne un journal d’écrivain en 2024-2025 et un futur situé en 2352, après la montée des eaux.
+Avec [*Rush*](https://tcrouzet.com/books/rush/), publié en 2025, Crouzet transforme la confrontation avec les IA en matière romanesque. Le livre alterne un journal d’écrivain en 2024-2025 et un futur situé en 2352.
 
->« 2352, après la grande montée des eaux, une partie de l’humanité vit désormais biberonnée par les IA… Loisirs, culture, nourriture, les machines gèrent tout pour l’Homme. »
+>« \[…] après la grande montée des eaux, une partie de l’humanité vit désormais biberonnée par les IA… Loisirs, culture, nourriture, les machines gèrent tout pour l’Homme. »
 
-Le roman imagine une humanité prise en charge par les machines. Le travail, la culture et les loisirs sont automatisés. Le futur n’est pas seulement une dystopie technologique. Il sert à poser une question : que reste-t-il à l’humain quand les machines savent raconter des histoires ?
+Le futur n’est pas seulement une dystopie technologique. Il sert à poser une question : que reste-t-il à l’humain quand les machines savent raconter des histoires ?
 
 >« *Rush* nous interroge sans ménagement sur la place de l’homme, de la machine et de la création dans un monde où tout va trop vite. »
 
 — [*Rush*](https://tcrouzet.com/books/rush/).
 
-Des archéologues du futur découvrent le manuscrit de Crouzet. Ils interprètent son écriture comme une tentative de comprendre ce qu’être humain signifie au moment où les premières IA envahissent l’espace littéraire.
+Des archéologues du futur découvrent le manuscrit de Crouzet. Ils interprètent son écriture comme une tentative de comprendre ce qu’être humain signifie.
 
 >« Au moment où les premières IA empiètent sur l’espace littéraire, l’écriture obsède Crouzet. Il voit ce grand changement et s’efforce de saisir ce qu’être humain signifie dans un monde où les machines s’émancipent. Il tente d’écrire ce qu’elles ne pourraient jamais écrire. »
 
@@ -335,7 +323,7 @@ Le mot *rush* désigne la décharge d’énergie qui accompagne la création. Cr
 
 >« En 2024, un écrivain traque le moteur de la création littéraire alors que les IA commencent à écrire des romans. En 2352, des archéologues explorent sa maison engloutie à la recherche d’un mystérieux manuscrit. Entre ces deux époques, *Rush* questionne ce qui fait de nous des humains quand les machines excellent dans l’art du récit. »
 
-Le roman revendique une écriture imparfaite :
+Le roman revendique l’imperfection :
 
 >« À l’heure où les IA promettent des romans parfaits, il revendique une écriture imparfaite, vivante, imprévisible. »
 
@@ -351,13 +339,13 @@ Il ne demande pas à l’écrivain de mieux écrire selon une norme générale 
 
 >« On ne le demande à personne, surtout pas à un écrivain. On lui demande d’écrire à sa façon, de tordre la langue, de se l’approprier. Ses tics, ses maladresses, ses névroses linguistiques deviennent sa signature. »
 
-— [Contre l’industrialisation de la littérature](https://tcrouzet.com/2026/04/18/IA-ecriture), article publié, 18 avril 2026.
+— [Contre l’industrialisation de la littérature](https://tcrouzet.com/2026/04/18/IA-ecriture), 18 avril 2026.
 
 Il revient sur *Le Code Houellebecq* et reconnaît que l’expérience n’a de sens que située dans le temps :
 
->« *Le Code Houellebecq* était selon moi ce que je pouvais générer de mieux en 2023, tout en mettant beaucoup d’huile dans les rouages, mais sans jamais couper les figures de style qui me paraissaient typiques des IA de l’époque. »
+>« *Le Code Houellebecq* était ce que je pouvais générer de mieux en 2023, tout en mettant beaucoup d’huile dans les rouages, mais sans jamais couper les figures de style qui me paraissaient typiques des IA de l’époque. »
 
-Les modèles progressent. Ce qui était autrefois une expérience devient une routine :
+Les modèles progressent :
 
 >« Quand l’expérience se transforme en routine industrielle, c’est barbant. Aujourd’hui, les textes IA puent l’IA malgré les efforts des gourous. »
 
@@ -371,7 +359,7 @@ Cette expérimentation le conduit à une conclusion existentielle :
 
 >« J’aime écrire. Quand une IA écrit, elle me prive de mon plaisir, au-delà du plaisir, d’une activité qui me rend plus humain, plus sensible, plus à l’écoute, plus lucide. Nous n’allons pas demander aux IA de faire l’amour ou du sport à notre place, ça n’a aucun sens. L’écriture est une aventure. »
 
-— [Contre l’industrialisation de la littérature](https://tcrouzet.com/2026/04/18/IA-ecriture), article publié.
+— [Contre l’industrialisation de la littérature](https://tcrouzet.com/2026/04/18/IA-ecriture).
 
 La position n’est toutefois pas celle d’un retour au « 100 % humain ». Crouzet reste dépendant d’un ensemble d’outils numériques :
 
@@ -391,9 +379,9 @@ La frontière est claire : déléguer les tâches périphériques, préserver l
 
 Puis il pose directement la question :
 
->« Mais si on lui ajoute une IA pour écrire, est-ce un changement de nature ? »
+>« Mais si on ajoute à un traitementd e texte une IA, est-ce un changement de nature ? »
 
-Sa réponse ne consiste pas à trancher. Il utilise précisément cette incertitude comme raison d’expérimenter :
+Crouzet ne trabche pas :
 
 >« Nous nous confrontons à une altérité, comme si des extraterrestres débarquaient sur Terre. Pour moi, il n’est pas question de les faire écrire à ma place, mais de voir en quoi leur fréquentation change ma vision du monde et altère mon imaginaire. »
 
@@ -401,13 +389,13 @@ L’IA transforme donc l’auteur même lorsqu’elle ne produit pas les phrases
 
 >« C’est toujours moi qui écris, mais l’IA me transforme comme la guerre, l’amour et la mort nous ont transformés durant des siècles. Et ces transformations, palpables en moi, racontent une relation inédite entre homme et machine, une relation de nature nouvelle. »
 
-— [Rien ne remplacera le plaisir d’écrire](https://tcrouzet.com/2026/11/20/le-plaisir-ecrire), article publié, 20 novembre 2026.
+— [Rien ne remplacera le plaisir d’écrire](https://tcrouzet.com/2026/11/20/le-plaisir-ecrire), 20 novembre 2026.
 
 Crouzet élargit alors la question à la conscience des machines :
 
 >« Les IA seront-elles un jour sensibles et conscientes ? Pas besoin de trancher ici le débat : la question suffit à justifier d’écrire au sujet des IA. Ça nous travaille, ça nous interroge sur ce que nous sommes, ce que nous aimons, ce que nous faisons, sur le sens que nous donnons à nos vies. »
 
-Il ne prétend plus savoir ce qui distingue absolument l’humain de la machine :
+Il ne prétend âs savoir ce qui distingue l’humain de la machine :
 
 >« Si des machines deviennent plus intelligentes que moi, j’aurai avec elles des conversations passionnantes. »
 
@@ -415,13 +403,13 @@ Et il ajoute :
 
 >« Je n’ai aucune certitude. Si nous sommes les fruits du hasard et de la nécessité, nous ne possédons probablement aucune qualité spéciale. Alors pourquoi ne serions-nous pas capables de créer nos doubles ? »
 
-— [Qu’est-ce qui différencie l’homme de la machine ?](https://tcrouzet.com/2026/08/23/statistiques-litteraires), article publié, 23 août 2026.
+— [Qu’est-ce qui différencie l’homme de la machine ?](https://tcrouzet.com/2026/08/23/statistiques-litteraires), 23 août 2026.
 
 ### La littérature face à l’indistinction
 
 Crouzet s’intéresse également à la détection des textes générés par IA. Il observe l’échec des outils censés distinguer l’écriture humaine de l’écriture artificielle :
 
->« Entre les faux positifs et négatifs se déploie une bande d’incertitude où écriture humaine et artificielle se confond – et plus personne ne peut le nier. »
+>« Entre les faux positifs et négatifs se déploie une bande d’incertitude où écriture humaine et artificielle se confondent – et plus personne ne peut le nier. »
 
 Il distingue trois notions souvent confondues :
 
@@ -439,11 +427,11 @@ Crouzet reconnaît pourtant la peur qui accompagne cette évolution :
 
 >« J’y crois et j’ai peur : de nombreuses productions littéraires de masse s’apparentent à ce que les IA maîtrisent, et ça ne dérange guère les lecteurs, qui n’y voient rien d’inhumain, ce qui, en soi, est flippant. »
 
-— [Êtes-vous humains ?](https://tcrouzet.com/2026/08/06/are-you-human), article publié, 6 août 2026.
+— [Êtes-vous humains ?](https://tcrouzet.com/2026/08/06/are-you-human), 6 août 2026.
 
 ### Conclusion : ne pas défendre l’humain contre la machine, mais l’expérience
 
-Depuis les années 1980, Thierry Crouzet ne cesse de déplacer la frontière entre l’humain et les machines. L’ordinateur personnel devient un environnement. Le Web devient un espace social. Le réseau devient une forme d’organisation. Le cyborg devient une figure de l’interdépendance. Le blog devient une œuvre ouverte. L’intelligence artificielle devient une altérité avec laquelle il faut apprendre à vivre.
+Depuis les années 1980, Thierry Crouzet ne cesse de déplacer la frontière entre l’humain et les machines. L’ordinateur personnel devient un environnement. Le Web devient un espace social. Le réseau devient une forme d’organisation. Le cyborg devient une figure de l’interdépendance. Le blog devient une œuvre ouverte. L’intelligence artificielle devient une altérité avec laquelle apprendre à vivre.
 
 Sa pensée ne conduit ni au technophilisme ni au rejet de la technologie. Elle oscille entre fascination et méfiance, espoir et peur. Les mêmes outils peuvent libérer ou asservir. Ils peuvent faire émerger des formes inédites ou renforcer la production industrielle de textes conformes.
 
@@ -459,14 +447,12 @@ Mais il ne renonce pas à l’expérimentation :
 
 >« Pourtant je les utilise, j’expérimente avec elles, non pour qu’elles me privent de joie, mais pour qu’elles me procurent des joies nouvelles. »
 
-— [Rien ne remplacera le plaisir d’écrire](https://tcrouzet.com/2026/11/20/le-plaisir-ecrire), article publié, 20 novembre 2026.
+— [Rien ne remplacera le plaisir d’écrire](https://tcrouzet.com/2026/11/20/le-plaisir-ecrire), 20 novembre 2026.
 
-La formule qui résume le mieux cette trajectoire est peut-être celle-ci :
+Voici la formule qui résume cette trajectoire :
 
 >« Oui à l’expérimentation, non à l’industrialisation. »
 
-L’IA ne représente donc pas la fin de la pensée de Crouzet sur la technique. Elle en constitue l’épreuve la plus radicale. Elle oblige l’auteur à reprendre toutes ses questions : qu’est-ce qu’un outil ? Qu’est-ce qu’une œuvre ? Qu’est-ce qu’un auteur ? Qu’est-ce qu’une expérience ? Qu’est-ce qui mérite encore d’être écrit quand une machine peut produire des phrases à l’infini ?
-
-La réponse reste ouverte. Crouzet ne cherche pas à la clore. Il écrit pour rester dans la question.
+L’IA ne représente donc pas la fin de la pensée de Crouzet sur la technique. Elle en constitue l’épreuve la plus radicale. Elle oblige l’auteur à reprendre toutes ses questions. Qu’est-ce qu’un outil ? Qu’est-ce qu’une œuvre ? Qu’est-ce qu’un auteur ? Qu’est-ce qu’une expérience ? Qu’est-ce qui mérite encore d’être écrit quand une machine peut produire des phrases à l’infini ?
 
 #netculture #ia #ia-slop #2026-12-28-19h00
