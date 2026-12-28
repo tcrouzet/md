@@ -20,13 +20,13 @@ eshops:
 
 ![](_i/baby-cover.webp)
 
-« Les jeux vidéo et jeux en réseau auront-ils raison des derniers survivants de ces monstres lourds ? Pas si sûr. Pour ceux de notre génération, un processus de défi et d\'initiation. Une symbolique sociale, à commencer par les lieux où on les trouvait. C\'est l\'exercice auquel se livre ici, en funambule ou virtuose, Thierry Crouzet. Mais attention : sur fond de transmission et d\'héritage, et d\'initiation adolescente. On poserait presque à notre tour sa pièce de 50 centimes dans le cendrier, pour une partie avec lui. Partie de texte, tout simplement. » François Bon
+« Les jeux vidéo et jeux en réseau auront-ils raison des derniers survivants de ces monstres lourds ? Pas si sûr. Pour ceux de notre génération, un processus de défi et d\’initiation. Une symbolique sociale, à commencer par les lieux où on les trouvait. C\’est l\’exercice auquel se livre ici, en funambule ou virtuose, Thierry Crouzet. Mais attention : sur fond de transmission et d\’héritage, et d\’initiation adolescente. On poserait presque à notre tour sa pièce de 50 centimes dans le cendrier, pour une partie avec lui. Partie de texte, tout simplement. » François Bon
 
 Suivi de trois autres récits :
 
-* Les cofins du monde, 2014 (voir Colobraro et jouir)
+* Les confins du monde, 2014 (voir Colobraro et jouir)
 
-* Chronique d'un licenciement, 1995
+* Chronique d’un licenciement, 1995
 
 * Les Vans, 1994
 
