@@ -5,7 +5,7 @@ metadescription: "Notre dernière reco 2026 sous le soleil mais avec un vent gla
 
 # Des news de la POU100 et un cadeau
 
-[La nouvelle formule du POU100](https://727bikepacking.fr/pou100_grand_depart/), avec gîte collectif au soir du premier jour, semble vous plaire. Un tiers des 80 places est déjà réservé. Pour le moment, moins de gravellistes sont intéressés par les versions 100 miles ou 100 km : moi aussi je préfère deux jours de gravel plutôt qu’un (sourire). Des copains voulaient une option trois jours, mais c’était trop de boulot.
+[La nouvelle formule du POU100](https://727bikepacking.fr/pou100_grand_depart/), avec gîte collectif au soir du premier jour, semble vous plaire. Un tiers des 80 places déjà réservé. Pour le moment, moins de gravellistes intéressés par les versions 100 miles ou 100 km : moi aussi je préfère deux jours de gravel plutôt qu’un (sourire). Des copains voulaient une option trois jours, mais c’était trop de boulot.
 
 Avant de vous faire découvrir les photos de la reco du jour, voici un petit cadeau de fin d’année, [un polyptique interactif des photos de chemins que j’ai publiées ces dernières années](https://tcrouzet.github.io/sunsets/paths/spirale.html).
 
@@ -26,8 +26,6 @@ Aujourd’hui, nous avons arpenté les contreforts du Larzac. Montée sous le so
 ![Larzac](_i/2026-12-29-102656.webp)
 
 ![Vers le col du Perthus](_i/2026-12-29-102702.webp)
-
-![Le Salagou et la mer](_i/2026-12-29-103722.webp)
 
 ![Larzac](_i/2026-12-29-104204.webp)
 
