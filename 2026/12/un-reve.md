@@ -61,7 +61,7 @@ Une fois le MCP hébergé sur mon Mac connecté à une IA par un tunnel HTTPS �
 
 ---
 
-Il y a davantage à dénicher dans mes vingt millions de signes sauvegardés que ces quelques citations, mais je trouve intéressant ce premier défrichage, qui fait remonter des textes anciens dont j’avais tout oublié. On peut désormais envisager le travail biographique ou autobiographique d’une façon radicalement neuve. Il devient même possible de recombiner à l’infini les textes d’un auteur pour en créer de nouveaux. J’ai demandé à Claude de raconter, à l’aide de citations, comment j’ai écrit [*Le Code Houellebecq*](https://tcrouzet.com/books/le-code-houellebecq/).
+J’imagine qu’il y a davantage à dénicher dans mes vingt millions de signes sauvegardés que ces quelques citations, mais je trouve intéressant ce premier défrichage, qui fait remonter des textes anciens dont j’avais tout oublié. On peut désormais envisager le travail biographique ou autobiographique d’une façon radicalement neuve. Il devient même possible de recombiner à l’infini les textes d’un auteur pour en créer de nouveaux. J’ai demandé à Claude de raconter, à l’aide de citations, comment j’ai écrit [*Le Code Houellebecq*](https://tcrouzet.com/books/le-code-houellebecq/).
 
 ---
 
@@ -231,7 +231,7 @@ Il y a davantage à dénicher dans mes vingt millions de signes sauvegardés que
 
 ---
 
-Une œuvre n’est plus une série de livres, d’articles, de lettres, de notes, mais une base de données où plonger pour en extraire des recensions. C’est un changement radical, difficile à accepter, même pour moi. Peut-être les jeunes auteurs cesseront de penser livre comme nous et penseront directement corpus, un ensemble de graines recomposables à l’infini à l’image de mes minutes dans *One Minute* – [ce que j’ai mis en œuvre avec ma version interactive](https://tcrouzet.github.io/OneMinute/). J’ai souvent été tenté de considérer une œuvre comme une métaphore du web et c’est désormais presque une évidence. Le processus ne s’arrête pas au texte : il devient mécaniquement transmédia (et nous en sommes au tout début).
+Une œuvre n’est plus une série de livres, d’articles, de lettres, de notes, mais une base de données où plonger pour en extraire des recensions. C’est un changement profond, difficile à accepter, même pour moi. Peut-être les jeunes auteurs cesseront de penser livre comme nous et penseront directement corpus, un ensemble de graines recomposables à l’infini à l’image de mes minutes dans *One Minute* – [ce que j’ai mis en œuvre avec ma version interactive](https://tcrouzet.github.io/OneMinute/). J’ai souvent été tenté de considérer une œuvre comme une métaphore du web et c’est désormais presque une évidence. Le processus ne s’arrête pas au texte : il devient mécaniquement transmédia (et nous en sommes au tout début).
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/s7d2sSLrUlQ?si=nAXip5HEQFFgWgPO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
