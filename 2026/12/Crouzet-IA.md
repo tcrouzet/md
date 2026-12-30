@@ -5,7 +5,7 @@ metadescription: Claude grâce à mon serveur MCP raconte l'évolution de mon ra
 
 # De l’ordinateur-compagnon à l’altérité machine
 
-*Texte généré par le modèle frontière de Claude branché sur mon serveeur MCP, lui donnant accès à tous mes textes en recherche sémantique.*
+*Texte généré par le modèle frontière de Claude branché sur mon serveur MCP, lui donnant accès à tous mes textes en recherche sémantique.*
 
 La pensée de Thierry Crouzet sur l’IA ne naît pas avec ChatGPT fin 2022. Elle s’enracine dans une relation ancienne avec les ordinateurs, les réseaux, l’écriture numérique et les formes de coopération rendues possibles par les machines. Depuis les années 1980, la technique n’est jamais pour lui un simple décor. Elle transforme les manières de vivre, d’écrire, de penser et de faire société.
 
