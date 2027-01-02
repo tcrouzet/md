@@ -9,7 +9,7 @@ Ce matin, sur [Mastodon](https://mamot.fr/@tcrouzet), où je vais de plus en plu
 
 ![Statistiques 2026](_i/masto2026.webp)
 
-Puis je me suis dit qu’il s’agissait d’une intuition, car je passe beaucoup plus de temps à discuter avec mes lecteurs sur Substack que sur Mastodon. Ce temps passé sur Substack me pousse aussi à y lire davantage, sans doute parce qu’ils sont plus développés et pointent souvent vers des articles approfondis, lisibles directement sur la plateforme, où on peut liker, commenter, partager. L’intégration de tous les services en un lieu unique est un indéniable avantage pour un espace éditorial.
+Puis je me suis dit qu’il s’agissait d’une intuition, car je passe beaucoup plus de temps à discuter avec mes lecteurs sur Substack que sur Mastodon. Ce temps passé sur Substack me pousse aussi à y lire davantage, sans doute parce que les posts sont plus développés et pointent souvent vers des articles approfondis, lisibles directement sur la plateforme, où on peut liker, commenter, partager. L’intégration de tous les services en un lieu unique est un indéniable avantage pour un espace éditorial.
 
 Substack a repris le principe des blogs selon les préceptes du Web 2.0 développés au début des années 2000, avec l’idée simple de leur associer une newsletter, elle aussi interactive. Aujourd’hui, cette réinvention de la blogosphère dans un espace unifié m’apparaît comme le combo gagnant.
 
@@ -23,7 +23,7 @@ Pour confirmer mon intuition, j’ai comparé mes données de 2026 sur Mastodon 
 
 ![Taux d’engagement médian](_i/stats05.webp)
 
-Mes taux d’engagement ont attiré mon attention. La moyenne me dit combien d’interactions produisent mes publications, la médiane à quoi ressemble une publication typique. Substack obtient beaucoup plus d’interactions en moyenne et en médiane que Mastodon, plus dépendant de quelques publications très performantes, puisque son rapport moyenne/médiane atteint 2,2 contre 1,73 sur Substack.
+La moyenne de mes taux d’engagement me dit combien d’interactions produisent mes publications, la médiane à quoi ressemble une publication typique. Substack obtient beaucoup plus d’interactions en moyenne et en médiane que Mastodon, plus dépendant de quelques publications très performantes, puisque son rapport moyenne/médiane atteint 2,2 contre 1,73 sur Substack.
 
 ![](_i/stats06.webp)
 
@@ -41,7 +41,7 @@ Sur ce graphique, on constate que Substack est une meilleure plateforme pour le 
 
 ![Lectures](_i/stats08.webp)
 
-Pour moi, les interactions comptent plus que les lectures, que je ne mesure plus directement sur mon blog depuis bien longtemps, mais Cloudflare conserve quelques traces, et j’ai réussi à les exploiter pour estimer leur nombre. Désormais, les lectures Web sur le blog ou Substack ne représentent plus qu’une infime fraction face à celles des newsletters, un très bon signe de fidélisation du lectorat à mes yeux, mais aussi la preuve que les moteurs de recherche ont perdu l’essentiel de leur influence, tout comme le web lui-même.
+Pour moi, les interactions comptent plus que les lectures, que je ne mesure plus directement sur mon blog depuis bien longtemps, mais Cloudflare conserve quelques traces, et j’ai réussi à les exploiter pour estimer leur nombre. Désormais, les lectures Web sur le blog ou Substack ne représentent plus qu’une infime fraction face à celles des newsletters, un très bon signe de fidélisation du lectorat à mes yeux, mais aussi la preuve que les moteurs de recherche ont perdu l’essentiel de leur influence, tout comme le web lui-même. Nous ne sommes pas encore à l’âge annoncé de la renaissance des blogs.
 
 ### Substack opaque
 
@@ -49,7 +49,7 @@ Sur mon dernier graphique, mes lectures par newsletter ont baissé d’environ 1
 
 ![](_i/stats09.webp)
 
-Sur mon tableau de bord Substack, je peux lire : « Afin de respecter les réglementations locales en matière de confidentialité, nous ne suivons plus les ouvertures d’e-mails de ces lecteurs. » Substack applique cette règle, [proposée par la CNIL en avril 2026](https://www.cnil.fr/fr/recommandation-pixel-suivi-courriels), depuis le 15 octobre. Comme environ 90 % de mes abonnés sont français, pourquoi j’ai perdu seulement 10 % de mon trafic ? Et d’ailleurs, comment savoir si un mail reçu est ouvert en France ou ailleurs sans espionner son ouverture ? Ça me paraît tout simplement impossible et [Substack ne donne aucune explication](https://support.substack.com/hc/en-us/articles/360044139052-How-are-Opens-captured-on-Substack). Soit on cesse de traquer les ouvertures de tous les mails, soit on les traque toutes. Il me paraît difficile de faire une différence par pays, d’autant plus que rien n’empêche les lecteurs de voyager. Techniquement, ça n’a pas beaucoup de sens.
+Sur mon tableau de bord Substack, je peux lire : « Afin de respecter les réglementations locales en matière de confidentialité, nous ne suivons plus les ouvertures d’e-mails de ces lecteurs. » Substack applique cette règle, [proposée par la CNIL en avril 2026](https://www.cnil.fr/fr/recommandation-pixel-suivi-courriels), depuis le 15 octobre. Comme environ 90 % de mes abonnés sont français, pourquoi j’ai perdu seulement 10 % de mon trafic ? Et d’ailleurs, comment savoir si un mail reçu est ouvert en France ou ailleurs sans espionner son ouverture ? Ça me paraît tout simplement impossible et [Substack ne donne aucune explication](https://support.substack.com/hc/en-us/articles/360044139052-How-are-Opens-captured-on-Substack). Soit on cesse de traquer les ouvertures des mails, soit on les traque toutes. Il me paraît difficile de faire une différence par pays, d’autant plus que rien n’empêche les lecteurs de voyager. Techniquement, ça n’a pas beaucoup de sens.
 
 ![Baisse au 15 octobre](_i/stats10.webp)
 
@@ -67,6 +67,10 @@ Vous le voyez, comme souvent, je ne suis pas à un paradoxe près : je vous dis
 
 Vous êtes là, ça me réjouit, me motive à continuer à vous bombarder de mails. [N’oubliez pas que vous pouvez paramétrer votre abonnement pour le personnaliser](https://tcrouzet.substack.com/account), c’est un autre des grands avantages de Substack.
 
-Bien sûr, j’aurais préféré que mon blog s’en tire seul, puisqu’il est moins énergivore, totalement décentralisé, mais j’ai toujours pensé que l’email était le meilleur outil pour mettre en relation les auteurs et leurs lecteurs, et j’ai toujours eu besoin d’une plateforme pour effectuer ce travail, aujourd’hui dévolu à Substack, qui l’assume avec brio tout en offrant une multitude de services annexes, sans publicité, tout en me donnant la possibilité de le quitter à tout moment, puisque je reste le seul propriétaire de ma base d’abonnés.
+Bien sûr, j’aurais préféré que mon blog s’en tire sans Substack, puisqu’il est moins énergivore, totalement décentralisé, mais j’ai toujours pensé que l’email était le meilleur outil pour mettre en relation les auteurs et leurs lecteurs, et j’ai toujours eu besoin d’une plateforme pour effectuer ce travail, aujourd’hui dévolu à Substack, qui l’assume avec brio tout en offrant une multitude de services annexes, sans publicité, tout en me donnant la possibilité de le quitter à tout moment, puisque je reste le seul propriétaire de ma base d’abonnés.
+
+Plus de 4 000 lecteurs peut paraître beaucoup, mais ça ne pèse pas lourd pour un éditeur traditionnel. Si 10 % d’entre vous achètent un de mes livres à sa sortie, ça ne fait que 400 ventes, pas de quoi motiver un investisseur. Pour devenir bancable dans le vieux monde, j’aurais besoin de dix fois plus d’abonnés ou d’un taux d’engagement bien supérieur, mais, en ligne, mon modèle se défend. Il me donne le droit d’écrire et d’être lu sans rien demander à personne, surtout sans faire la danse du ventre pour attirer des lecteurs.
+
+*PS : [Détails de mes statistiques…](https://tcrouzet.github.io/test/stats2026/)*
 
 #netculture #y2027 #2027-1-2-16h00
