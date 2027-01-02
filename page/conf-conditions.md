@@ -3,7 +3,7 @@
 ![](_i/william-beaucardet.webp)
 
 1. Quand j’écris un article préparatoire ou que la conférence est enregistrée, je diffuse l’information sur mon blog ([voici donc une liste loin d’être exhaustive de mes interventions publiques](#conf)). J’aime par-dessus tout l’improvisation. Mais attention : je suis écrivain, pas acteur. Je donne aussi des séminaires (sur les outils d’écritures, la présence en ligne, l’évolution du Net…).
-2. Je diffuse mes articles gratuitement sur mon blog, [également beaucoup de textes longs](bibliographie), mais je ne donne presque plus [de conférence gratuitement](../2010/9/les-techno-proxenetes.md). Ma présence physique étant par nature rare, je reste en ce qui la concerne dans l’économie de la rareté (c’est vieux jeu, mais je m’adapte en attendant l’instauration du [revenu de base](#dividende-universel)).
+2. Je diffuse mes articles gratuitement sur mon blog, [également beaucoup de textes longs](../2027/01/biographie.md), mais je ne donne presque plus [de conférence gratuitement](../2010/9/les-techno-proxenetes.md). Ma présence physique étant par nature rare, je reste en ce qui la concerne dans l’économie de la rareté (c’est vieux jeu, mais je m’adapte en attendant l’instauration du [revenu de base](#dividende-universel)).
 3. Si la conférence est gratuite pour le public, je facture une journée [au tarif de la charte des auteurs](http://www.autour-des-auteurs.net/inviter_auteur.html#trois).
 4. Dans le cas de conférences payantes, privées ou professionnelles, je négocie au minimum ma venue au tarif de trois journées syndicales.
 5. J’habite dans le Midi. Si vous m’invitez loin de chez moi, vous devez donc me déplacer, TGV depuis Sète, ou avion depuis Montpellier, le plus souvent aussi me loger.
